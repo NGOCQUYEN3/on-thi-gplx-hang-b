@@ -280,8 +280,7 @@ export function ExamResultView({
                     {TOPIC_MAP[q.topicId]?.shortTitle ?? q.topicId} · {q.subTopic}
                   </span>
                   <span className="rounded-lg bg-slate-100 px-2 py-1 text-[11px] font-medium text-slate-500">
-                    Mã #{q.id}
-                    {q.officialNumber ? ` · Gốc ${q.officialNumber}` : ''}
+                    Câu #{q.id}
                   </span>
                   {q.isCritical && (
                     <span className="inline-flex items-center gap-1 rounded-lg bg-red-600 px-2.5 py-1 text-[11px] font-extrabold text-white uppercase">

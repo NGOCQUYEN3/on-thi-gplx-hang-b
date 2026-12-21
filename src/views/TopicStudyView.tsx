@@ -431,10 +431,7 @@ export function TopicStudyView({
                     Câu {currentIdx + 1}/{filteredPool.length}
                   </span>
                   <span className="rounded-lg bg-slate-100 px-2.5 py-1 text-xs font-semibold text-slate-600">
-                    Mã #{currentQuestion.id}
-                    {currentQuestion.officialNumber
-                      ? ` · Câu gốc ${currentQuestion.officialNumber}`
-                      : ''}
+                    Câu #{currentQuestion.id}
                   </span>
                   <span className="rounded-lg bg-blue-50 px-2.5 py-1 text-xs font-semibold text-blue-800">
                     {currentQuestion.subTopic}

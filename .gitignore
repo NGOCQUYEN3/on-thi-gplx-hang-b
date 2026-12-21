@@ -6,6 +6,10 @@ scripts/sheets
 data/batches
 data/raw_hang_b.json
 data/prepared_all.json
+data/prepared_600.json
+data/ext_600_rinaheart.json
+data/ext_600_nguyenhoang.json
+data/batches_81
 data/image_map.json
 *.tmp
 __pycache__

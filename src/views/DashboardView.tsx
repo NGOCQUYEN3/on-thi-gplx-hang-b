@@ -139,11 +139,11 @@ export function DashboardView({
               <span className="text-amber-300">Hạng B</span>
             </h1>
             <p className="mt-2 max-w-2xl text-xs leading-relaxed text-slate-200 sm:mt-2.5 sm:text-base">
-              Đầy đủ <strong>{totalQuestions} câu hỏi</strong> (gồm{' '}
+              Trọn bộ <strong>{totalQuestions} câu hỏi</strong> chuẩn Bộ Công An (gồm{' '}
               <strong>{criticalTotal} câu điểm liệt</strong> &amp;{' '}
-              <strong>{imageTotal} câu có hình biển báo/sa hình</strong>), phân loại khoa học theo
-              từng nhóm chức năng, tạo đề ngẫu nhiên <strong>không lặp trong 5 đề liên tiếp</strong>{' '}
-              và giải thích chi tiết từng đáp án.
+              <strong>{imageTotal} câu có hình biển báo/sa hình</strong>), đối chiếu chuẩn xác từ
+              Cục CSGT &amp; tài liệu chính thức, tạo đề ngẫu nhiên{' '}
+              <strong>không lặp trong 5 đề liên tiếp</strong> và giải thích chi tiết từng đáp án.
             </p>
 
             <div className="mt-4 flex flex-col gap-2.5 sm:mt-5 sm:flex-row sm:flex-wrap sm:gap-3">

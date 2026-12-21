@@ -1,6 +1,6 @@
 import type { AppStateData, ExamRecord, QuestionProgress } from '../types/gplx';
 
-const BASE_STORAGE_KEY = 'gplx_hang_b_bca_state_v1';
+const BASE_STORAGE_KEY = 'gplx_hang_b_bca_state_v2';
 
 function getStorageKey(usernameKey?: string | null): string {
   if (!usernameKey) return BASE_STORAGE_KEY;

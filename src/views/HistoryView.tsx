@@ -517,7 +517,7 @@ export function HistoryView({
                             Sai {stat.wrongCount} lần
                           </span>
                           <span className="rounded-md bg-slate-100 px-2 py-0.5 text-[11px] font-semibold text-slate-600">
-                            {TOPIC_MAP[q.topicId]?.shortTitle ?? q.topicId} · Mã #{q.id}
+                            {TOPIC_MAP[q.topicId]?.shortTitle ?? q.topicId} · Câu #{q.id}
                           </span>
                           {q.isCritical && (
                             <span className="rounded-md bg-red-600 px-2 py-0.5 text-[10px] font-bold text-white uppercase">
