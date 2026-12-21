@@ -103,3 +103,27 @@ export interface GeneratedExam {
 }
 
 export type AppTab = 'dashboard' | 'topics' | 'exam' | 'history';
+
+export type AuthModalMode = 'login' | 'register' | 'forgot' | 'change-password';
+
+export interface UserAccount {
+  usernameKey: string;
+  username: string;
+  salt: string;
+  passwordHash: string;
+  recoveryHintHash: string | null;
+  hasRecoveryHint: boolean;
+  createdAt: string;
+  updatedAt: string;
+}
+
+export interface AuthSession {
+  usernameKey: string;
+  loggedInAt: string;
+}
+
+export interface AuthResult {
+  ok: boolean;
+  user?: UserAccount;
+  error?: string;
+}

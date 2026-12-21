@@ -1,6 +1,11 @@
 import type { AppStateData, ExamRecord, QuestionProgress } from '../types/gplx';
 
-const STORAGE_KEY = 'gplx_hang_b_bca_state_v1';
+const BASE_STORAGE_KEY = 'gplx_hang_b_bca_state_v1';
+
+function getStorageKey(usernameKey?: string | null): string {
+  if (!usernameKey) return BASE_STORAGE_KEY;
+  return `${BASE_STORAGE_KEY}::user::${usernameKey}`;
+}
 
 export function createEmptyState(): AppStateData {
   return {
@@ -11,9 +16,17 @@ export function createEmptyState(): AppStateData {
   };
 }
 
-export function loadAppState(): AppStateData {
+export function hasAnyProgress(state: AppStateData): boolean {
+  return (
+    state.examHistory.length > 0 ||
+    Object.keys(state.topicProgress).length > 0 ||
+    state.recentGeneratedExams.length > 0
+  );
+}
+
+export function loadAppState(usernameKey?: string | null): AppStateData {
   try {
-    const raw = window.localStorage.getItem(STORAGE_KEY);
+    const raw = window.localStorage.getItem(getStorageKey(usernameKey));
     if (!raw) return createEmptyState();
     const parsed = JSON.parse(raw) as Partial<AppStateData>;
     return {
@@ -35,9 +48,9 @@ export function loadAppState(): AppStateData {
   }
 }
 
-export function saveAppState(state: AppStateData): void {
+export function saveAppState(state: AppStateData, usernameKey?: string | null): void {
   try {
-    window.localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+    window.localStorage.setItem(getStorageKey(usernameKey), JSON.stringify(state));
   } catch {
     // Ignore storage quota errors gracefully
   }

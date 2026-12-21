@@ -1,4 +1,5 @@
 import { useCallback, useEffect, useMemo, useState } from 'react';
+import { AuthModal } from './components/AuthModal';
 import { ImageZoomModal } from './components/ImageZoomModal';
 import { Navbar } from './components/Navbar';
 import { OFFICIAL_HANG_B_SPEC } from './data/topics';
@@ -6,16 +7,20 @@ import rawQuestions from './data/questions.json';
 import type {
   AppStateData,
   AppTab,
+  AuthModalMode,
   ExamRecord,
   GeneratedExam,
   Question,
   StudyGroupId,
+  UserAccount,
 } from './types/gplx';
+import { getCurrentUser, logoutAccount } from './utils/auth';
 import { generateOfficialExam, gradeExam } from './utils/examEngine';
 import {
   createEmptyState,
   exportStateAsJson,
   getRecentCooldownLists,
+  hasAnyProgress,
   loadAppState,
   parseImportedState,
   recordExamIntoProgress,
@@ -32,7 +37,10 @@ import { TopicStudyView } from './views/TopicStudyView';
 const ALL_QUESTIONS = rawQuestions as Question[];
 
 export function App() {
-  const [state, setState] = useState<AppStateData>(() => loadAppState());
+  const [currentUser, setCurrentUser] = useState<UserAccount | null>(() => getCurrentUser());
+  const [state, setState] = useState<AppStateData>(() =>
+    loadAppState(getCurrentUser()?.usernameKey ?? null),
+  );
   const [activeTab, setActiveTab] = useState<AppTab>('dashboard');
   const [selectedTopic, setSelectedTopic] = useState<StudyGroupId | 'wrong-pool' | null>(null);
   const [historySubTab, setHistorySubTab] = useState<'history' | 'wrong'>('history');
@@ -42,9 +50,19 @@ export function App() {
   const [reviewRecord, setReviewRecord] = useState<ExamRecord | null>(null);
   const [zoomImg, setZoomImg] = useState<{ src: string; alt?: string } | null>(null);
 
+  const [authModal, setAuthModal] = useState<{ open: boolean; mode: AuthModalMode }>({
+    open: false,
+    mode: 'login',
+  });
+
   useEffect(() => {
-    saveAppState(state);
-  }, [state]);
+    saveAppState(state, currentUser?.usernameKey ?? null);
+  }, [state, currentUser]);
+
+  const guestHasProgress = useMemo(() => {
+    if (currentUser) return false;
+    return hasAnyProgress(state);
+  }, [currentUser, state]);
 
   const questionMap = useMemo(() => {
     const m = new Map<number, Question>();
@@ -75,6 +93,41 @@ export function App() {
       cooldownExamsChecked: win.length,
     };
   }, [recentLists]);
+
+  const handleOpenAuth = useCallback((mode: AuthModalMode) => {
+    setAuthModal({ open: true, mode });
+  }, []);
+
+  const handleAuthSuccess = useCallback(
+    (user: UserAccount, migrateGuest: boolean) => {
+      setActiveExam(null);
+      setRetrySource(null);
+      setReviewRecord(null);
+
+      let nextState = loadAppState(user.usernameKey);
+      if (migrateGuest) {
+        const guestState = loadAppState(null);
+        if (hasAnyProgress(guestState) && !hasAnyProgress(nextState)) {
+          nextState = guestState;
+          saveAppState(nextState, user.usernameKey);
+        }
+      }
+      setCurrentUser(user);
+      setState(nextState);
+    },
+    [],
+  );
+
+  const handleLogout = useCallback(() => {
+    logoutAccount();
+    setActiveExam(null);
+    setRetrySource(null);
+    setReviewRecord(null);
+    setCurrentUser(null);
+    setState(loadAppState(null));
+    setActiveTab('dashboard');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }, []);
 
   const handleSelectTab = useCallback((tab: AppTab) => {
     setActiveTab(tab);
@@ -207,16 +260,19 @@ export function App() {
   }, []);
 
   return (
-    <div className="flex min-h-screen flex-col bg-[#f4f6fa]">
+    <div className="flex min-h-dvh flex-col bg-[#f4f6fa]">
       <Navbar
         activeTab={activeTab}
         onSelectTab={handleSelectTab}
         totalQuestions={ALL_QUESTIONS.length}
         wrongCount={wrongQuestionIds.length}
         examInProgress={Boolean(activeExam)}
+        currentUser={currentUser}
+        onOpenAuth={handleOpenAuth}
+        onLogout={handleLogout}
       />
 
-      <main className="mx-auto w-full max-w-7xl flex-1 px-4 py-6 sm:px-6 sm:py-8">
+      <main className="mx-auto w-full max-w-7xl flex-1 px-3 py-4 pb-24 sm:px-6 sm:py-7 md:pb-8">
         {reviewRecord ? (
           <ExamResultView
             record={reviewRecord}
@@ -239,6 +295,8 @@ export function App() {
             blockedPoolCount={cooldownInfo.blockedPoolCount}
             cooldownExamsChecked={cooldownInfo.cooldownExamsChecked}
             wrongQuestionIds={wrongQuestionIds}
+            currentUser={currentUser}
+            onOpenAuth={handleOpenAuth}
             onStartExam={() => {
               setActiveTab('exam');
               window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -296,7 +354,7 @@ export function App() {
         )}
       </main>
 
-      <footer className="border-t border-slate-200 bg-white py-5 text-center text-xs text-slate-500">
+      <footer className="border-t border-slate-200 bg-white pt-5 pb-24 text-center text-xs text-slate-500 md:pb-5">
         <div className="mx-auto max-w-7xl px-4 sm:px-6">
           <p className="font-semibold text-slate-700">
             Ôn Thi Lý Thuyết GPLX Hạng B – Nguồn câu hỏi &amp; đáp án chính thức từ{' '}
@@ -310,11 +368,20 @@ export function App() {
             </a>
           </p>
           <p className="mt-1">
-            Toàn bộ lịch sử thi, đánh dấu và kho câu làm sai được lưu trữ an toàn ngay trên trình
-            duyệt của bạn (hỗ trợ xuất/nhập file JSON).
+            Toàn bộ tài khoản, lịch sử thi, đánh dấu và kho câu làm sai được lưu trữ riêng biệt
+            ngay trên trình duyệt của bạn (hỗ trợ xuất/nhập file JSON).
           </p>
         </div>
       </footer>
+
+      <AuthModal
+        open={authModal.open}
+        initialMode={authModal.mode}
+        currentUser={currentUser}
+        hasGuestProgress={guestHasProgress}
+        onClose={() => setAuthModal((prev) => ({ ...prev, open: false }))}
+        onAuthSuccess={handleAuthSuccess}
+      />
 
       <ImageZoomModal
         src={zoomImg?.src ?? null}

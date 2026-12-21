@@ -12,10 +12,19 @@ import {
   ShieldCheck,
   Target,
   TrendingUp,
+  UserCheck,
+  UserPlus,
   XCircle,
 } from 'lucide-react';
 import { OFFICIAL_HANG_B_SPEC, STUDY_TOPICS } from '../data/topics';
-import type { ExamRecord, Question, QuestionProgress, StudyGroupId } from '../types/gplx';
+import type {
+  AuthModalMode,
+  ExamRecord,
+  Question,
+  QuestionProgress,
+  StudyGroupId,
+  UserAccount,
+} from '../types/gplx';
 import { formatDateTimeVi, formatDurationVi } from '../utils/format';
 
 interface DashboardViewProps {
@@ -26,6 +35,8 @@ interface DashboardViewProps {
   blockedPoolCount: number;
   cooldownExamsChecked: number;
   wrongQuestionIds: number[];
+  currentUser: UserAccount | null;
+  onOpenAuth: (mode: AuthModalMode) => void;
   onStartExam: () => void;
   onOpenTopic: (topicId: StudyGroupId) => void;
   onOpenWrongPool: () => void;
@@ -41,6 +52,8 @@ export function DashboardView({
   blockedPoolCount,
   cooldownExamsChecked,
   wrongQuestionIds,
+  currentUser,
+  onOpenAuth,
   onStartExam,
   onOpenTopic,
   onOpenWrongPool,
@@ -65,16 +78,51 @@ export function DashboardView({
   const recentExams = examHistory.slice(0, 5);
 
   return (
-    <div className="space-y-6 animate-fade-in">
+    <div className="space-y-4 sm:space-y-6 animate-fade-in">
+      {/* Compact Account Status Strip */}
+      {currentUser ? (
+        <div className="flex flex-wrap items-center justify-between gap-2 rounded-2xl border border-emerald-200 bg-emerald-50/90 px-4 py-2.5 text-xs text-emerald-950">
+          <span className="inline-flex items-center gap-2 font-semibold">
+            <UserCheck className="h-4 w-4 shrink-0 text-emerald-700" />
+            Xin chào, <strong className="text-emerald-900">{currentUser.username}</strong> — tiến độ
+            đang được lưu riêng cho tài khoản của bạn.
+          </span>
+        </div>
+      ) : (
+        <div className="flex flex-wrap items-center justify-between gap-2.5 rounded-2xl border border-blue-200 bg-blue-50/90 px-4 py-2.5 text-xs text-blue-950">
+          <span className="leading-relaxed">
+            <strong>Chế độ Khách:</strong> Đăng nhập hoặc đăng ký (mật khẩu tự do, cho phép trùng
+            tên) để lưu riêng lịch sử thi của bạn.
+          </span>
+          <div className="flex w-full items-center gap-2 sm:w-auto">
+            <button
+              type="button"
+              onClick={() => onOpenAuth('login')}
+              className="flex-1 cursor-pointer rounded-xl bg-[#0f2942] px-3 py-1.5 text-xs font-bold whitespace-nowrap text-white transition hover:bg-[#1a4d80] sm:flex-none"
+            >
+              Đăng nhập
+            </button>
+            <button
+              type="button"
+              onClick={() => onOpenAuth('register')}
+              className="inline-flex flex-1 cursor-pointer items-center justify-center gap-1 rounded-xl border border-blue-300 bg-white px-3 py-1.5 text-xs font-bold whitespace-nowrap text-blue-900 transition hover:bg-blue-100 sm:flex-none"
+            >
+              <UserPlus className="h-3.5 w-3.5" />
+              Đăng ký
+            </button>
+          </div>
+        </div>
+      )}
+
       {/* Hero Banner */}
-      <section className="relative overflow-hidden rounded-3xl bg-gradient-to-br from-[#0f2942] via-[#153b61] to-[#1d4e7f] p-6 text-white shadow-xl sm:p-8">
+      <section className="relative overflow-hidden rounded-2xl bg-gradient-to-br from-[#0f2942] via-[#153b61] to-[#1d4e7f] p-4 text-white shadow-xl sm:rounded-3xl sm:p-8">
         <div className="pointer-events-none absolute -top-24 -right-24 h-72 w-72 rounded-full bg-amber-400/15 blur-3xl" />
         <div className="pointer-events-none absolute -bottom-24 left-1/3 h-60 w-60 rounded-full bg-sky-400/15 blur-3xl" />
 
-        <div className="relative z-10 grid gap-6 lg:grid-cols-12 lg:items-center">
+        <div className="relative z-10 grid gap-5 sm:gap-6 lg:grid-cols-12 lg:items-center">
           <div className="lg:col-span-8">
-            <div className="mb-3 inline-flex items-center gap-2 rounded-full bg-white/10 px-3 py-1 text-xs font-semibold text-amber-200 ring-1 ring-white/20">
-              <ShieldCheck className="h-3.5 w-3.5" />
+            <div className="mb-3 inline-flex flex-wrap items-center gap-x-2 gap-y-1 rounded-2xl bg-white/10 px-3 py-1 text-[11px] font-semibold text-amber-200 ring-1 ring-white/20 sm:rounded-full sm:text-xs">
+              <ShieldCheck className="h-3.5 w-3.5 shrink-0" />
               <span>Dữ liệu gốc từ {OFFICIAL_HANG_B_SPEC.sourceName}</span>
               <a
                 href={OFFICIAL_HANG_B_SPEC.sourceUrl}
@@ -86,11 +134,11 @@ export function DashboardView({
               </a>
             </div>
 
-            <h1 className="text-2xl leading-tight font-extrabold tracking-tight sm:text-4xl">
+            <h1 className="text-xl leading-tight font-extrabold tracking-tight sm:text-3xl lg:text-4xl">
               Ôn &amp; Thi Thử Lý Thuyết Lái Xe{' '}
               <span className="text-amber-300">Hạng B</span>
             </h1>
-            <p className="mt-2.5 max-w-2xl text-sm leading-relaxed text-slate-200 sm:text-base">
+            <p className="mt-2 max-w-2xl text-xs leading-relaxed text-slate-200 sm:mt-2.5 sm:text-base">
               Đầy đủ <strong>{totalQuestions} câu hỏi</strong> (gồm{' '}
               <strong>{criticalTotal} câu điểm liệt</strong> &amp;{' '}
               <strong>{imageTotal} câu có hình biển báo/sa hình</strong>), phân loại khoa học theo
@@ -98,11 +146,11 @@ export function DashboardView({
               và giải thích chi tiết từng đáp án.
             </p>
 
-            <div className="mt-5 flex flex-wrap gap-3">
+            <div className="mt-4 flex flex-col gap-2.5 sm:mt-5 sm:flex-row sm:flex-wrap sm:gap-3">
               <button
                 type="button"
                 onClick={onStartExam}
-                className="inline-flex cursor-pointer items-center gap-2 rounded-xl bg-amber-400 px-5 py-3 text-sm font-extrabold text-slate-950 shadow-lg shadow-amber-900/20 transition hover:bg-amber-300"
+                className="inline-flex min-h-[46px] w-full cursor-pointer items-center justify-center gap-2 rounded-xl bg-amber-400 px-5 py-3 text-sm font-extrabold text-slate-950 shadow-lg shadow-amber-900/20 transition hover:bg-amber-300 sm:w-auto"
               >
                 <ClipboardCheck className="h-4.5 w-4.5" />
                 Thi thử Đề #{nextExamNumber} (30 câu)
@@ -111,7 +159,7 @@ export function DashboardView({
               <button
                 type="button"
                 onClick={() => onOpenTopic('diem-liet')}
-                className="inline-flex cursor-pointer items-center gap-2 rounded-xl bg-red-600/90 px-4 py-3 text-sm font-bold text-white shadow-sm ring-1 ring-red-400/40 transition hover:bg-red-600"
+                className="inline-flex min-h-[46px] w-full cursor-pointer items-center justify-center gap-2 rounded-xl bg-red-600/90 px-4 py-3 text-sm font-bold text-white shadow-sm ring-1 ring-red-400/40 transition hover:bg-red-600 sm:w-auto"
               >
                 <AlertTriangle className="h-4 w-4" />
                 Luyện {criticalTotal} câu điểm liệt
@@ -119,7 +167,7 @@ export function DashboardView({
               <button
                 type="button"
                 onClick={() => onOpenTopic('bien-bao')}
-                className="inline-flex cursor-pointer items-center gap-2 rounded-xl bg-white/10 px-4 py-3 text-sm font-semibold text-white ring-1 ring-white/25 transition hover:bg-white/20"
+                className="inline-flex min-h-[46px] w-full cursor-pointer items-center justify-center gap-2 rounded-xl bg-white/10 px-4 py-3 text-sm font-semibold text-white ring-1 ring-white/25 transition hover:bg-white/20 sm:w-auto"
               >
                 <BookOpen className="h-4 w-4" />
                 Ôn theo chủ đề

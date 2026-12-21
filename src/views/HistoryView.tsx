@@ -178,30 +178,30 @@ export function HistoryView({
       )}
 
       {/* Sub-tab switch */}
-      <div className="inline-flex rounded-xl bg-white p-1 shadow-2xs ring-1 ring-slate-200">
+      <div className="flex w-full rounded-xl bg-white p-1 shadow-2xs ring-1 ring-slate-200 sm:inline-flex sm:w-auto">
         <button
           type="button"
           onClick={() => setSubTab('history')}
-          className={`inline-flex cursor-pointer items-center gap-2 rounded-lg px-4 py-2 text-sm font-bold transition ${
+          className={`inline-flex min-h-[42px] flex-1 cursor-pointer items-center justify-center gap-1.5 rounded-lg px-3 py-2 text-xs font-bold whitespace-nowrap transition sm:flex-none sm:gap-2 sm:px-4 sm:text-sm ${
             subTab === 'history'
               ? 'bg-[#0f2942] text-white'
               : 'text-slate-600 hover:bg-slate-50 hover:text-slate-900'
           }`}
         >
-          <History className="h-4 w-4" />
-          Lịch sử làm đề ({state.examHistory.length})
+          <History className="h-4 w-4 shrink-0" />
+          Lịch sử ({state.examHistory.length})
         </button>
         <button
           type="button"
           onClick={() => setSubTab('wrong')}
-          className={`inline-flex cursor-pointer items-center gap-2 rounded-lg px-4 py-2 text-sm font-bold transition ${
+          className={`inline-flex min-h-[42px] flex-1 cursor-pointer items-center justify-center gap-1.5 rounded-lg px-3 py-2 text-xs font-bold whitespace-nowrap transition sm:flex-none sm:gap-2 sm:px-4 sm:text-sm ${
             subTab === 'wrong'
               ? 'bg-red-600 text-white'
               : 'text-slate-600 hover:bg-slate-50 hover:text-slate-900'
           }`}
         >
-          <AlertTriangle className="h-4 w-4" />
-          Kho câu hay làm sai ({wrongQuestions.length})
+          <AlertTriangle className="h-4 w-4 shrink-0" />
+          Câu sai ({wrongQuestions.length})
         </button>
       </div>
 
@@ -225,10 +225,10 @@ export function HistoryView({
                   Chưa có dữ liệu thi thử để vẽ biểu đồ.
                 </div>
               ) : (
-                <div className="w-full overflow-x-auto">
+                <div className="w-full">
                   <svg
-                    viewBox="0 0 600 210"
-                    className="h-52 w-full min-w-[360px]"
+                    viewBox="0 0 600 220"
+                    className="h-auto w-full"
                     role="img"
                     aria-label="Biểu đồ điểm số các đề thi"
                   >
@@ -431,31 +431,33 @@ export function HistoryView({
                       </div>
                     </div>
 
-                    <div className="flex items-center gap-2">
+                    <div className="flex w-full flex-wrap items-center justify-between gap-2 sm:w-auto sm:justify-end">
                       <span
-                        className={`mr-2 text-xl font-extrabold ${
+                        className={`text-xl font-extrabold sm:mr-2 ${
                           exam.passed ? 'text-emerald-700' : 'text-red-600'
                         }`}
                       >
                         {exam.correctCount}/30
                       </span>
-                      <button
-                        type="button"
-                        onClick={() => onReviewExam(exam)}
-                        className="inline-flex cursor-pointer items-center gap-1.5 rounded-xl bg-[#0f2942] px-3.5 py-2 text-xs font-bold text-white transition hover:bg-[#1a4d80]"
-                      >
-                        <Eye className="h-3.5 w-3.5" />
-                        Xem giải thích
-                      </button>
-                      <button
-                        type="button"
-                        onClick={() => onRetryExam(exam)}
-                        className="inline-flex cursor-pointer items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3 py-2 text-xs font-bold text-slate-700 transition hover:bg-slate-100"
-                        title="Làm lại đề này"
-                      >
-                        <RotateCcw className="h-3.5 w-3.5" />
-                        Làm lại
-                      </button>
+                      <div className="flex items-center gap-2">
+                        <button
+                          type="button"
+                          onClick={() => onReviewExam(exam)}
+                          className="inline-flex min-h-[38px] cursor-pointer items-center gap-1.5 rounded-xl bg-[#0f2942] px-3.5 py-2 text-xs font-bold text-white transition hover:bg-[#1a4d80]"
+                        >
+                          <Eye className="h-3.5 w-3.5" />
+                          Xem giải thích
+                        </button>
+                        <button
+                          type="button"
+                          onClick={() => onRetryExam(exam)}
+                          className="inline-flex min-h-[38px] cursor-pointer items-center gap-1.5 rounded-xl border border-slate-200 bg-white px-3 py-2 text-xs font-bold text-slate-700 transition hover:bg-slate-100"
+                          title="Làm lại đề này"
+                        >
+                          <RotateCcw className="h-3.5 w-3.5" />
+                          Làm lại
+                        </button>
+                      </div>
                     </div>
                   </div>
                 ))}

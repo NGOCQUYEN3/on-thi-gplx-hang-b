@@ -218,8 +218,8 @@ export function ExamResultView({
       </section>
 
       {/* Filter Tabs */}
-      <div className="flex flex-wrap items-center justify-between gap-3 rounded-2xl border border-slate-200 bg-white p-3.5 shadow-2xs">
-        <div className="flex flex-wrap gap-2">
+      <div className="rounded-2xl border border-slate-200 bg-white p-3 shadow-2xs sm:p-3.5">
+        <div className="no-scrollbar flex flex-nowrap gap-2 overflow-x-auto pb-0.5 sm:flex-wrap sm:pb-0">
           {(
             [
               ['wrong', `Câu sai & bỏ trống (${record.wrongCount + record.unansweredCount})`],
@@ -232,7 +232,7 @@ export function ExamResultView({
               key={id}
               type="button"
               onClick={() => setFilter(id)}
-              className={`cursor-pointer rounded-xl px-3.5 py-2 text-xs font-bold transition ${
+              className={`min-h-[38px] shrink-0 cursor-pointer rounded-xl px-3.5 py-2 text-xs font-bold whitespace-nowrap transition ${
                 filter === id
                   ? id === 'wrong' || id === 'critical'
                     ? 'bg-red-600 text-white'
@@ -330,14 +330,14 @@ export function ExamResultView({
                     return (
                       <div
                         key={opt.id}
-                        className={`flex items-start gap-3 rounded-xl border p-3 text-sm ${cls}`}
+                        className={`flex flex-wrap items-start gap-2.5 rounded-xl border p-3 text-sm sm:flex-nowrap sm:gap-3 ${cls}`}
                       >
                         <span
                           className={`flex h-6 w-6 shrink-0 items-center justify-center rounded-md text-xs font-extrabold ${badge}`}
                         >
                           {optionLetter(oIdx)}
                         </span>
-                        <span className="flex-1 leading-relaxed font-medium">{opt.text}</span>
+                        <span className="min-w-0 flex-1 leading-relaxed font-medium">{opt.text}</span>
                         {isRightOpt && (
                           <span className="shrink-0 rounded-full bg-emerald-600/15 px-2 py-0.5 text-[10px] font-extrabold text-emerald-800">
                             ĐÁP ÁN ĐÚNG

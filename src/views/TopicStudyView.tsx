@@ -9,6 +9,7 @@ import {
   ChevronRight,
   Eye,
   Filter,
+  Grid2x2,
   Search,
   Sparkles,
   XCircle,
@@ -49,6 +50,7 @@ export function TopicStudyView({
   const [mode, setMode] = useState<PracticeMode>('practice');
   const [currentIdx, setCurrentIdx] = useState(0);
   const [localChoices, setLocalChoices] = useState<Record<number, number>>({});
+  const [mobilePaletteOpen, setMobilePaletteOpen] = useState(false);
 
   // Reset filters when switching topics
   useEffect(() => {
@@ -325,8 +327,8 @@ export function TopicStudyView({
 
       {/* Filters */}
       <div className="space-y-2.5 rounded-2xl border border-slate-200 bg-white p-3.5 shadow-2xs">
-        <div className="flex flex-wrap items-center gap-2.5">
-          <div className="relative min-w-[200px] flex-1">
+        <div className="flex flex-col gap-2.5 sm:flex-row sm:flex-wrap sm:items-center">
+          <div className="relative min-w-0 flex-1 sm:min-w-[200px]">
             <Search className="pointer-events-none absolute top-1/2 left-3 h-4 w-4 -translate-y-1/2 text-slate-400" />
             <input
               type="text"
@@ -335,13 +337,13 @@ export function TopicStudyView({
                 setSearch(e.target.value);
                 setCurrentIdx(0);
               }}
-              placeholder="Tìm theo nội dung câu hỏi, đáp án hoặc số câu..."
-              className="w-full rounded-xl border border-slate-200 bg-slate-50 py-2 pr-3 pl-9 text-sm text-slate-800 outline-none transition focus:border-blue-400 focus:bg-white"
+              placeholder="Tìm theo nội dung, đáp án hoặc số câu..."
+              className="min-h-[42px] w-full rounded-xl border border-slate-200 bg-slate-50 py-2 pr-3 pl-9 text-sm text-slate-800 outline-none transition focus:border-blue-400 focus:bg-white"
             />
           </div>
 
-          <div className="flex flex-wrap items-center gap-1.5">
-            <Filter className="mr-0.5 h-3.5 w-3.5 text-slate-400" />
+          <div className="no-scrollbar flex items-center gap-1.5 overflow-x-auto pb-0.5 sm:flex-wrap sm:pb-0">
+            <Filter className="mr-0.5 h-3.5 w-3.5 shrink-0 text-slate-400" />
             {(
               [
                 ['all', 'Tất cả'],
@@ -357,7 +359,7 @@ export function TopicStudyView({
                   setStatusFilter(id);
                   setCurrentIdx(0);
                 }}
-                className={`cursor-pointer rounded-lg px-2.5 py-1.5 text-xs font-semibold transition ${
+                className={`min-h-[34px] shrink-0 cursor-pointer rounded-lg px-2.5 py-1.5 text-xs font-semibold whitespace-nowrap transition ${
                   statusFilter === id
                     ? 'bg-[#0f2942] text-white'
                     : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
@@ -370,14 +372,14 @@ export function TopicStudyView({
         </div>
 
         {subTopics.length > 1 && (
-          <div className="flex flex-wrap items-center gap-1.5 border-t border-slate-100 pt-2.5">
+          <div className="no-scrollbar flex flex-nowrap items-center gap-1.5 overflow-x-auto border-t border-slate-100 pt-2.5 pb-1 sm:flex-wrap sm:pb-0">
             <button
               type="button"
               onClick={() => {
                 setSubTopicFilter('all');
                 setCurrentIdx(0);
               }}
-              className={`cursor-pointer rounded-full px-3 py-1 text-[11px] font-bold transition ${
+              className={`shrink-0 cursor-pointer rounded-full px-3 py-1.5 text-[11px] font-bold whitespace-nowrap transition ${
                 subTopicFilter === 'all'
                   ? 'bg-blue-700 text-white'
                   : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
@@ -395,7 +397,7 @@ export function TopicStudyView({
                     setSubTopicFilter(st);
                     setCurrentIdx(0);
                   }}
-                  className={`cursor-pointer rounded-full px-3 py-1 text-[11px] font-bold transition ${
+                  className={`shrink-0 cursor-pointer rounded-full px-3 py-1.5 text-[11px] font-bold whitespace-nowrap transition ${
                     subTopicFilter === st
                       ? 'bg-blue-700 text-white'
                       : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
@@ -521,7 +523,7 @@ export function TopicStudyView({
                           opt.id === currentQuestion.correctOptionId,
                         );
                       }}
-                      className={`flex w-full cursor-pointer items-start gap-3 rounded-xl border p-3.5 text-left transition ${classes}`}
+                      className={`flex min-h-[48px] w-full cursor-pointer items-start gap-3 rounded-xl border p-3.5 text-left transition ${classes}`}
                     >
                       <span
                         className={`flex h-7 w-7 shrink-0 items-center justify-center rounded-lg text-xs font-extrabold ${badgeClasses}`}
@@ -578,11 +580,27 @@ export function TopicStudyView({
             )}
           </div>
 
-          {/* Question Grid Navigator */}
+          {/* Question Grid Navigator (collapsible on mobile) */}
           <aside className="lg:col-span-4">
-            <div className="sticky top-24 rounded-2xl border border-slate-200 bg-white p-4 shadow-2xs">
-              <div className="mb-3 flex items-center justify-between">
-                <h3 className="text-sm font-bold text-slate-900">Danh sách câu hỏi</h3>
+            <div className="lg:sticky lg:top-24 rounded-2xl border border-slate-200 bg-white p-4 shadow-2xs">
+              <button
+                type="button"
+                onClick={() => setMobilePaletteOpen((v) => !v)}
+                className="flex w-full cursor-pointer items-center justify-between lg:hidden"
+                aria-expanded={mobilePaletteOpen}
+              >
+                <span className="inline-flex items-center gap-2 text-sm font-bold text-slate-900">
+                  <Grid2x2 className="h-4 w-4 text-blue-700" />
+                  Bảng chọn câu ({currentIdx + 1}/{filteredPool.length})
+                </span>
+                <span className="rounded-lg bg-slate-100 px-2.5 py-1 text-xs font-bold text-slate-600">
+                  {mobilePaletteOpen ? 'Thu gọn' : 'Mở bảng'}
+                </span>
+              </button>
+
+              <div className={`${mobilePaletteOpen ? 'mt-3 block' : 'hidden'} lg:mt-0 lg:block`}>
+                <div className="mb-3 hidden items-center justify-between lg:flex">
+                  <h3 className="text-sm font-bold text-slate-900">Danh sách câu hỏi</h3>
                 <span className="text-xs font-semibold text-slate-500">
                   {filteredPool.length} câu
                 </span>
@@ -639,6 +657,7 @@ export function TopicStudyView({
                 <span className="inline-flex items-center gap-1">
                   <span className="h-2 w-2 rounded-full bg-amber-400" /> Đánh dấu
                 </span>
+              </div>
               </div>
             </div>
           </aside>
