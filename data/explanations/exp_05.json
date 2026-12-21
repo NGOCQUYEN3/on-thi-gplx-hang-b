@@ -1,0 +1,327 @@
+{
+  "261": {
+    "summary": "Không được phép rẽ trái hoặc rẽ phải khi gặp tổ hợp biển P.105 kèm biển phụ S.503b.",
+    "detail": "Trong hình gồm biển chính P.105 (Cấm xe ô tô và xe mô tô) đặt phía trên biển phụ S.503b (Hướng tác dụng của biển — mũi tên ngang hai đầu chỉ sang trái và phải). Theo QCVN 41:2024/BGTVT, biển P.105 cấm tất cả các loại xe cơ giới và xe mô tô đi qua (trừ xe ưu tiên theo luật định), bao gồm cả xe mô tô ba bánh chở hàng. Biển phụ S.503b quy định hướng tác dụng cấm nằm về cả hai phía bên trái và bên phải sau nơi đặt biển (vuông góc với chiều đi). Vì vậy, xe mô tô ba bánh chở hàng không được phép rẽ trái hoặc rẽ phải; đáp án \"Được phép.\" là sai vì bỏ qua hiệu lực của biển P.105 đối với xe mô tô ba bánh.",
+    "tip": "Biển P.105 cấm cả ô tô và mô tô (2 bánh, 3 bánh); mũi tên ngang 2 đầu S.503b nghĩa là cấm rẽ cả trái lẫn phải."
+  },
+  "262": {
+    "summary": "Có — biển báo này có hiệu lực đối với cả xe mô tô hai bánh và xe mô tô ba bánh chở hàng.",
+    "detail": "Biển chính trong hình là biển P.105 (Cấm xe ô tô và xe mô tô) kết hợp với biển phụ S.503b (mũi tên ngang chỉ sang cả bên trái và bên phải). Theo QCVN 41:2024/BGTVT, biển P.105 cấm mọi loại xe cơ giới và xe mô tô đi vào đoạn đường áp dụng lệnh cấm (trừ xe ưu tiên theo luật định), do đó có hiệu lực trực tiếp với cả xe mô tô hai bánh lẫn xe mô tô ba bánh chở hàng ở hai hướng trái và phải. Đáp án \"Không.\" bị loại vì nhầm lẫn rằng xe chở hàng hoặc xe ba bánh được miễn trừ khỏi nhóm xe mô tô chịu tác dụng của biển P.105.",
+    "tip": "Biển P.105 (hình ô tô + mô tô) áp dụng cho tất cả mô tô 2 bánh và 3 bánh, chỉ trừ xe ưu tiên và xe gắn máy."
+  },
+  "263": {
+    "summary": "Cấm các loại xe cơ giới và xe mô tô (trừ xe ưu tiên theo luật định) đi về bên trái và bên phải.",
+    "detail": "Tổ hợp trong hình gồm biển P.105 (Cấm xe ô tô và xe mô tô) và biển phụ S.503b (Hướng tác dụng của biển — mũi tên ngang hai đầu chỉ sang trái và phải). Theo QCVN 41:2024/BGTVT, biển P.105 cấm các loại xe cơ giới và xe mô tô (trừ xe ưu tiên theo luật định) lưu thông, còn biển phụ S.503b chỉ rõ hướng bị cấm là về cả phía bên trái lẫn bên phải (hướng vuông góc với chiều xe đi tới). Phương án \"Cấm xe cơ giới (trừ xe ưu tiên theo luật định) đi thẳng.\" sai vì mũi tên ngang không chỉ hướng đi thẳng mà chỉ trái – phải; phương án \"Hướng trái và phải không cấm xe cơ giới.\" sai hoàn toàn về ý nghĩa biển cấm.",
+    "tip": "Mũi tên ngang hai đầu S.503b = tác dụng về bên trái và bên phải; không phải cấm đi thẳng."
+  },
+  "264": {
+    "summary": "Biển phụ S.501 cho biết chiều dài đoạn đường cấm bóp còi bắt đầu từ nơi đặt biển (500 m).",
+    "detail": "Trong hình gồm biển P.128 (Cấm sử dụng còi) đặt phía trên biển phụ S.501 (Phạm vi tác dụng của biển — ghi \"500m\" kèm hai mũi tên thẳng đứng hướng lên ở hai bên). Theo QCVN 41:2024/BGTVT, biển phụ S.501 có hai mũi tên hai bên biểu thị chiều dài đoạn đường mà hiệu lực của biển chính áp dụng tính từ vị trí đặt biển trở đi (ở đây là đoạn đường dài 500 m cấm bấm còi). Đáp án \"Báo khoảng cách đến nơi cấm bóp còi.\" sai vì biển chỉ khoảng cách không có hai mũi tên (đó là biển S.502). Đáp án \"Báo cấm dùng còi có độ vang xa 500m.\" sai vì biển báo không quy định cường độ hay tầm vang âm thanh của còi.",
+    "tip": "Phân biệt nhanh: biển phụ có 2 mũi tên dọc (S.501) = CHIỀU DÀI đoạn đường áp dụng; không có mũi tên (S.502) = KHOẢNG CÁCH đến đối tượng."
+  },
+  "265": {
+    "summary": "Không được phép bấm còi trong chiều dài đoạn đường 500 m tính từ nơi đặt biển.",
+    "detail": "Hình vẽ hiển thị biển cấm P.128 (Cấm sử dụng còi) đặt trên biển phụ S.501 (Phạm vi tác dụng của biển, ghi \"500m\" kèm hai mũi tên hướng lên hai bên). Theo QCVN 41:2024/BGTVT, hiệu lực cấm bóp còi bắt đầu ngay tại vị trí đặt biển và kéo dài suốt 500 m tiếp theo, áp dụng đối với mọi loại xe cơ giới đi qua khu vực này (thường đặt gần bệnh viện, trường học, khu vực cần giữ yên tĩnh). Do đó người lái xe không được phép bấm còi trong phạm vi 500 m đó; đáp án \"Được phép.\" là sai vì vi phạm lệnh cấm của biển P.128.",
+    "tip": "Thấy biển P.128 (hình cái kèn gạch đỏ) kèm S.501 (500 m có 2 mũi tên) → tuyệt đối không bấm còi suốt 500 m từ biển."
+  },
+  "266": {
+    "summary": "Xe mô tô hai bánh được đi vào đoạn đường có đặt Biển 1 và Biển 3.",
+    "detail": "Cả ba biển đều dùng biển chính P.101 (Đường cấm — vòng tròn viền đỏ, nền trắng trống) kết hợp với biển phụ S.505a (Loại xe) bên dưới để chỉ cấm riêng loại xe được vẽ ở biển phụ: Biển 1 có biển phụ hình xe ô tô con (chỉ cấm ô tô con); Biển 2 có biển phụ hình xe mô tô (chỉ cấm xe mô tô); Biển 3 có biển phụ hình xe ô tô tải (chỉ cấm ô tô tải). Theo QCVN 41:2024/BGTVT, xe mô tô hai bánh không thuộc đối tượng cấm của Biển 1 và Biển 3 nên được phép đi vào. Các đáp án có chứa Biển 2 đều bị loại vì Biển 2 cấm trực tiếp xe mô tô.",
+    "tip": "Biển P.101 trống kèm biển phụ S.505a: VẼ XE NÀO THÌ CẤM XE ĐÓ. Xe mô tô chỉ bị cấm ở Biển 2."
+  },
+  "267": {
+    "summary": "Xe mô tô hai bánh không được đi vào đoạn đường đặt Biển 2.",
+    "detail": "Ba biển trong hình đều là biển P.101 (Đường cấm) kết hợp với biển phụ S.505a (Loại xe), theo đó lệnh cấm chỉ áp dụng riêng cho loại phương tiện vẽ trên biển phụ: Biển 1 chỉ cấm xe ô tô con, Biển 2 chỉ cấm xe mô tô, Biển 3 chỉ cấm xe ô tô tải. Do Biển 2 có hình xe mô tô ở biển phụ nên xe mô tô hai bánh không được phép đi vào. Đáp án \"Biển 1.\" và \"Biển 3.\" đều sai vì hai biển đó lần lượt chỉ cấm ô tô con và ô tô tải, không cấm xe mô tô hai bánh.",
+    "tip": "P.101 + biển phụ S.505a: nhìn hình ở biển phụ — Biển 2 vẽ xe mô tô nên cấm xe mô tô."
+  },
+  "268": {
+    "summary": "Ba biển này có hiệu lực cấm các loại xe vẽ ở biển phụ đi vào.",
+    "detail": "Trong hình là ba biển P.101 (Đường cấm) kết hợp với biển phụ S.505a (Loại xe): Biển 1 kèm hình ô tô con, Biển 2 kèm hình xe mô tô, Biển 3 kèm hình ô tô tải. Theo QCVN 41:2024/BGTVT, khi đặt biển phụ S.505a bên dưới biển báo cấm thì biển chính chỉ có hiệu lực cấm đối với đúng loại xe được minh họa ở biển phụ. Phương án \"Cấm các loại xe cơ giới đi vào trừ loại xe ở biển phụ.\" là sai hoàn toàn vì hiểu ngược chức năng của biển phụ S.505a (S.505a là biển chỉ loại xe bị cấm, không phải biển ngoại lệ trừ ra).",
+    "tip": "Biển phụ S.505a dưới biển cấm nghĩa là \"CHỈ CẤM\" loại xe có hình vẽ trên biển phụ, không phải \"trừ xe đó\"."
+  },
+  "269": {
+    "summary": "Biển 1 báo hiệu chiều dài đoạn đường phải giữ cự ly tối thiểu giữa hai xe (800 m).",
+    "detail": "Cả hai biển đều có biển chính P.121 (Cự ly tối thiểu giữa hai xe, ghi 8 m — cấm xe ô tô đi cách nhau nhỏ hơn 8 m). Sự khác biệt nằm ở biển phụ: Biển 1 dùng biển phụ S.501 (Phạm vi tác dụng của biển, ghi \"↑ 800m ↑\" có hai mũi tên thẳng đứng hai bên) để báo CHIỀU DÀI đoạn đường phải giữ cự ly tối thiểu là 800 m bắt đầu từ nơi đặt biển; Biển 2 dùng biển phụ S.502 (Khoảng cách đến đối tượng báo hiệu, ghi \"200m\" không có mũi tên) để báo khoảng cách thực tế từ nơi đặt biển đến vị trí bắt đầu áp dụng. Vì vậy chỉ Biển 1 đúng; các đáp án chọn Biển 2 hoặc cả hai đều sai.",
+    "tip": "Nhớ cặp S.501 / S.502: có 2 mũi tên dọc (Biển 1) = chiều dài đoạn đường áp dụng; không mũi tên (Biển 2) = khoảng cách tới nơi áp dụng."
+  },
+  "270": {
+    "summary": "Biển 2 báo hiệu khoảng cách thực tế từ nơi đặt biển đến nơi cần giữ cự ly tối thiểu giữa hai xe (200 m).",
+    "detail": "Hai biển cùng có biển chính P.121 (Cự ly tối thiểu giữa hai xe — 8 m), nhưng đi kèm hai biển phụ khác nhau theo QCVN 41:2024/BGTVT: Biển 1 gắn biển phụ S.501 (\"↑ 800m ↑\" có hai mũi tên dọc) chỉ chiều dài đoạn đường hiệu lực là 800 m; Biển 2 gắn biển phụ S.502 (\"200m\" không có mũi tên) chỉ khoảng cách thực tế 200 m từ vị trí đặt biển đến đoạn đường bắt đầu phải giữ cự ly tối thiểu. Do câu hỏi hỏi về \"khoảng cách thực tế đến nơi cần cự ly tối thiểu\", đáp án đúng là Biển 2; chọn Biển 1 hoặc cả hai đều bị loại.",
+    "tip": "Khoảng cách thực tế → chọn biển phụ KHÔNG có mũi tên (S.502, Biển 2)."
+  },
+  "271": {
+    "summary": "Biển báo cấm dừng xe và cấm đỗ xe theo hướng bên phải.",
+    "detail": "Hình vẽ gồm biển chính P.130 (Cấm dừng xe và đỗ xe — hình tròn viền đỏ, nền xanh lam với hai vạch chéo đỏ tạo chữ X) kết hợp biển phụ S.503a (Hướng tác dụng của biển — mũi tên nằm ngang chỉ sang phải). Theo QCVN 41:2024/BGTVT, biển P.130 cấm các loại xe cơ giới dừng và đỗ (trừ xe ưu tiên theo luật định), và biển phụ S.503a quy định phạm vi cấm nằm về phía bên phải từ nơi đặt biển (vuông góc với hướng đi). Phương án \"Cấm dừng xe về hướng bên trái.\" sai vì mũi tên chỉ sang phải và thiếu nội dung cấm đỗ; phương án \"Được phép đỗ xe và dừng xe theo hướng bên phải.\" sai hoàn toàn vì đây là biển cấm.",
+    "tip": "Chữ X đỏ (P.130) = cấm CẢ DỪNG lẫn ĐỖ; 1 gạch chéo đỏ (P.131) = chỉ cấm ĐỖ. Mũi tên phải → cấm bên phải."
+  },
+  "272": {
+    "summary": "Không được phép đỗ xe, dừng xe theo hướng bên phải.",
+    "detail": "Tổ hợp biển gồm biển P.130 (Cấm dừng xe và đỗ xe — chữ X đỏ trên nền xanh viền đỏ) và biển phụ S.503a (mũi tên ngang chỉ sang bên phải). Theo QCVN 41:2024/BGTVT, cả hành vi dừng xe lẫn đỗ xe đều bị cấm ở hướng bên phải tính từ vị trí đặt biển (trừ xe ưu tiên theo quy định). Phân biệt với biển P.131a (chỉ 1 vạch chéo đỏ) là chỉ cấm đỗ chứ vẫn được dừng. Do đó đáp án \"Không được phép.\" là chính xác, còn \"Được phép.\" là sai.",
+    "tip": "P.130 có 2 nét gạch chéo (X) → \"cấm đôi\" cả dừng và đỗ. Nhìn hướng mũi tên S.503a → cấm bên phải."
+  },
+  "273": {
+    "summary": "Không được phép đi vào nếu tổng chiều dài cả xe, moóc và hàng lớn hơn 14 m.",
+    "detail": "Biển báo trong hình là biển P.120 (Hạn chế chiều dài xe cơ giới kéo theo rơ-moóc hoặc sơ-mi rơ-moóc) có trị số ghi trên biển là 14 m (vẽ hình xe đầu kéo kéo moóc kèm mũi tên hai đầu và số 14 m). Theo QCVN 41:2024/BGTVT, biển P.120 cấm tất cả các loại xe cơ giới kéo theo rơ-moóc (kể cả ô tô sơ-mi rơ-moóc và các xe được ưu tiên kéo moóc theo quy định) có chiều dài toàn bộ gồm xe, moóc và hàng hóa lớn hơn trị số ghi trên biển đi qua. Vì đề bài nêu chiều dài toàn bộ lớn hơn 14 m nên xe không được phép đi vào; đáp án \"Được phép.\" là sai.",
+    "tip": "Phân biệt P.119 (hình 1 xe đơn: hạn chế chiều dài xe) và P.120 (xe kéo moóc: hạn chế chiều dài cả đoàn xe, moóc và hàng)."
+  },
+  "274": {
+    "summary": "Không được phép đi vào vì hàng hóa xếp vượt quá giới hạn cho phép (mỗi phía quá 10% chiều dài toàn bộ thân xe).",
+    "detail": "Biển trong hình là biển P.120 (Hạn chế chiều dài xe cơ giới kéo theo rơ-moóc hoặc sơ-mi rơ-moóc, tối đa 14 m). Dù đề bài nêu tổng chiều dài cả xe và hàng nhỏ hơn 14 m (không vi phạm trị số của biển P.120), nhưng hàng hóa chở vượt quá phía trước và phía sau thùng xe mỗi phía trên 10% chiều dài toàn bộ thân xe. Theo quy định về xếp hàng hóa trên phương tiện giao thông đường bộ, chiều dài hàng hóa xếp trên xe không được vượt quá 10% chiều dài toàn bộ thân xe mỗi phía (và phải đảm bảo an toàn, không che khuất đèn, biển số). Do vi phạm quy định xếp hàng quá khổ, xe không được phép đi vào; đáp án \"Được phép.\" là sai vì chỉ xét điều kiện 14 m trên biển mà quên luật xếp hàng.",
+    "tip": "Câu bẫy rất hay thi: hễ thấy \"hàng vượt quá phía trước và sau thùng xe... quá 10%\" → luôn chọn KHÔNG ĐƯỢC PHÉP dù nhỏ hơn 14 m!"
+  },
+  "275": {
+    "summary": "Biển P.107a có ý nghĩa \"Cấm xe ô tô khách\".",
+    "detail": "Biển trong hình là biển báo cấm P.107a (Cấm xe ô tô khách — hình tròn viền đỏ, nền trắng, ở giữa vẽ hình chiếc xe ô tô khách nhìn ngang có vạch chéo đỏ từ góc trên trái xuống góc dưới phải). Theo QCVN 41:2024/BGTVT, biển P.107a cấm xe ô tô chở khách đi qua (trừ xe ưu tiên theo luật định), nhưng KHÔNG cấm xe buýt. Đáp án \"Cấm ô tô buýt.\" bị loại vì biển cấm xe buýt có ký hiệu riêng (P.107b vẽ đầu xe buýt và chữ BUÝT hoặc hình xe buýt chuyên biệt); đáp án \"Cấm xe ô tô con.\" bị loại vì biển cấm ô tô con là P.103a (hình đầu xe con nhỏ).",
+    "tip": "Nhìn ngang thân dài có hàng cửa kính = xe ô tô khách (P.107a). Lưu ý: biển P.107a KHÔNG cấm xe buýt."
+  },
+  "276": {
+    "summary": "Biển P.118 có ý nghĩa \"Hạn chế chiều ngang của xe và hàng\" (không quá 3,2 m).",
+    "detail": "Biển báo trong hình là biển P.118 (Hạn chế chiều ngang xe — hình tròn viền đỏ, nền trắng, hai tam giác đen ở hai bên trái – phải hướng mũi vào nhau, ở giữa ghi số \"3,2m\"). Theo QCVN 41:2024/BGTVT, biển này cấm các loại xe (cơ giới và thô sơ), kể cả xe được ưu tiên theo quy định, có chiều ngang toàn bộ (kể cả xe và hàng hóa) vượt quá 3,2 m đi qua. Hai phương án còn lại bị loại vì: hạn chế chiều cao (P.117) có hai tam giác ở trên và dưới chỉ vào nhau; hạn chế chiều dài (P.119/P.120) có hình xe kèm mũi tên ngang bên dưới thân xe.",
+    "tip": "Tam giác chỉ ngang trái – phải = hạn chế chiều NGANG (P.118). Tam giác chỉ dọc trên – dưới = hạn chế chiều CAO (P.117)."
+  },
+  "277": {
+    "summary": "Biển 1 là biển \"Tốc độ tối đa cho phép về ban đêm\" (70 km/h từ 22:00 đến 5:00).",
+    "detail": "Trong hình gồm hai biển tốc độ dễ nhầm lẫn: Biển 1 là biển P.127a (Tốc độ tối đa cho phép về ban đêm — bảng chữ nhật nền trắng, viền đen, phía trên có hình tròn đỏ nền đen chữ \"ĐÊM 70\", phía dưới ghi khung giờ \"22:00 - 5:00\"), áp dụng giới hạn tốc độ tối đa ban đêm (thường trên tuyến đường qua khu đông dân cư); Biển 2 là biển P.127 (Tốc độ tối đa cho phép, 50 km/h), áp dụng cả ngày lẫn đêm chứ không riêng ban đêm. Do đó đáp án Biển 2 và Cả hai biển đều bị loại.",
+    "tip": "Biển P.127a luôn có nền đen, chữ trắng \"ĐÊM ...\" và khung giờ \"22:00 - 5:00\"."
+  },
+  "278": {
+    "summary": "Biển 1 là biển \"Bắt đầu khu đông dân cư\" (R.420).",
+    "detail": "Trong hình là cặp biển hiệu lệnh R.420 và R.421 theo QCVN 41:2024/BGTVT: Biển 1 là R.420 (Bắt đầu khu đông dân cư — hình chữ nhật nền xanh lam, vẽ hình bóng các tòa nhà màu trắng), báo hiệu bắt đầu đoạn đường vào khu dân cư và buộc người lái xe tuân thủ quy định tốc độ, còi, quy tắc đi đường áp dụng trong khu đông dân cư; Biển 2 là R.421 (Hết khu đông dân cư — giống R.420 nhưng có thêm vạch chéo đỏ từ góc dưới trái lên góc trên phải), báo hiệu chấm dứt đoạn đường khu đông dân cư. Vì vậy chọn Biển 2 là sai.",
+    "tip": "Không gạch đỏ = BẮT ĐẦU (R.420). Có vạch gạch chéo đỏ = HẾT/KẾT THÚC (R.421)."
+  },
+  "279": {
+    "summary": "Biển 2 là biển báo hiệu hạn chế tốc độ tối đa không vượt quá trị số ghi trên biển (50 km/h).",
+    "detail": "Cần phân biệt rõ hai biển hình tròn trong hình theo QCVN 41:2024/BGTVT: Biển 1 là biển hiệu lệnh R.306 (Tốc độ tối thiểu cho phép — nền xanh lam, số 60 màu trắng), bắt buộc xe cơ giới chạy KHÔNG NHỎ HƠN 60 km/h trong điều kiện thuận lợi; Biển 2 là biển cấm P.127 (Tốc độ tối đa cho phép — nền trắng, viền đỏ, số 50 màu đen), cấm xe cơ giới chạy VƯỢT QUÁ 50 km/h (trừ xe ưu tiên). Do câu hỏi hỏi biển hạn chế tốc độ không vượt quá trị số ghi trên biển nên đáp án đúng là Biển 2; chọn Biển 1 là nhầm giữa tốc độ tối thiểu và tối đa.",
+    "tip": "Viền ĐỎ nền trắng (P.127) = TỐI ĐA (không được chạy quá). Nền XANH số trắng (R.306) = TỐI THIỂU (không được chạy dưới)."
+  },
+  "280": {
+    "summary": "Biển 2 là biển báo hiệu \"Kết thúc đường cao tốc\".",
+    "detail": "Phân biệt ba biển kết thúc trong hình theo QCVN 41:2024/BGTVT: Biển 1 là biển chỉ dẫn I.402 (Hết đoạn đường ưu tiên — hình thoi nền vàng viền trắng có vạch chéo đen); Biển 2 là biển IE.453c (Kết thúc đường cao tốc, trước đây là I.438 — hình chữ nhật nền xanh lá cây, vẽ biểu tượng hai làn cao tốc và cầu vượt màu trắng bị gạch chéo đỏ); Biển 3 là biển R.404a (Hết đường dành cho ô tô — nền xanh lam, vẽ đầu xe ô tô màu trắng bị gạch chéo đỏ). Do đó đáp án đúng là Biển 2; Biển 1 và Biển 3 bị loại vì chỉ báo hết đường ưu tiên hoặc hết đường dành cho ô tô.",
+    "tip": "Đường cao tốc luôn đặc trưng bởi nền XANH LÁ CÂY (kèm hình 2 làn đường + cầu vượt); gạch chéo đỏ = Kết thúc đường cao tốc (Biển 2)."
+  },
+  "281": {
+    "summary": "Số 50 trên biển P.127 chỉ tốc độ tối đa các xe cơ giới được phép chạy (50 km/h).",
+    "detail": "Biển báo trong hình là biển P.127 (Tốc độ tối đa cho phép — hình tròn viền đỏ, nền trắng, số 50 màu đen). Theo QCVN 41:2024/BGTVT, biển này cấm các loại xe cơ giới chạy với tốc độ vượt quá 50 km/h (trừ các xe được ưu tiên theo quy định). Đáp án \"Tốc độ tối thiểu các xe cơ giới được phép chạy.\" bị loại vì biển báo tốc độ tối thiểu là biển hiệu lệnh R.306 (hình tròn nền xanh lam, số màu trắng).",
+    "tip": "Tròn viền ĐỎ (P.127) → tốc độ TỐI ĐA. Tròn nền XANH (R.306) → tốc độ TỐI THIỂU."
+  },
+  "282": {
+    "summary": "Biển 2 chỉ dẫn bắt đầu đường cao tốc phân làn đường có tốc độ khác nhau.",
+    "detail": "Hình vẽ gồm hai biển liên quan đến đường cao tốc theo QCVN 41:2024/BGTVT: Biển 1 là biển báo nguy hiểm W.238 (Đường cao tốc phía trước — hình tam giác đều viền đỏ, nền vàng, vẽ hai làn đường có cầu vượt màu đen), đặt trên đường nhánh để báo trước sắp kết nối vào đường cao tốc chứ không phân làn tốc độ; Biển 2 là biển chỉ dẫn IE.452 (nền xanh lá cây, hiển thị hai làn với mũi tên trắng hướng xuống kèm tốc độ tối đa 120 km/h bên trái và tốc độ tối thiểu 60 km/h bên phải), dùng để chỉ dẫn bắt đầu đường cao tốc phân làn đường có tốc độ khác nhau. Do đó Biển 1 và Cả hai biển đều bị loại.",
+    "tip": "Tam giác vàng (W.238) = chỉ báo sắp gặp cao tốc. Bảng xanh lá có 120 / 60 và mũi tên làn (IE.452) = bắt đầu cao tốc phân làn tốc độ."
+  },
+  "283": {
+    "summary": "Biển R.306 báo hiệu tốc độ tối thiểu cho phép các xe cơ giới chạy (60 km/h).",
+    "detail": "Biển báo trong hình là biển hiệu lệnh R.306 (Tốc độ tối thiểu cho phép — hình tròn nền xanh lam, chữ số 60 màu trắng). Theo QCVN 41:2024/BGTVT, biển buộc các xe cơ giới phải chạy với tốc độ không nhỏ hơn 60 km/h trong điều kiện giao thông thuận lợi và an toàn. Phương án \"Báo hiệu tốc độ tối đa cho phép các xe cơ giới chạy.\" bị loại vì đó là ý nghĩa của biển báo cấm P.127 (hình tròn viền đỏ, nền trắng, số màu đen).",
+    "tip": "Màu XANH = phải chạy TỐI THIỂU (R.306). Viền ĐỎ = không chạy quá TỐI ĐA (P.127)."
+  },
+  "284": {
+    "summary": "Gặp Biển 1 (W.224 — Đường người đi bộ cắt ngang), người lái xe phải giảm tốc độ và nhường đường cho người đi bộ.",
+    "detail": "Phân biệt ba biển về người đi bộ theo QCVN 41:2024/BGTVT: Biển 1 là biển báo nguy hiểm W.224 (Đường người đi bộ cắt ngang — tam giác viền đỏ nền vàng, hình người đi trên vạch qua đường), báo trước sắp tới phần đường cho người đi bộ sang ngang nên lái xe phải giảm tốc độ và nhường đường; Biển 2 là biển cấm P.112 (Cấm người đi bộ — tròn viền đỏ gạch chéo đỏ); Biển 3 là biển hiệu lệnh R.305 (Đường dành cho người đi bộ — tròn nền xanh lam, các loại xe không được đi vào). Vì vậy chọn Biển 2 hoặc Biển 3 đều sai.",
+    "tip": "Nhớ bộ 3 người đi bộ: Tam giác vàng (W.224) = nhường đường; Tròn đỏ (P.112) = cấm người đi bộ; Tròn xanh (R.305) = đường dành riêng."
+  },
+  "285": {
+    "summary": "Biển 3 (R.305) chỉ đường dành cho người đi bộ, các loại xe không được đi vào.",
+    "detail": "Cả ba biển đều có hình người đi bộ nhưng ý nghĩa hoàn toàn khác nhau theo QCVN 41:2024/BGTVT: Biển 1 là W.224 (Đường người đi bộ cắt ngang — tam giác vàng), cảnh báo tài xế nhường đường cho người sang đường; Biển 2 là P.112 (Cấm người đi bộ — tròn viền đỏ có vạch chéo đỏ), cấm người đi bộ đi vào; Biển 3 là R.305 (Đường dành cho người đi bộ — tròn nền xanh lam, hình người đi bộ màu trắng), quy định đường chỉ dành riêng cho người đi bộ, các loại xe cơ giới và thô sơ (trừ xe đạp và xe lăn người khuyết tật theo quy định) không được phép đi vào. Các phương án có Biển 1 hoặc Biển 2 đều bị loại.",
+    "tip": "Đường dành riêng → chọn biển hiệu lệnh tròn nền XANH (R.305, Biển 3)."
+  },
+  "286": {
+    "summary": "Biển 1 (R.304) báo hiệu \"Đường dành cho xe thô sơ\".",
+    "detail": "Phân biệt ba biển trong hình theo QCVN 41:2024/BGTVT: Biển 1 là biển hiệu lệnh R.304 (Đường dành cho xe thô sơ — hình tròn nền xanh lam, vẽ xe đạp và xe ngựa màu trắng), quy định đường dành cho xe thô sơ (kể cả xe người khuyết tật) và người đi bộ, bắt buộc các xe này phải đi trên đường có biển và cấm xe cơ giới đi vào; Biển 2 là biển cấm P.110a (Cấm xe đạp — tròn viền đỏ gạch chéo đỏ); Biển 3 là biển báo nguy hiểm W.226 (Đường người đi xe đạp cắt ngang — tam giác vàng). Do đó chọn Biển 2 hoặc Biển 3 đều sai.",
+    "tip": "Biển hiệu lệnh tròn XANH vẽ xe đạp + xe ngựa = đường dành cho xe thô sơ (R.304, Biển 1)."
+  },
+  "287": {
+    "summary": "Cả ba biển đều báo hiệu sắp đến chỗ giao nhau nguy hiểm.",
+    "detail": "Theo QCVN 41:2024/BGTVT, cả ba biển trong hình đều thuộc nhóm biển báo nguy hiểm và cảnh báo tại các vị trí giao nhau: Biển 1 là W.210 (Giao nhau với đường sắt có rào chắn — tam giác vàng có hình hàng rào chắn); Biển 2 là W.208 (Giao nhau với đường ưu tiên — tam giác đều ngược viền đỏ nền vàng, buộc xe trên đường không ưu tiên nhường đường); Biển 3 là W.209 (Giao nhau có tín hiệu đèn — tam giác vàng có hình cột đèn đỏ, vàng, xanh). Vì tất cả đều báo hiệu sắp đến chỗ giao nhau nguy hiểm nên phải chọn \"Cả ba biển.\"; các đáp án chỉ chọn 1 hoặc 2 biển đều thiếu.",
+    "tip": "Cả W.210 (rào chắn đường sắt), W.208 (đường ưu tiên), W.209 (đèn tín hiệu) đều là giao nhau nguy hiểm → chọn Cả ba biển."
+  },
+  "288": {
+    "summary": "Biển 1 (W.210) báo hiệu \"Giao nhau với đường sắt có rào chắn\".",
+    "detail": "Trong hình gồm ba biển báo nguy hiểm theo QCVN 41:2024/BGTVT: Biển 1 là W.210 (Giao nhau với đường sắt có rào chắn — hình hàng rào song dọc màu đen), báo trước sắp đến chỗ đường bộ giao nhau cùng mức với đường sắt có rào chắn và người gác; Biển 2 là W.208 (Giao nhau với đường ưu tiên — tam giác ngược nền vàng); Biển 3 là W.209 (Giao nhau có tín hiệu đèn — hình đèn 3 màu đỏ, vàng, xanh). Do đó đáp án đúng là Biển 1; các phương án có Biển 2 và Biển 3 đều bị loại.",
+    "tip": "Nhìn hình hàng rào chắn = CÓ rào chắn (W.210); hình đầu tàu hỏa = KHÔNG rào chắn (W.211a)."
+  },
+  "289": {
+    "summary": "Biển 3 (W.209) báo hiệu \"Giao nhau có tín hiệu đèn\".",
+    "detail": "Theo QCVN 41:2024/BGTVT: Biển 1 là W.210 (Giao nhau với đường sắt có rào chắn); Biển 2 là W.208 (Giao nhau với đường ưu tiên — tam giác ngược viền đỏ nền vàng); Biển 3 là W.209 (Giao nhau có tín hiệu đèn — tam giác vàng vẽ ba chấm tròn dọc đỏ, vàng, xanh tượng trưng cho đèn tín hiệu giao thông), báo trước nơi giao nhau có điều khiển giao thông bằng đèn tín hiệu. Do đó chỉ Biển 3 đúng; Biển 1, Biển 2 và \"Cả ba biển.\" đều bị loại.",
+    "tip": "Thấy cột đèn 3 màu đỏ – vàng – xanh trong tam giác vàng → W.209 (Biển 3)."
+  },
+  "290": {
+    "summary": "Biển 1 và Biển 3 báo hiệu nguy hiểm giao nhau với đường sắt.",
+    "detail": "Cần phân biệt kỹ ba biển trong hình theo QCVN 41:2024/BGTVT: Biển 1 là W.210 (Giao nhau với đường sắt có rào chắn — hình hàng rào); Biển 2 là W.234 (Giao nhau với đường hai chiều — hai mũi tên nằm ngang ngược chiều nhau, không liên quan đến đường sắt); Biển 3 là W.242a (Nơi đường sắt giao vuông góc với đường bộ — hai thanh bắt chéo hình chữ X viền đỏ nền trắng, chỉ vị trí giao cắt với 1 đường ray và không có rào chắn). Vì câu hỏi hỏi chung các biển giao nhau với đường sắt (gồm cả có và không rào chắn), đáp án đúng là Biển 1 và Biển 3; mọi phương án có Biển 2 đều sai.",
+    "tip": "Biển 2 (hai mũi tên ngang ngược chiều W.234) là giao đường hai chiều, dễ bị nhìn nhầm thành đường ray — loại ngay!"
+  },
+  "291": {
+    "summary": "Biển 2 và Biển 3 báo hiệu đường bộ giao nhau với đường sắt không có rào chắn.",
+    "detail": "Theo QCVN 41:2024/BGTVT, cần phân biệt biển có rào chắn và không có rào chắn: Biển 1 là W.210 (Giao nhau với đường sắt CÓ rào chắn — hình hàng rào); Biển 2 là W.211a (Giao nhau với đường sắt KHÔNG có rào chắn — tam giác vàng có hình đầu máy tàu hỏa chạy hơi nước); Biển 3 là W.242a (Nơi đường sắt giao vuông góc với đường bộ không có rào chắn — chữ X viền đỏ nền trắng, đặt ngay tại vị trí giao với 1 đường ray). Vì vậy chỉ Biển 2 và Biển 3 đúng; các đáp án có chứa Biển 1 đều bị loại.",
+    "tip": "Loại Biển 1 (hàng rào = CÓ rào chắn) → còn lại Biển 2 (đầu tàu) và Biển 3 (chữ X) đều là KHÔNG rào chắn."
+  },
+  "292": {
+    "summary": "Biển 1 (W.211a) báo hiệu sắp đến chỗ giao nhau giữa đường bộ và đường sắt (không có rào chắn).",
+    "detail": "Phân biệt ba biển dễ nhầm theo QCVN 41:2024/BGTVT: Biển 1 là W.211a (Giao nhau với đường sắt không có rào chắn — hình đầu máy tàu hỏa hơi nước màu đen); Biển 2 là W.208 (Giao nhau với đường ưu tiên — tam giác ngược nền vàng viền đỏ); Biển 3 là W.211b (Giao nhau với đường tàu điện — hình toa tàu điện có cần tiếp điện trên nóc, khác với đường sắt thông thường). Do câu hỏi hỏi giao nhau giữa đường bộ và đường sắt nên đáp án đúng là Biển 1; các đáp án có Biển 2 hoặc Biển 3 đều sai.",
+    "tip": "Đầu máy xe lửa nhả khói = đường SẮT (W.211a, Biển 1). Toa xe vuông có cần điện trên nóc = tàu ĐIỆN (W.211b, Biển 3)."
+  },
+  "293": {
+    "summary": "Biển 2 (W.218) báo hiệu \"Cửa chui\".",
+    "detail": "Ba biển hình vòm trong hình rất dễ nhầm lẫn, cần phân biệt đúng theo QCVN 41:2024/BGTVT: Biển 1 là W.237 (Cầu vồng — gờ vòm thấp ở phía dưới, báo hiệu cầu hoặc đoạn đường có độ vồng lớn hạn chế tầm nhìn); Biển 2 là W.218 (Cửa chui — mảng tường đen hình thang có lỗ vòm mở thông sáng màu vàng ở giữa, báo trước sắp đến cửa chui, gầm cầu vượt có hạn chế chiều cao); Biển 3 là W.240 (Đường hầm — vòm hầm có đường viền kép và mặt đường dẫn sâu vào bên trong tối đen). Vì vậy chỉ Biển 2 đúng; Biển 1 và Biển 3 đều bị loại.",
+    "tip": "Mẹo phân biệt 3 vòm: Biển 1 (gờ thấp) = Cầu vồng; Biển 2 (vòm thủng màu vàng thoáng) = Cửa chui; Biển 3 (có vệt đường đi sâu vào bóng tối) = Đường hầm."
+  },
+  "294": {
+    "summary": "Hai biển W.242a và W.242b dùng để chỉ nơi đường sắt giao vuông góc với đường bộ không có rào chắn.",
+    "detail": "Trong hình là cặp biển chữ X viền đỏ nền trắng theo QCVN 41:2024/BGTVT: Biển 1 là W.242a (một dấu chữ X — chỉ nơi đường sắt giao vuông góc với đường bộ chỉ có một cặp đường ray, không có rào chắn); Biển 2 là W.242b (một dấu chữ X kèm chữ V ngược phía dưới — chỉ nơi đường sắt giao vuông góc với đường bộ có từ hai cặp đường ray trở lên, không có rào chắn). Cả hai đặt sát vị trí giao cắt cùng mức. Phương án \"...không vuông góc...\" sai vì đó là ý nghĩa nhóm biển cột vạch chéo W.243a/b/c; phương án \"Nơi đường sắt giao nhau với đường bộ.\" sai vì nói chung chung, chưa nêu đúng tính chất vuông góc và không có rào chắn.",
+    "tip": "Nhớ cặp đôi: chữ X (W.242a/b) = giao VUÔNG GÓC; cột vạch chéo đỏ (W.243a/b/c) = giao KHÔNG vuông góc."
+  },
+  "295": {
+    "summary": "Biển 1 và Biển 2 (W.242a và W.242b) báo hiệu \"Nơi đường sắt giao vuông góc với đường bộ\".",
+    "detail": "Theo QCVN 41:2024/BGTVT: Biển 1 là W.242a (chữ X đơn — nơi đường sắt giao vuông góc với đường bộ có một đường ray, không rào chắn); Biển 2 là W.242b (chữ X kép kèm mũi nhọn phía dưới — nơi đường sắt giao vuông góc với đường bộ có từ hai đường ray trở lên, không rào chắn); Biển 3 là W.243a (biển chữ nhật có 1 vạch chéo đỏ — báo trước sắp đến vị trí đường sắt giao KHÔNG vuông góc với đường bộ, cách ray gần nhất 50 m). Do đó đáp án đúng là \"Biển 1 và biển 2.\"; mọi đáp án thiếu một trong hai hoặc có Biển 3 đều sai.",
+    "tip": "Vuông góc → chọn cả 2 biển chữ X (Biển 1 và Biển 2); loại biển vạch chéo (Biển 3)."
+  },
+  "296": {
+    "summary": "Ba biển W.243a, W.243b, W.243c báo trước sắp đến vị trí đường sắt giao không vuông góc với đường bộ, không có người gác và không có rào chắn.",
+    "detail": "Trong hình là bộ ba biển cột chữ nhật nền trắng có vạch chéo đỏ theo QCVN 41:2024/BGTVT, thường đặt kèm dưới biển W.211a: Biển 1 là W.243a (1 vạch chéo đỏ — đặt cách ray gần nhất 50 m); Biển 2 là W.243b (2 vạch chéo đỏ — đặt cách ray gần nhất 100 m); Biển 3 là W.243c (3 vạch chéo đỏ — đặt cách ray gần nhất 150 m). Cả ba đều báo trước nơi đường sắt giao KHÔNG vuông góc với đường bộ, không có người gác và không có rào chắn. Hai đáp án còn lại sai vì nói chung chung hoặc nhầm với biển giao vuông góc (W.242a/b hình chữ X).",
+    "tip": "Mỗi vạch chéo đỏ = 50 m (1 vạch 50 m, 2 vạch 100 m, 3 vạch 150 m). Vạch chéo = KHÔNG vuông góc!"
+  },
+  "297": {
+    "summary": "Biển 3 (I.402) báo hiệu \"Hết đoạn đường ưu tiên\".",
+    "detail": "Phân biệt bộ ba biển ưu tiên rất hay thi theo QCVN 41:2024/BGTVT: Biển 1 là biển báo nguy hiểm W.207a (Giao nhau với đường không ưu tiên — tam giác vàng có mũi tên đậm thẳng đứng cắt ngang đường mảnh); Biển 2 là biển báo nguy hiểm W.208 (Giao nhau với đường ưu tiên — tam giác đều ngược viền đỏ nền vàng); Biển 3 là biển chỉ dẫn I.402 (Hết đoạn đường ưu tiên — hình thoi nền vàng viền trắng có vạch chéo đen cắt ngang). Do đó chỉ Biển 3 đúng; chọn Biển 1 hoặc Biển 2 là nhầm lẫn sang biển cảnh báo giao nhau.",
+    "tip": "Hình thoi vàng không gạch = Bắt đầu ưu tiên (I.401); có vạch đen gạch chéo = Hết ưu tiên (I.402, Biển 3)."
+  },
+  "298": {
+    "summary": "Biển 1 và Biển 3 báo hiệu, chỉ dẫn xe đi trên đường này được quyền ưu tiên qua nơi giao nhau.",
+    "detail": "Xét từng biển trong hình theo QCVN 41:2024/BGTVT: Biển 1 là W.207a (Giao nhau với đường không ưu tiên — xe trên đường có biển này đang đi trên đường ưu tiên, được quyền đi trước qua nơi giao nhau); Biển 2 là W.208 (Giao nhau với đường ưu tiên — tam giác ngược, xe gặp biển này đang ở đường nhánh không ưu tiên và PHẢI NHƯỜNG ĐƯỜNG); Biển 3 là I.401 (Bắt đầu đường ưu tiên — hình thoi vàng viền trắng, chỉ dẫn xe đi trên tuyến này được quyền ưu tiên qua giao cắt). Vì vậy chọn Biển 1 và Biển 3; mọi phương án có chứa Biển 2 đều sai.",
+    "tip": "Tam giác ngược W.208 (Biển 2) luôn là \"nhường đường\" → loại ngay Biển 2, còn lại Biển 1 và Biển 3 được ưu tiên."
+  },
+  "299": {
+    "summary": "Biển 1 (W.207a) báo hiệu \"Giao nhau với đường không ưu tiên\".",
+    "detail": "Theo QCVN 41:2024/BGTVT: Biển 1 là W.207a (Giao nhau với đường không ưu tiên — hình mũi tên dọc nét đậm tượng trưng cho đường ưu tiên cắt qua thanh ngang mảnh tượng trưng cho đường không ưu tiên); Biển 2 là W.208 (Giao nhau với đường ưu tiên — tam giác ngược nền vàng viền đỏ, buộc nhường đường); Biển 3 là I.401 (Bắt đầu đường ưu tiên — hình thoi nền vàng viền trắng). Do đó đáp án đúng là Biển 1; Biển 2 và Biển 3 đều sai vì khác tên và chức năng.",
+    "tip": "Nhìn nét TO (mình đang đi) cắt nét NHỎ (đường nhánh) = Giao nhau với đường KHÔNG ưu tiên (W.207a, Biển 1)."
+  },
+  "300": {
+    "summary": "Biển 2 (W.208) báo hiệu \"Giao nhau với đường ưu tiên\".",
+    "detail": "Theo QCVN 41:2024/BGTVT: Biển 1 là W.207a (Giao nhau với đường không ưu tiên — mình đang ở đường chính/ưu tiên); Biển 2 là W.208 (Giao nhau với đường ưu tiên — tam giác đều lộn ngược, nền vàng viền đỏ, đặt trên đường nhánh/không ưu tiên, báo hiệu phải nhường đường cho xe đi trên đường ưu tiên); Biển 3 là I.401 (Bắt đầu đường ưu tiên — hình thoi vàng viền trắng). Do đó đáp án đúng là Biển 2; phương án chứa Biển 1 hoặc Biển 3 đều bị loại.",
+    "tip": "Duy nhất biển W.208 (Biển 2) là tam giác ĐỈNH CHÚI XUỐNG DƯỚI = Giao nhau với đường ưu tiên (nhường đường)."
+  },
+  "301": {
+    "summary": "Biển 1 và Biển 2 báo hiệu \"Đường bị thu hẹp\".",
+    "detail": "Theo QCVN 41:2024/BGTVT: Biển 1 là W.203a (Đường bị thu hẹp cả hai bên — cả hai vạch đen biểu thị mép đường đều gấp vào trong); Biển 2 là W.203b (Đường bị thu hẹp về phía bên trái — vạch đen bên trái gấp vào trong, vạch bên phải thẳng đứng); Biển 3 là W.201b (Chỗ ngoặt nguy hiểm vòng bên phải — một mũi tên cong sang phải, không phải thu hẹp). Vì vậy đáp án đúng là Biển 1 và Biển 2; mọi phương án có chứa Biển 3 đều bị loại.",
+    "tip": "Đường thu hẹp luôn có 2 vạch đen mép đường bóp lại (Biển 1 bóp 2 bên, Biển 2 bóp trái). Biển 3 là đường cong."
+  },
+  "302": {
+    "summary": "Khi gặp Biển 2 và Biển 3 (đường bị thu hẹp), người lái xe phải giảm tốc độ, chú ý xe ngược chiều và xe ở phía đường hẹp phải nhường.",
+    "detail": "Phân biệt ba biển trong hình theo QCVN 41:2024/BGTVT: Biển 1 là W.236 (Kết thúc đường đôi — có đảo phân cách ở phía dưới, hai mũi tên đi hai chiều riêng biệt); Biển 2 là W.203b (Đường bị thu hẹp về phía bên trái — mép trái thắt vào trong); Biển 3 là W.203c (Đường bị thu hẹp về phía bên phải — mép phải thắt vào trong). Khi gặp biển báo đường bị thu hẹp (W.203b, W.203c), lái xe phải giảm tốc độ, quan sát xe đi ngược chiều và xe ở phía bị thu hẹp phải nhường đường cho xe đi ngược chiều. Do đó đáp án đúng là Biển 2 và Biển 3; mọi phương án có Biển 1 đều sai.",
+    "tip": "Thấy 2 vạch mép đường thắt hẹp (Biển 2 trái, Biển 3 phải) → giảm tốc và nhường xe ngược chiều. Biển 1 là hết đường đôi (W.236)."
+  },
+  "303": {
+    "summary": "Biển 3 (W.208) báo hiệu \"Giao nhau với đường ưu tiên\".",
+    "detail": "Theo QCVN 41:2024/BGTVT: Biển 1 là W.205a (Đường giao nhau — dấu cộng đen biểu thị các tuyến đường cùng cấp); Biển 2 là W.207a (Giao nhau với đường không ưu tiên — đường ưu tiên nét đậm cắt ngang đường nhánh nét mảnh); Biển 3 là W.208 (Giao nhau với đường ưu tiên — tam giác đều ngược nền vàng viền đỏ, báo hiệu xe trên đường không ưu tiên phải nhường đường). Vì vậy chỉ Biển 3 đúng; các đáp án chọn Biển 1, Biển 2 hoặc cả ba biển đều sai.",
+    "tip": "Tam giác ngược W.208 (Biển 3) = Giao nhau với đường ưu tiên. Dấu cộng W.205a = cùng cấp. Mũi tên đậm cắt nét mảnh W.207a = đường không ưu tiên."
+  },
+  "304": {
+    "summary": "Biển 1 (W.205a) báo hiệu \"Đường giao nhau\" của các tuyến đường cùng cấp.",
+    "detail": "Phân biệt ba biển theo QCVN 41:2024/BGTVT: Biển 1 là W.205a (Đường giao nhau — dấu cộng đen hai nét bằng nhau, báo trước nơi giao nhau của các tuyến đường cùng cấp, không có đường nào ưu tiên); Biển 2 là W.207a (Giao nhau với đường không ưu tiên — nét dọc to hơn hẳn nét ngang); Biển 3 là W.208 (Giao nhau với đường ưu tiên — tam giác ngược). Do đó đáp án đúng là Biển 1; Biển 2 và Biển 3 đều sai vì thuộc nhóm phân cấp đường ưu tiên / không ưu tiên.",
+    "tip": "Hai nét chữ thập BẰNG NHAU = giao nhau CÙNG CẤP (W.205a, Biển 1)."
+  },
+  "305": {
+    "summary": "Biển 2 (W.207a) báo hiệu \"Giao nhau với đường không ưu tiên\".",
+    "detail": "Theo QCVN 41:2024/BGTVT: Biển 1 là W.205a (Đường giao nhau của các tuyến đường cùng cấp — dấu cộng hai nét đều nhau); Biển 2 là W.207a (Giao nhau với đường không ưu tiên — trục dọc mũi tên đậm đại diện cho đường đang đi là đường ưu tiên, cắt qua nhánh ngang mảnh là đường không ưu tiên); Biển 3 là W.208 (Giao nhau với đường ưu tiên — tam giác ngược). Do đó chỉ Biển 2 đúng; chọn Biển 1 hoặc Biển 3 đều bị loại.",
+    "tip": "Nhớ bộ 3 ở câu 386–388: Biển 1 dấu cộng đều = cùng cấp; Biển 2 mũi tên đậm = đường không ưu tiên; Biển 3 tam giác ngược = đường ưu tiên."
+  },
+  "306": {
+    "summary": "Biển 1 (W.204) báo hiệu \"Đường hai chiều\".",
+    "detail": "Bộ ba biển đường hai chiều và đường hẹp theo QCVN 41:2024/BGTVT rất cần ghi nhớ: Biển 1 là biển báo nguy hiểm W.204 (Đường hai chiều — tam giác vàng có hai mũi tên đen thẳng đứng ngược chiều nhau), báo trước đoạn đường đi và về chung trên cùng một phần đường không có dải phân cách; Biển 2 là biển báo cấm P.132 (Nhường đường cho xe cơ giới đi ngược chiều qua đường hẹp — hình tròn viền đỏ, mũi tên đen hướng đi của mình nhỏ hơn mũi tên đỏ ngược chiều); Biển 3 là biển chỉ dẫn I.406 (Được ưu tiên qua đường hẹp — hình vuông xanh lam, mũi tên trắng hướng đi của mình to hơn mũi tên đỏ ngược chiều). Vì vậy chỉ Biển 1 đúng.",
+    "tip": "Tam giác vàng có 2 mũi tên dọc ngược chiều (W.204, Biển 1) = Đường hai chiều. Tròn đỏ = nhường đường; Vuông xanh = được ưu tiên."
+  },
+  "307": {
+    "summary": "Biển 2 (P.132) báo hiệu phải giảm tốc độ, nhường đường cho xe cơ giới đi ngược chiều qua đường hẹp.",
+    "detail": "Theo QCVN 41:2024/BGTVT: Biển 1 là W.204 (Đường hai chiều — tam giác vàng cảnh báo hai chiều xe chạy); Biển 2 là biển báo cấm P.132 (Nhường đường cho xe cơ giới đi ngược chiều qua đường hẹp — hình tròn viền đỏ nền trắng, mũi tên đen hướng đi của mình đi xuống/nhường, mũi tên đỏ ngược chiều lớn hơn được ưu tiên đi qua trước); Biển 3 là biển chỉ dẫn I.406 (Được ưu tiên qua đường hẹp — nền xanh lam, mũi tên trắng hướng mình đi lớn hơn mũi tên đỏ ngược chiều). Do đó đáp án đúng là Biển 2; Biển 1 và Biển 3 bị loại.",
+    "tip": "Biển tròn viền ĐỎ (cấm, Biển 2) → phải NHƯỜNG đường cho xe ngược chiều. Biển vuông nền XANH (chỉ dẫn, Biển 3) → mình ĐƯỢC ưu tiên."
+  },
+  "308": {
+    "summary": "Biển 3 (I.406) chỉ dẫn \"Được ưu tiên qua đường hẹp\".",
+    "detail": "Theo QCVN 41:2024/BGTVT: Biển 1 là W.204 (Đường hai chiều — tam giác vàng hai mũi tên dọc ngược chiều); Biển 2 là P.132 (Nhường đường cho xe cơ giới đi ngược chiều qua đường hẹp — tròn viền đỏ, buộc mình phải nhường); Biển 3 là I.406 (Được ưu tiên qua đường hẹp — hình chữ nhật/vuông nền xanh lam, mũi tên trắng hướng đi thẳng lớn hơn mũi tên đỏ hướng ngược lại, chỉ dẫn xe theo hướng của mình được ưu tiên đi qua đoạn đường hẹp/cầu hẹp trước). Vì vậy chỉ Biển 3 đúng; các phương án có Biển 1 hoặc Biển 2 đều sai.",
+    "tip": "Hình vuông XANH (I.406, Biển 3) = mũi tên trắng to → mình ĐƯỢC ưu tiên qua đường hẹp!"
+  },
+  "309": {
+    "summary": "Biển 2 (W.235) báo hiệu \"Đường đôi\".",
+    "detail": "Phân biệt ba biển theo QCVN 41:2024/BGTVT: Biển 1 là biển chỉ dẫn I.406 (Được ưu tiên qua đường hẹp — nền xanh lam); Biển 2 là biển báo nguy hiểm W.235 (Đường đôi — hình tam giác vàng có đảo/dải phân cách ở PHÍA TRÊN, báo trước sắp vào đoạn đường có dải phân cách chia tách hai chiều xe chạy); Biển 3 là biển báo nguy hiểm W.236 (Kết thúc đường đôi — đảo/dải phân cách ở PHÍA DƯỚI, báo trước hết dải phân cách để trở lại đi chung). Vì vậy chỉ Biển 2 đúng; chọn Biển 3 là nhầm giữa bắt đầu và kết thúc đường đôi.",
+    "tip": "Mẹo siêu dễ: đi từ dưới lên gặp chướng ngại (dải phân cách) ở TRÊN → bắt đầu ĐƯỜNG ĐÔI (W.235, Biển 2). Dải phân cách tụt xuống DƯỚI → KẾT THÚC đường đôi (W.236, Biển 3)."
+  },
+  "310": {
+    "summary": "Biển 3 (W.235) báo hiệu \"Đường đôi\".",
+    "detail": "Theo QCVN 41:2024/BGTVT: Biển 1 là W.204 (Đường hai chiều — hai mũi tên thẳng đứng ngược chiều nhau, không có dải phân cách); Biển 2 là W.234 (Giao nhau với đường hai chiều — hai mũi tên nằm ngang ngược chiều nhau); Biển 3 là W.235 (Đường đôi — có hình dải phân cách ở phía trên tách hai chiều xe chạy, báo trước sắp vào đoạn đường đôi có dải phân cách ở giữa). Do đó đáp án đúng là Biển 3; Biển 1 và Biển 2 đều bị loại.",
+    "tip": "Thấy đảo phân cách hình viên đạn ở TRÊN = bắt đầu Đường đôi (W.235, Biển 3)."
+  },
+  "311": {
+    "summary": "Biển 3 (W.236) báo hiệu \"Kết thúc đường đôi\".",
+    "detail": "Theo QCVN 41:2024/BGTVT: Biển 1 là W.204 (Đường hai chiều — hai mũi tên dọc ngược chiều, không có dải phân cách); Biển 2 là W.235 (Đường đôi — đảo phân cách ở phía trên, báo hiệu bắt đầu đoạn đường có dải phân cách giữa); Biển 3 là W.236 (Kết thúc đường đôi — đảo phân cách ở phía dưới, báo trước đoạn đường đôi sắp kết thúc và hai chiều xe sẽ đi chung trên một mặt đường không có dải phân cách cứng). Vì vậy chỉ Biển 3 đúng; chọn Biển 2 là nhầm với bắt đầu đường đôi.",
+    "tip": "Đảo phân cách ở DƯỚI = KẾT THÚC đường đôi (W.236, Biển 3); đảo ở TRÊN = bắt đầu đường đôi (W.235, Biển 2)."
+  },
+  "312": {
+    "summary": "Biển 1 (W.234) báo hiệu \"Giao nhau với đường hai chiều\".",
+    "detail": "Phân biệt ba biển trong hình theo QCVN 41:2024/BGTVT: Biển 1 là W.234 (Giao nhau với đường hai chiều — hai mũi tên NẰM NGANG ngược chiều nhau, báo trước đường phía trước cắt ngang là đường hai chiều); Biển 2 là W.235 (Đường đôi — dải phân cách ở phía trên); Biển 3 là W.205a (Đường giao nhau cùng cấp — dấu cộng đen). Do đó đáp án đúng là Biển 1; Biển 2 và Biển 3 đều sai.",
+    "tip": "Hai mũi tên NGANG ngược chiều = GIAO NHAU với đường hai chiều (W.234). Hai mũi tên DỌC ngược chiều = Đường hai chiều (W.204)."
+  },
+  "313": {
+    "summary": "Biển 2 (W.204) báo hiệu \"Đường hai chiều\".",
+    "detail": "Theo QCVN 41:2024/BGTVT: Biển 1 là W.205a (Đường giao nhau cùng cấp — dấu cộng đen); Biển 2 là W.204 (Đường hai chiều — hai mũi tên THẲNG ĐỨNG ngược chiều nhau, báo trước đoạn đường mà chiều đi và chiều về chạy chung trên cùng một phần đường không có dải phân cách); Biển 3 là W.236 (Kết thúc đường đôi — đảo phân cách ở phía dưới). Vì vậy đáp án đúng là Biển 2; chọn Biển 1 hoặc Biển 3 đều bị loại.",
+    "tip": "Đang đi trên đường hai chiều thì 2 mũi tên dọc ngược chiều (W.204, Biển 2); cắt ngang đường hai chiều thì 2 mũi tên ngang (W.234)."
+  },
+  "314": {
+    "summary": "Biển 2 (W.234) báo hiệu \"Giao nhau với đường hai chiều\".",
+    "detail": "Theo QCVN 41:2024/BGTVT, cặp biển W.204 và W.234 rất dễ nhầm: Biển 1 là W.204 (Đường hai chiều — hai mũi tên dọc ngược chiều nhau); Biển 2 là W.234 (Giao nhau với đường hai chiều — hai mũi tên nằm ngang ngược chiều nhau, cảnh báo giao cắt phía trước với đường hai chiều); Biển 3 là W.205a (Đường giao nhau cùng cấp — dấu cộng đen). Vì vậy đáp án đúng là Biển 2; chọn Biển 1 là nhầm giữa \"đường hai chiều\" và \"giao nhau với đường hai chiều\".",
+    "tip": "Nhớ theo hướng mũi tên: cắt ngang qua mặt mình (mũi tên NGANG) = GIAO NHAU với đường hai chiều (W.234, Biển 2)."
+  },
+  "315": {
+    "summary": "Biển 2 và Biển 3 báo hiệu \"Chú ý chướng ngại vật\".",
+    "detail": "Cần quan sát kỹ vị trí chướng ngại vật và hướng mũi tên theo QCVN 41:2024/BGTVT: Biển 1 là W.236 (Kết thúc đường đôi — dải phân cách nằm ở phía dưới, hai mũi tên trái đi xuống và phải đi lên); Biển 2 là W.246a (Chú ý chướng ngại vật — chướng ngại vật ở giữa phía trên, hai mũi tên hướng lên tách sang hai bên để vòng tránh ra cả hai bên); Biển 3 là W.246b (Chú ý chướng ngại vật — chướng ngại vật ở phía trên lệch phải, một mũi tên vòng tránh sang BÊN TRÁI rồi đi thẳng lên). Do đó đáp án đúng là \"Biển 2 và biển 3.\"; các đáp án chỉ có Biển 1 hoặc \"Cả ba biển.\" đều sai.",
+    "tip": "Biển 1 mũi tên ngược chiều (trái xuống, phải lên) = kết thúc đường đôi. Biển 2 và 3 mũi tên đều hướng LÊN tránh vật cản = Chú ý chướng ngại vật."
+  },
+  "316": {
+    "summary": "Biển 2 (I.448) chỉ dẫn vị trí và khoảng cách có làn đường cứu nạn hay làn thoát xe khẩn cấp.",
+    "detail": "Phân biệt hai biển chỉ dẫn hình chữ nhật trong hình theo QCVN 41:2024/BGTVT: Biển 1 là biển I.416 (Đường tránh — nền vàng, ghi địa danh \"HÒA BÌNH\", vẽ đoạn đường thẳng bị cấm bằng vòng tròn đỏ P.101 và hướng rẽ trái đi đường vòng tránh dài 3,5 km); Biển 2 là biển I.448 (Làn đường cứu nạn hay làn thoát xe khẩn cấp — nền xanh lam, vẽ nhánh rẽ thẳng dẫn vào đệm cát ca-rô đỏ trắng và ghi khoảng cách \"2 km\"), thường đặt ở các đèo dốc dài để hỗ trợ xe mất phanh thoát hiểm an toàn. Vì vậy chỉ Biển 2 đúng; chọn Biển 1 hoặc cả hai đều sai.",
+    "tip": "Biển có ô ca-rô đỏ trắng (lớp cát sỏi giảm tốc) trên nền xanh = làn đường cứu nạn / thoát xe khẩn cấp (I.448, Biển 2)."
+  },
+  "317": {
+    "summary": "Biển 2 (W.240) báo hiệu \"Đường hầm\".",
+    "detail": "Ba biển trong hình là bộ biển vòm dễ nhầm lẫn theo QCVN 41:2024/BGTVT: Biển 1 là W.218 (Cửa chui — vòm tường đen mở thông màu vàng sáng ở giữa, báo trước cửa chui/gầm cầu hạn chế chiều cao); Biển 2 là W.240 (Đường hầm — vòm hầm viền kép với lối đường dẫn sâu vào bên trong tối đen, báo trước sắp đi vào hầm đường bộ); Biển 3 là W.237 (Cầu vồng — gờ vòm thấp ở đáy biển, báo cầu hoặc đoạn đường vồng cao khuất tầm nhìn). Do đó chỉ Biển 2 đúng; các phương án có Biển 1 hoặc Biển 3 đều sai.",
+    "tip": "Biển 2 có đường dẫn sâu vào trong đường hầm (vòm kép) = Đường hầm (W.240). Biển 1 = Cửa chui. Biển 3 = Cầu vồng."
+  },
+  "318": {
+    "summary": "Biển 2 (W.212) là biển \"Cầu hẹp\".",
+    "detail": "Phân biệt ba biển về cầu theo QCVN 41:2024/BGTVT: Biển 1 là W.213 (Cầu tạm — hình kết cấu giàn cầu tạm bằng thép/gỗ đi qua sông); Biển 2 là W.212 (Cầu hẹp — hai nét cong đối xứng thắt lại ở giữa tạo hình lòng cầu hẹp hơn phần đường xe chạy hai đầu, cảnh báo lái xe chú ý tránh và nhường xe ngược chiều); Biển 3 là W.214 (Cầu quay - cầu cất — nhịp cầu nâng lên bên trên mặt nước có gợn sóng). Do đó đáp án đúng là Biển 2; Biển 1 và Biển 3 bị loại.",
+    "tip": "Hai vạch đen uốn cong bóp hẹp ở giữa như cổ chai = Cầu hẹp (W.212, Biển 2)."
+  },
+  "319": {
+    "summary": "Biển 3 (W.214) là biển \"Cầu quay - cầu cất\".",
+    "detail": "Theo QCVN 41:2024/BGTVT: Biển 1 là W.213 (Cầu tạm — báo trước sắp đến cầu tạm thời hạn chế tải trọng, kích thước); Biển 2 là W.212 (Cầu hẹp — hai đường cong thắt hẹp ở giữa báo cầu có bề rộng hẹp hơn mặt đường); Biển 3 là W.214 (Cầu quay - cầu cất — hình nhịp cầu có thể mở/cất lên khỏi mặt sông gợn sóng để tàu thuyền đi qua). Do đó chỉ Biển 3 đúng; chọn Biển 1 hoặc Biển 2 đều sai.",
+    "tip": "Nhịp cầu nâng/dựng nghiêng lên trên sóng nước = Cầu quay - cầu cất (W.214, Biển 3)."
+  },
+  "320": {
+    "summary": "Biển 1 (W.215a) là biển \"Kè, vực sâu phía trước\".",
+    "detail": "Phân biệt bộ ba biển kè, vực sâu theo QCVN 41:2024/BGTVT: Biển 1 là W.215a (Kè, vực sâu phía trước — hình xe nhìn ngang đang lao thẳng về phía trước xuống nước/vực); Biển 2 là W.215b (Kè, vực sâu bên đường phía bên phải — nhìn từ phía sau xe, bờ kè bên trái còn vực nước bên phải); Biển 3 là W.215c (Kè, vực sâu bên đường phía bên trái — nhìn từ phía sau xe, bờ kè bên phải còn vực nước bên trái). Do câu hỏi hỏi \"phía trước\", đáp án đúng là Biển 1; Biển 2 và Biển 3 sai vì chỉ vực sâu ở bên phải hoặc bên trái.",
+    "tip": "Xe nhìn NGANG lao thẳng = phía TRƯỚC (Biển 1). Xe nhìn TỪ SAU = vực ở BÊN (vực nằm bên nào chọn bên đó)."
+  },
+  "321": {
+    "summary": "Biển 3 (W.215c) là biển \"Kè, vực sâu bên đường phía bên trái\".",
+    "detail": "Theo QCVN 41:2024/BGTVT: Biển 1 là W.215a (Kè, vực sâu phía trước — xe nhìn ngang lao thẳng xuống nước); Biển 2 là W.215b (Kè, vực sâu bên đường phía bên phải — mặt nước và bánh xe nghiêng xuống nằm ở bên phải); Biển 3 là W.215c (Kè, vực sâu bên đường phía bên trái — bờ kè ở bên phải, mặt nước gợn sóng và phần xe nghiêng rơi nằm ở bên trái). Vì vậy đáp án đúng là Biển 3; mọi phương án có Biển 1 hoặc Biển 2 đều sai.",
+    "tip": "Nhìn mặt nước có sóng nằm ở bên nào của biển: Biển 3 sóng bên TRÁI = vực sâu bên trái (W.215c)."
+  },
+  "322": {
+    "summary": "Biển 2 (W.215b) là biển \"Kè, vực sâu bên đường phía bên phải\".",
+    "detail": "Theo QCVN 41:2024/BGTVT: Biển 1 là W.215a (Kè, vực sâu phía trước — xe nhìn ngang lao thẳng xuống phía trước); Biển 2 là W.215b (Kè, vực sâu bên đường phía bên phải — bờ kè ở bên trái, mặt nước gợn sóng và phần xe chúi nghiêng xuống ở bên phải); Biển 3 là W.215c (Kè, vực sâu bên đường phía bên trái — mặt nước và xe nghiêng ở bên trái). Do đó chỉ Biển 2 đúng; chọn Biển 1 hoặc Biển 3 đều sai.",
+    "tip": "Nhìn vị trí sóng nước: Biển 2 sóng bên PHẢI = vực sâu bên phải (W.215b)."
+  },
+  "323": {
+    "summary": "Biển 2 (W.222a) là biển \"Đường trơn\".",
+    "detail": "Theo QCVN 41:2024/BGTVT: Biển 1 là W.201d (Chỗ ngoặt nguy hiểm có nguy cơ lật xe bên trái — hình xe tải trọng tâm cao nghiêng với mũi tên cong hướng lật sang trái, báo đoạn đường cong vòng sang phải có nguy cơ lật xe); Biển 2 là W.222a (Đường trơn — hình ô tô để lại hai vệt bánh xe trượt ngoằn ngoèo, báo trước đoạn đường trơn trượt, cần giảm tốc độ và tránh phanh gấp); Biển 3 là W.217 (Bến phà — hình ô tô đang ở trên phà vượt sông). Vì vậy chỉ Biển 2 đúng; Biển 1 và Biển 3 đều bị loại.",
+    "tip": "Ô tô để lại 2 vệt bánh ngoằn ngoèo = Đường trơn (W.222a, Biển 2). Xe nghiêng có mũi tên vòng = nguy cơ lật xe. Xe trên thuyền = bến phà."
+  },
+  "324": {
+    "summary": "Biển 2 (W.222b) là biển \"Lề đường nguy hiểm\".",
+    "detail": "Phân biệt ba biển trong hình theo QCVN 41:2024/BGTVT: Biển 1 là W.215b (Kè, vực sâu bên đường phía bên phải — xe nghiêng chúi vào vực nước bên phải); Biển 2 là W.222b (Lề đường nguy hiểm — bánh xe bên phải sụt thấp khỏi mép mặt đường nhựa vào phần lề yếu, cảnh báo lề không ổn định, đất dễ sụt lún nên tránh đi sát hoặc dừng đỗ trên lề); Biển 3 là W.201d (Chỗ ngoặt nguy hiểm có nguy cơ lật xe bên trái — hình thùng xe nghiêng kèm mũi tên cong hướng sang trái). Do đó chỉ Biển 2 đúng; Biển 1 và Biển 3 bị loại.",
+    "tip": "Không có sóng nước, chỉ thấy bánh xe sụt xuống khỏi mép đường phẳng = Lề đường nguy hiểm (W.222b, Biển 2)."
+  },
+  "325": {
+    "summary": "Biển 1 (W.227) báo trước gần tới đoạn đường đang tiến hành thi công sửa chữa (Công trường).",
+    "detail": "Phân biệt ba biển báo nguy hiểm theo QCVN 41:2024/BGTVT: Biển 1 là W.227 (Công trường — hình người công nhân cầm xẻng đang xúc đất đá, báo trước đoạn đường đang thi công sửa chữa, cần giảm tốc độ và chú ý người, máy móc làm việc); Biển 2 là W.228a (Đá lở — hình đá rơi lở từ sườn ta-luy dốc bên phải xuống đường); Biển 3 là W.228c (Sỏi đá bắn lên — hình bánh xe ô tô cán làm sỏi đá văng bắn sang bên). Vì vậy đáp án đúng là Biển 1; Biển 2, Biển 3 và \"Không biển nào.\" đều bị loại.",
+    "tip": "Người cầm xẻng xúc đất = Công trường thi công (W.227, Biển 1). Sườn núi đá rơi = Đá lở. Bánh xe văng đá = Sỏi đá bắn lên."
+  }
+}

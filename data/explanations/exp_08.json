@@ -1,0 +1,322 @@
+{
+  "456": {
+    "summary": "Ô tô tải được phép đi theo hướng 1, 3 và 4.",
+    "detail": "Quan sát hình tại ngã tư có hai biển báo cấm:\n• Trước mặt ô tô tải (bên phải) là biển P.123a \"Cấm rẽ trái\" → cấm đi theo hướng 2 (rẽ trái). Theo QCVN 41:2019, biển cấm rẽ trái KHÔNG cấm quay đầu xe nên ô tô tải vẫn được phép quay đầu theo hướng 3.\n• Phía đường thẳng (hướng 4) có biển P.109 \"Cấm máy kéo\" → chỉ cấm máy kéo, KHÔNG cấm ô tô tải.\n• Hướng 1 (rẽ phải) không có biển báo cấm.\n→ Vì vậy, ô tô tải được phép đi hướng 1, 3 và 4. Các đáp án \"Cả bốn hướng\" và \"Hướng 1, 2 và 3\" sai vì có hướng 2 bị cấm rẽ trái; đáp án \"Hướng 1 và 4\" sai vì bỏ sót hướng 3 được phép quay đầu.",
+    "tip": "Biển \"Cấm rẽ trái\" không cấm quay đầu xe; biển \"Cấm máy kéo\" không cấm ô tô tải."
+  },
+  "457": {
+    "summary": "Tất cả các loại xe trên đều chấp hành đúng quy tắc giao thông.",
+    "detail": "Xét tín hiệu đèn phân làn phía trên và mũi tên hướng đi của từng xe ở hai chiều:\n• Phía dưới bên trái (từ trái sang phải): làn rẽ trái đèn đỏ → xe khách dừng lại (đúng); làn đi thẳng đèn xanh → xe tải đi thẳng (đúng); làn rẽ phải đèn xanh → xe con rẽ phải (đúng).\n• Phía đối diện góc trên phải (theo hướng di chuyển của các xe đi xuống bên trái): làn rẽ phải đèn xanh → xe tải rẽ phải (đúng); làn đi thẳng đèn xanh → xe con đi thẳng (đúng); làn rẽ trái đèn đỏ → xe mô tô dừng lại (đúng).\n→ Không có xe nào vượt đèn đỏ hay đi sai hướng mũi tên, nên đáp án đúng là \"Tất cả các loại xe trên\". Hai đáp án còn lại đều sai.",
+    "tip": "Ở câu đèn tín hiệu phân làn, luôn đọc mũi tên từng làn và kiểm tra xe có vạch đỏ đi hay đứng yên."
+  },
+  "458": {
+    "summary": "Xe mô tô được phép đi theo hướng 1 và 3.",
+    "detail": "Quan sát ngã tư từ vị trí xe mô tô (bên trái đi tới):\n• Hướng 2 (đi thẳng) có đặt biển P.104 \"Cấm xe mô tô\" → xe mô tô KHÔNG được phép đi vào hướng 2.\n• Hướng 3 (rẽ trái) có đặt biển P.103a \"Cấm xe ô tô\" → chỉ cấm ô tô, KHÔNG cấm xe mô tô nên xe mô tô vẫn đi được.\n• Hướng 1 (rẽ phải) không có biển báo cấm → được phép đi.\n→ Vì vậy, xe mô tô được phép đi hướng 1 và 3. Các đáp án \"Cả ba hướng\", \"Hướng 1 và 2\", \"Hướng 2 và 3\" đều sai vì chứa hướng 2 có biển cấm mô tô.",
+    "tip": "Biển \"Cấm xe ô tô\" không cấm xe mô tô hai bánh."
+  },
+  "459": {
+    "summary": "Thứ tự đúng: xe quân sự đi làm nhiệm vụ khẩn cấp, xe công an đi làm nhiệm vụ khẩn cấp, xe con + xe mô tô.",
+    "detail": "Áp dụng quy tắc \"Nhất chớm – Nhì ưu – Tam đường – Tứ hướng\" tại ngã tư:\n• Cả xe quân sự (góc dưới phải, đi thẳng) và xe công an (góc dưới trái, đi thẳng) đều là xe ưu tiên đi làm nhiệm vụ khẩn cấp và cùng đang ở trên đường ưu tiên (có biển I.401 \"Bắt đầu đường ưu tiên\" kèm biển phụ S.506a nối hướng nhau).\n• Theo quy định thứ tự ưu tiên giữa các xe ưu tiên (\"Quân – Công – Thương\"), xe quân sự được xếp trước xe công an; hơn nữa tại giao lộ xe quân sự nằm bên phải xe công an nên xe quân sự đi trước (thứ 1), tiếp theo là xe công an (thứ 2).\n• Xe con và xe mô tô (góc trên phải) cùng ở trên đường không ưu tiên (biển tam giác ngược W.208), đều đi thẳng xuống dưới không xung đột hướng đi với nhau nên đi sau cùng cùng lúc (thứ 3).\n→ Đáp án đúng xếp xe quân sự trước xe công an; đáp án xếp công an trước quân sự và đáp án để xe con/mô tô đi trước đều sai.",
+    "tip": "Nhớ thứ tự xe ưu tiên: Hỏa – Quân – Công – Thương (xe quân sự luôn trước xe công an)."
+  },
+  "460": {
+    "summary": "Xe A phải nhường đường là đúng quy tắc giao thông.",
+    "detail": "Quan sát đường dốc trên hình:\n• Bên phải xe con màu xanh (B) có biển cảnh báo W.220 \"Dốc lên nguy hiểm\" → xe B đang đi lên dốc.\n• Xe con màu vàng (A) đi ngược chiều từ trên đỉnh xuống → xe A đang đi xuống dốc.\n• Theo quy tắc tránh nhau trên đường dốc: xe xuống dốc phải nhường đường cho xe đang lên dốc (vì xe lên dốc khó dừng và khó khởi hành ngang dốc hơn).\n→ Vì vậy, xe A phải nhường đường cho xe B. Đáp án \"Xe B\" là sai.",
+    "tip": "Lên dốc khó đề-pa nên xe xuống dốc phải nhường xe lên dốc."
+  },
+  "461": {
+    "summary": "Xe con quay đầu đi ngược lại như hình vẽ là vi phạm quy tắc giao thông.",
+    "detail": "Quan sát vị trí và hướng di chuyển của xe con màu xanh:\n• Tuy tín hiệu đèn giao thông phía trước xe con màu xanh đang là đèn xanh, nhưng mũi tên đỏ cho thấy xe đi xuyên qua ngã tư và quay đầu ngay ĐÈ LÊN vạch kẻ đường màu trắng dành cho người đi bộ qua đường ở phía đối diện.\n• Theo quy tắc giao thông đường bộ, người lái xe KHÔNG được quay đầu xe ở phần đường dành cho người đi bộ qua đường.\n→ Hành vi của xe con là \"Vi phạm\". Đáp án \"Không vi phạm\" là sai.",
+    "tip": "Không bao giờ được quay đầu xe đè lên vạch kẻ đường cho người đi bộ."
+  },
+  "462": {
+    "summary": "Những xe vi phạm là xe con (E) và xe mô tô (C).",
+    "detail": "Quan sát giá long môn gắn biển R.412 (làn đường dành riêng cho từng loại xe) gồm 4 làn cùng chiều từ dải phân cách cỏ bên trái sang lề phải:\n• Làn 1 (trong cùng bên trái): biển chỉ dành cho ô tô → xe tải (B) đi đúng.\n• Làn 2: biển chỉ dành cho ô tô → xe khách (A) đi đúng; xe mô tô (C) đi vào làn dành riêng cho ô tô → VI PHẠM.\n• Làn 3: biển chỉ dành cho xe mô tô → xe con (E) đi vào làn dành riêng cho xe mô tô → VI PHẠM.\n• Làn 4 (ngoài cùng bên phải): biển chỉ dành cho xe mô tô → xe mô tô (D) đi đúng.\n→ Như vậy chỉ xe con (E) và xe mô tô (C) vi phạm quy tắc giao thông. Các đáp án có nhắc xe tải (B), xe khách (A) hoặc xe mô tô (D) đều sai vì các xe đó đi đúng làn.",
+    "tip": "Cứ đối chiếu thẳng từng xe với biển hình ô tô hay mô tô ở ngay phía trên làn đó."
+  },
+  "463": {
+    "summary": "Người lái xe phải nhường xe con rẽ trái trước.",
+    "detail": "Áp dụng quy tắc \"Nhất chớm – Nhì ưu – Tam đường – Tứ hướng\":\n• Dù bên phải xe của bạn có biển W.207c \"Giao nhau với đường không ưu tiên\" (xe của bạn đang đi trên đường ưu tiên), nhưng quan sát hình thấy xe con màu xanh đã CHỚM đi vào trong giao lộ trước để rẽ trái cắt ngang trước đầu xe bạn.\n• Theo quy tắc \"Nhất chớm\", xe đã vào trong khu vực giao lộ trước được quyền đi trước để giải tỏa giao lộ và tránh va chạm.\n→ Vì vậy, bạn phải \"Nhường xe con rẽ trái trước\". Đáp án \"Đi thẳng không nhường\" là sai vì dễ gây tai nạn.",
+    "tip": "\"Nhất chớm\" đứng trước cả \"Tam đường\" – xe đã vào giao lộ rồi thì phải nhường."
+  },
+  "464": {
+    "summary": "Người lái xe điều khiển xe đi theo hướng 1 và 2 là đúng quy tắc giao thông.",
+    "detail": "Quan sát các biển báo và mũi tên hướng đi tại ngã tư:\n• Phía bên phải có biển P.123b \"Cấm rẽ phải\" → hướng 4 (rẽ phải) bị cấm.\n• Phía trước lệch trái có một dải phân cách cỏ giữa đường nhánh; ngay đầu dải phân cách đặt biển P.102 \"Cấm đi ngược chiều\" (nền đỏ gạch trắng ngang) → cấm đi vào hướng 3 (đi ngược chiều).\n• Hướng 2 (đi thẳng) và hướng 1 (rẽ trái trước dải phân cách, vào đúng chiều đường) không bị biển nào cấm.\n→ Vì vậy, xe được đi theo hướng 1 và 2. Đáp án \"Chỉ hướng 2\" bỏ sót hướng 1; đáp án \"Tất cả các hướng trừ hướng 3\" sai vì có hướng 4 bị cấm; đáp án \"Tất cả các hướng trừ hướng 4\" sai vì có hướng 3 đi ngược chiều.",
+    "tip": "Gặp biển cấm đi ngược chiều đặt ở đầu dải phân cách, chỉ hướng chui vào sau biển đó bị cấm."
+  },
+  "465": {
+    "summary": "Xe con (B) phải nhường đường là đúng quy tắc giao thông.",
+    "detail": "Quan sát mặt đường gồm 2 làn cùng chiều, ngăn cách chiều ngược lại bằng vạch đôi liền màu vàng và phân 2 làn cùng chiều bằng vạch trắng đứt nét:\n• Xe con (A) màu cam đang đi thẳng ổn định trong làn đường bên phải của mình.\n• Xe con (B) màu xanh đang từ làn bên trái chuyển làn sang phải (cắt ngang vạch trắng đứt nét) hướng vào phần đường xe A đang đi.\n• Theo quy tắc giao thông, khi chuyển làn đường phải quan sát và nhường đường cho xe đang đi thẳng đúng làn; xe phía sau không được chèn ép xe đi đúng làn.\n→ Vì vậy, xe con (B) phải nhường đường. Đáp án \"Xe con (A)\" là sai.",
+    "tip": "Xe nào chuyển làn phải nhường đường cho xe đang đi thẳng ổn định trong làn."
+  },
+  "466": {
+    "summary": "Người lái xe phải nhường đường cho xe buýt và xe tải.",
+    "detail": "Quan sát tình huống tại ngã tư có đèn tín hiệu màu xanh:\n• Xe của bạn đang chuẩn bị rẽ trái.\n• Xe buýt (màu vàng xanh) từ hướng đối diện đang đi thẳng; xe tải (cabin xanh thùng trắng) từ phía bên phải đi sang.\n• Theo quy tắc nhường đường khi cùng đèn xanh tại nơi đường giao nhau: xe muốn rẽ trái phải nhường đường cho xe đi thẳng từ hướng đối diện (xe buýt) và xe đi tới từ bên phải (xe tải).\n→ Vì vậy, bạn phải \"Nhường đường cho xe buýt và xe tải\". Hai đáp án \"Rẽ trái ngay trước xe buýt\" và \"Rẽ trái trước xe tải\" đều sai vì cắt ngang hướng ưu tiên của xe khác.",
+    "tip": "Cùng đèn xanh mà xe mình rẽ trái thì phải nhường cả xe đi thẳng đối diện lẫn xe bên phải."
+  },
+  "467": {
+    "summary": "Những xe vi phạm là xe con (E) và xe mô tô (D).",
+    "detail": "Quan sát giá long môn gồm 4 làn cùng chiều (từ dải phân cách cỏ bên trái sang lề phải), lần theo đúng các vạch đứt trắng chia làn:\n• Làn 1 (trong cùng trái): biển dành riêng cho ô tô con → xe con (A) màu xanh lá đi đúng.\n• Làn 2: biển làn hỗn hợp dành cho ô tô con và xe mô tô (ngăn ngang đôi) → xe mô tô (C) màu đỏ và xe con (B) màu vàng cùng đi đúng.\n• Làn 3: biển chỉ dành cho xe mô tô → xe con (E) màu tím đi vào làn xe mô tô → VI PHẠM.\n• Làn 4 (ngoài cùng phải): biển dành riêng cho ô tô → xe mô tô (D) đi vào làn ô tô → VI PHẠM.\n→ Vậy chỉ xe con (E) và xe mô tô (D) vi phạm. Các đáp án có nhắc xe A, B hoặc C đều sai.",
+    "tip": "Làn 2 có cả hình ô tô lẫn mô tô nên B (ô tô) và C (mô tô) đều hợp lệ; chỉ E và D sai làn."
+  },
+  "468": {
+    "summary": "Xe tải được đi trước là đúng quy tắc giao thông.",
+    "detail": "Quan sát giao lộ từ trong xe của bạn:\n• Ngay bên phải đầu xe của bạn có biển báo W.208 \"Giao nhau với đường ưu tiên\" (hình tam giác ngược nền vàng viền đỏ) → xe của bạn đang ở trên đường không ưu tiên, phải nhường đường.\n• Xe tải (cabin xanh thùng trắng) đang đi từ bên trái tới trên trục đường cắt ngang (đường ưu tiên).\n→ Theo quy tắc \"Tam đường\", xe tải đi trên đường ưu tiên được quyền đi trước. Đáp án \"Xe của bạn\" là sai.",
+    "tip": "Thấy biển tam giác ngược W.208 ngay trước mặt là mình đang ở đường nhánh, phải nhường."
+  },
+  "469": {
+    "summary": "Người lái xe được phép quay đầu theo hướng A.",
+    "detail": "Quan sát biển báo và hai quỹ đạo quay đầu trên mặt đường:\n• Bên phải giao lộ có biển P.123a \"Cấm rẽ trái\". Theo quy định hiện hành, biển cấm rẽ trái KHÔNG cấm quay đầu xe, nên xe vẫn được quay đầu.\n• Hướng A đi qua vạch kẻ đường cho người đi bộ, tiến vào khu vực giao lộ rồi mới quay đầu → ĐÚNG quy tắc (chỉ quay đầu ở nơi đường giao nhau, không đè lên vạch người đi bộ).\n• Hướng B quay đầu sớm ngay giữa đoạn đường trước vạch kẻ người đi bộ và trước khu vực giao lộ → SAI quy tắc.\n→ Đáp án đúng là \"Quay đầu theo hướng A\". Đáp án \"Hướng B\" sai do quay đầu sai vị trí; đáp án \"Cấm quay đầu\" sai vì biển P.123a không cấm quay đầu.",
+    "tip": "Gặp biển cấm rẽ trái vẫn được quay đầu, nhưng phải tiến vào giữa ngã tư qua vạch đi bộ."
+  },
+  "470": {
+    "summary": "Thứ tự các xe đi đúng: xe của bạn và xe con, xe tải.",
+    "detail": "Quan sát ngã tư từ góc nhìn xe của bạn:\n• Bên phải trước mặt có biển W.207a \"Giao nhau với đường không ưu tiên\" → xe của bạn (đi thẳng) đang ở trên đường ưu tiên nên được đi trước.\n• Xe con màu xanh (bên trái) rẽ phải vào phần đường ngược chiều, KHÔNG giao cắt hay xung đột với hướng đi thẳng của xe bạn nên có thể đi đồng thời cùng lúc với xe của bạn.\n• Xe tải (bên phải) nằm trên đường không ưu tiên và lại rẽ trái cắt qua hướng đi của cả xe bạn và làn ngược chiều nên phải nhường đường và đi sau cùng.\n→ Thứ tự đúng là \"Xe của bạn và xe con, xe tải\". Các đáp án để xe tải đi trước hoặc xe của bạn đi sau đều sai.",
+    "tip": "Xe của bạn trên đường ưu tiên đi thẳng + xe con rẽ phải không giao cắt nhau → đi cùng lúc."
+  },
+  "471": {
+    "summary": "Bật tín hiệu báo hiệu bằng đèn hoặc còi, khi đủ điều kiện an toàn, tăng tốc cho xe chạy vượt qua.",
+    "detail": "Quan sát đường thẳng thông thoáng phía trước có vạch đôi liền màu vàng phân chiều xe ngược lại và vạch trắng đứt nét phân làn cùng chiều:\n• Xe tải thùng trắng đang chạy ở làn bên phải phía trước; làn bên trái cùng chiều hoàn toàn trống, có thể vượt bên trái khi đảm bảo an toàn.\n• Theo quy tắc vượt xe, trước khi vượt phải báo hiệu bằng đèn hoặc còi (trong đô thị hoặc ban đêm không dùng còi thì dùng đèn), quan sát phía trước/sau đủ điều kiện an toàn rồi mới tăng tốc vượt dứt khoát.\n→ Đáp án đầy đủ và đúng quy định là bật tín hiệu bằng đèn hoặc còi, khi đủ điều kiện an toàn thì tăng tốc vượt qua. Hai đáp án còn lại đều sai vì thiếu bước báo hiệu và kiểm tra điều kiện an toàn trước khi vượt/đánh lái.",
+    "tip": "Khi muốn vượt xe, chọn đáp án có đủ: báo hiệu (đèn/còi) + đủ điều kiện an toàn + tăng tốc vượt."
+  },
+  "472": {
+    "summary": "Theo tín hiệu đèn, xe con và xe tải phải dừng lại.",
+    "detail": "Quan sát tín hiệu đèn phân làn ở cả hai phía đối diện nhau:\n• Phía dưới bên trái (từ trái sang phải): làn rẽ trái đèn xanh → xe khách được đi; làn đi thẳng đèn đỏ → xe tải phải DỪNG; làn rẽ phải đèn đỏ → xe con phải DỪNG.\n• Phía trên bên phải (theo góc nhìn tài xế đi xuống trái): làn rẽ phải đèn đỏ → xe tải phải DỪNG; làn đi thẳng đèn đỏ → xe con phải DỪNG; làn rẽ trái đèn xanh → xe mô tô được đi.\n→ Ở cả hai phía, các xe phải dừng lại đều là xe con và xe tải. Các đáp án có nhắc xe khách hoặc xe mô tô đều sai vì hai loại xe đó đều đang có đèn xanh.",
+    "tip": "Đọc lần lượt từng mũi tên đèn ở làn tương ứng — đỏ dừng, xanh đi."
+  },
+  "473": {
+    "summary": "Những xe chấp hành đúng là xe con (A), xe con (C), xe con (E) và xe buýt (G).",
+    "detail": "Quan sát các vạch kẻ đường trên hình:\n• Bên trái là vạch đôi liền màu vàng phân chia hai chiều xe chạy → cấm đè vạch, cấm lấn sang làn ngược chiều.\n• Làn ngoài cùng bên phải có chữ \"XE BUÝT\" và được ngăn bởi vạch liền màu trắng → làn dành riêng cho xe buýt.\n• Kiểm tra từng xe: xe con (B) màu xanh tím đang đè/lấn vạch đôi liền vàng sang làn ngược chiều → VI PHẠM; xe tải (D) đang đè vạch liền trắng đi vào làn dành riêng cho xe buýt → VI PHẠM.\n• Các xe còn lại: xe con (A), xe con (C), xe con (E) chạy đúng làn ô tô và xe buýt (G) chạy đúng làn XE BUÝT → chấp hành đúng.\n→ Các đáp án có nhắc xe tải (D) hoặc xe con (B) đều sai.",
+    "tip": "Câu hỏi xe \"chấp hành đúng\" thì loại ngay B (đè vạch đôi vàng) và D (lấn làn xe buýt)."
+  },
+  "474": {
+    "summary": "Người lái xe bị cấm vượt xe tải để đi thẳng trong trường hợp này.",
+    "detail": "Quan sát phía trước xe của bạn:\n• Xe tải thùng trắng đang chạy sát phía trước che khuất tầm nhìn; ngay phía trước là nơi đường giao nhau (ngã tư đồng cấp có vạch kẻ đường cho người đi bộ).\n• Đường có vạch vàng liền chia đôi trước vạch người đi bộ.\n• Theo quy tắc vượt xe, nghiêm cấm vượt xe tại nơi đường giao nhau, khu vực có vạch người đi bộ qua đường và nơi tầm nhìn bị che khuất.\n→ Đáp án đúng là \"Cấm vượt\". Đáp án \"Được vượt\" là sai và rất nguy hiểm.",
+    "tip": "Sắp đến ngã tư có vạch người đi bộ + vạch vàng liền → cấm vượt tuyệt đối."
+  },
+  "475": {
+    "summary": "Bạn không được phép vượt xe mô tô phía trước.",
+    "detail": "Quan sát hình từ trong xe của bạn:\n• Ngay phía trước là nơi đường giao nhau có biển báo W.208 \"Giao nhau với đường ưu tiên\" (hình tam giác ngược) → xe của bạn đang trên đường không ưu tiên.\n• Giữa đường có vạch kẻ liền màu vàng cấm đè vạch và có vạch người đi bộ qua đường.\n• Theo quy tắc giao thông, không được vượt xe trên đường không ưu tiên khi vào nơi đường giao nhau và không được đè vạch liền vàng.\n→ Đáp án đúng là \"Không được vượt\". Đáp án \"Cho phép\" là sai.",
+    "tip": "Đường không ưu tiên có biển W.208 chuẩn bị vào ngã tư → không được vượt."
+  },
+  "476": {
+    "summary": "Người lái xe dừng tại vị trí B và C là đúng quy tắc giao thông.",
+    "detail": "Quan sát biển báo và ba vị trí A, B, C:\n• Bên phải lề đường đặt biển P.131a \"Cấm đỗ xe\" (vòng tròn đỏ, nền xanh, 1 gạch chéo đỏ). Biển này chỉ CẤM ĐỖ XE, KHÔNG cấm dừng xe.\n• Vị trí A nằm bên trái đường (ngược chiều lưu thông trên đường hai chiều có vạch vàng) → VI PHẠM vì phải dừng, đỗ sát lề phải theo chiều đi của mình.\n• Vị trí B nằm bên phải đường, trước biển báo P.131a → được phép dừng và đỗ.\n• Vị trí C nằm bên phải đường, sau biển báo P.131a → vẫn được phép DỪNG xe (chỉ cấm đỗ).\n→ Đáp án đúng là \"Vị trí B và C\". Các đáp án chứa vị trí A đều sai.",
+    "tip": "Biển 1 gạch đỏ (P.131a) = cấm đỗ nhưng vẫn được dừng; chỉ tuyệt đối tránh dừng bên trái ngược chiều."
+  },
+  "477": {
+    "summary": "Không được dừng xe ở cả hai vị trí A và B.",
+    "detail": "Quan sát biển báo P.130 và quỹ đạo mũi tên đỏ chỉ hai vị trí A, B:\n• Bên phải lề đường có biển P.130 \"Cấm dừng xe và đỗ xe\" (vòng tròn đỏ, nền xanh, gạch chéo chữ X màu đỏ).\n• Vị trí B nằm SAU biển P.130 → đương nhiên bị cấm dừng và cấm đỗ.\n• Vị trí A tuy nằm trước biển nhưng mũi tên chỉ vào vị trí dừng ngay bên trái xe con màu xanh đang đỗ sát lề phải (tức dừng song song với xe khác, bánh xe cách lề đường quá 0,25m, gây cản trở làn xe chạy) → VI PHẠM quy định dừng xe.\n→ Vì vậy, đáp án đúng là \"Không được dừng\". Các đáp án cho phép dừng ở A hoặc B đều sai.",
+    "tip": "Không dừng song song với xe đang đỗ sát lề (A) và không dừng sau biển chữ X đỏ (B)."
+  },
+  "478": {
+    "summary": "Cả hai xe đều vi phạm quy tắc giao thông.",
+    "detail": "Quan sát biển báo và tín hiệu đèn xi-nhan của hai xe cơ giới:\n• Bên phải đầu giao lộ có biển hiệu lệnh R.301a \"Hướng đi phải theo\" (vòng tròn xanh, mũi tên trắng chỉ thẳng) → bắt buộc tất cả các xe phải đi thẳng.\n• Xe ô tô con màu xanh đang bật xi-nhan bên trái (có ý định rẽ trái) → vi phạm hiệu lệnh biển R.301a.\n• Xe mô tô phía trước đang bật xi-nhan bên phải (có ý định rẽ phải) → cũng vi phạm hiệu lệnh biển R.301a.\n→ Vì vậy, \"Cả hai xe\" đều vi phạm quy tắc giao thông. Ba đáp án còn lại đều sai.",
+    "tip": "Gặp biển tròn xanh mũi tên thẳng thì xe nào bật xi-nhan rẽ trái hay rẽ phải đều sai."
+  },
+  "479": {
+    "summary": "Xe vi phạm quy tắc giao thông là xe tải.",
+    "detail": "Kiểm tra hướng đi từng xe theo mũi tên và đèn tín hiệu phân làn ở hai phía:\n• Phía dưới (từ trái sang phải): xe khách ở làn rẽ trái gặp đèn đỏ nên dừng (đúng); xe tải ở làn đi thẳng gặp đèn xanh đi thẳng nhưng lại rẽ trái (VI PHẠM); xe con ở làn rẽ phải gặp đèn xanh rẽ phải (đúng).\n• Phía trên (góc nhìn tài xế đi xuống trái): xe tải ở làn rẽ phải gặp đèn xanh rẽ phải nhưng lại đi thẳng (VI PHẠM); xe con ở làn đi thẳng gặp đèn xanh đi thẳng (đúng); xe mô tô ở làn rẽ trái gặp đèn đỏ dừng lại (đúng).\n→ Chỉ có xe tải vi phạm quy tắc giao thông. Hai đáp án có nhắc xe con đều sai vì cả hai xe con đều đi đúng đèn và đúng làn.",
+    "tip": "Đối chiếu màu đèn với hướng mũi tên đỏ xuất phát từ từng xe — câu này chỉ xe tải đi sai."
+  },
+  "480": {
+    "summary": "Những xe vi phạm là xe khách và xe tải.",
+    "detail": "Kiểm tra mũi tên hướng đi so với đèn tín hiệu phân làn ở hai phía:\n• Phía dưới bên trái: xe khách ở làn chỉ rẽ trái (đèn xanh rẽ trái) nhưng lại đi thẳng → VI PHẠM; xe tải ở làn đi thẳng (đèn đỏ đi thẳng) nhưng lại rẽ trái và vượt đèn đỏ → VI PHẠM; xe con ở làn rẽ phải (đèn xanh rẽ phải) đi đúng hướng → đúng.\n• Phía trên bên phải: xe mô tô ở làn rẽ phải gặp đèn xanh rẽ phải và rẽ đúng hướng → đúng.\n→ Vậy những xe vi phạm là \"Xe khách, xe tải\". Hai đáp án có nhắc xe con đều sai vì xe con đi đúng.",
+    "tip": "Phía dưới chỉ cần nhớ: xe con rẽ phải luôn đúng; xe khách và xe tải đi sai làn/đèn."
+  },
+  "481": {
+    "summary": "Những xe vi phạm là xe tải, xe khách và xe mô tô.",
+    "detail": "Kiểm tra từng xe theo đèn tín hiệu phân làn ở hai phía:\n• Phía dưới bên trái: xe khách ở làn chỉ rẽ trái (đèn xanh rẽ trái) nhưng lại đi thẳng → VI PHẠM; xe tải ở làn đi thẳng gặp đèn đỏ nhưng vẫn đi thẳng → VI PHẠM; xe con ở làn rẽ phải gặp đèn xanh rẽ phải đúng → đúng.\n• Phía trên bên phải: xe mô tô ở làn đi thẳng gặp đèn đỏ nhưng vẫn đi thẳng xuống dưới → VI PHẠM.\n→ Các xe vi phạm gồm xe tải, xe khách và xe mô tô. Các đáp án có nhắc xe con (hoặc \"Cả bốn xe\") đều sai vì xe con đi đúng đèn và đúng làn.",
+    "tip": "Loại xe con xanh rẽ phải đúng đèn xanh ra là chọn ngay được đáp án đúng."
+  },
+  "482": {
+    "summary": "Những xe vi phạm là xe khách và xe tải.",
+    "detail": "Đối chiếu hướng mũi tên và tín hiệu đèn phân làn ở hai phía:\n• Phía dưới bên trái: xe khách ở làn rẽ trái gặp đèn đỏ rẽ trái nhưng lại đi thẳng → VI PHẠM; xe tải ở làn đi thẳng gặp đèn xanh đi thẳng nhưng lại rẽ trái → VI PHẠM.\n• Phía trên bên phải: xe tải ở làn rẽ phải gặp đèn đỏ rẽ phải nhưng lại rẽ trái cắt ngang giao lộ → VI PHẠM; xe con ở làn đi thẳng gặp đèn xanh đi thẳng → đúng.\n→ Vì vậy, chỉ xe khách và xe tải vi phạm. Ba đáp án có chứa xe con đều sai.",
+    "tip": "Xe con trên làn đi thẳng có đèn xanh đi thẳng nên đúng; loại mọi đáp án có \"xe con\"."
+  },
+  "483": {
+    "summary": "Quan sát phía trước, phía sau, khi đủ điều kiện an toàn, bật tín hiệu bằng đèn hoặc còi rồi cho xe chạy vượt qua.",
+    "detail": "Quan sát tình huống thực tế trên đường:\n• Phía trước có một xe con màu xanh bị hỏng đột xuất nằm chắn chéo phần đường bên phải, xung quanh còn có người đứng sát xe và người đi bộ trên vỉa hè hai bên.\n• Để tránh xe hỏng an toàn và đúng luật, người lái xe không được đánh lái gấp mà phải quan sát kỹ phía trước và phía sau, khi đủ điều kiện an toàn thì bật tín hiệu (đèn hoặc còi) rồi mới chuyển hướng chạy vượt qua.\n→ Đáp án đầy đủ nhất là phương án quan sát trước/sau + đủ an toàn + bật tín hiệu rồi vượt qua. Phương án chỉ \"Đánh lái sang trái\" thiếu bước quan sát an toàn/tín hiệu; phương án \"Cấm vượt\" là sai vì xe phía trước bị hỏng dừng đột xuất.",
+    "tip": "Tình huống gặp xe hỏng giữa đường: chọn đáp án dài, đủ bước quan sát – an toàn – tín hiệu."
+  },
+  "484": {
+    "summary": "Những xe chấp hành đúng quy tắc giao thông là xe khách và xe mô tô.",
+    "detail": "Đọc kỹ câu hỏi tìm xe \"chấp hành ĐÚNG\" và kiểm tra đèn phân làn hai phía:\n• Phía dưới bên trái: xe khách ở làn rẽ trái đèn xanh rẽ trái → rẽ trái (ĐÚNG); xe tải vượt đèn đỏ đi thẳng (VI PHẠM); xe con vượt đèn đỏ rẽ phải (VI PHẠM).\n• Phía trên bên phải: xe mô tô ở làn rẽ trái đèn xanh rẽ trái → rẽ trái (ĐÚNG); xe tải vượt đèn đỏ rẽ phải (VI PHẠM); xe con vượt đèn đỏ đi thẳng (VI PHẠM).\n→ Chỉ xe khách và xe mô tô chấp hành đúng. Các đáp án có nhắc xe tải hoặc xe con đều sai.",
+    "tip": "Đọc kỹ câu hỏi \"đúng\" hay \"vi phạm\"! Cả hai xe rẽ trái đều đang gặp đèn xanh."
+  },
+  "485": {
+    "summary": "Những xe vi phạm là xe tải (D) và xe con (B).",
+    "detail": "Quan sát các vạch kẻ đường trên hình (cùng sơ đồ với câu về làn xe buýt):\n• Bên trái là vạch đôi liền màu vàng phân chiều xe chạy → xe con (B) đang đè/lấn sang làn ngược chiều → VI PHẠM.\n• Làn ngoài cùng bên phải có chữ \"XE BUÝT\" tách bằng vạch liền trắng → xe tải (D) đang đè/lấn vào làn dành riêng cho xe buýt → VI PHẠM.\n• Các xe A, C, E (đúng làn ô tô) và xe buýt G (đúng làn xe buýt) đều chấp hành đúng.\n→ Các đáp án có nhắc xe A, C, E hoặc G đều sai.",
+    "tip": "Phân biệt kỹ với câu 554: câu này hỏi \"vi phạm\" nên chọn xe tải (D) và xe con (B)."
+  },
+  "486": {
+    "summary": "Thứ tự đúng: xe mô tô, xe con, xe của bạn.",
+    "detail": "Quan sát biển báo bên phải đầu xe của bạn:\n• Biển W.208 \"Giao nhau với đường ưu tiên\" kèm biển phụ S.506b (nét đậm từ trái rẽ lên thẳng) → trục đường ưu tiên là từ bên trái rẽ lên đường thẳng phía trước.\n• Áp dụng \"Tam đường\": xe mô tô (bên trái, rẽ trái lên đường thẳng) đang đi trên đường ưu tiên nên đi thứ 1.\n• Xe con màu xanh (bên phải, đi thẳng) và xe của bạn (đi thẳng) cùng ở trên đường không ưu tiên → xét \"Tứ hướng\" (bên phải trống): xe con có bên phải trống nên đi thứ 2; xe của bạn vướng xe con ở bên phải nên đi thứ 3.\n→ Thứ tự đúng là \"Xe mô tô, xe con, xe của bạn\". Hai đáp án còn lại sai thứ tự ưu tiên.",
+    "tip": "Nhìn kỹ nét ĐẬM trên biển phụ vuông trắng: đậm ở nhánh nào thì xe trên nhánh đó đi trước."
+  },
+  "487": {
+    "summary": "Thứ tự đúng: xe con, xe của bạn, xe mô tô.",
+    "detail": "Quan sát ngã ba không có biển báo hay đèn tín hiệu (giao nhau đồng cấp):\n• Xe con màu xanh (bên phải, đi thẳng sang trái) có hướng bên phải hoàn toàn trống → đi thứ 1.\n• Sau khi xe con đi, xe của bạn (đi thẳng) có bên phải trống và lại đi thẳng → đi thứ 2.\n• Xe mô tô (đối diện đi tới, rẽ trái sang nhánh đường bên phải) phải nhường đường cho xe đi thẳng ngược chiều → đi sau cùng (thứ 3).\n→ Thứ tự đúng là \"Xe con, xe của bạn, xe mô tô\". Hai đáp án còn lại đều sai.",
+    "tip": "Ngã ba đồng cấp không biển báo: xét bên phải trống trước (xe con), rồi đi thẳng (xe bạn), rẽ trái cuối (mô tô)."
+  },
+  "488": {
+    "summary": "Xe con phải dừng lại trong trường hợp này.",
+    "detail": "Quan sát vị trí cột đèn tín hiệu màu đỏ phía trước:\n• Xe con màu xanh lá đi thẳng tiến về phía giao lộ có đèn đỏ → bắt buộc phải dừng lại trước vạch dừng.\n• Xe của bạn đi theo mũi tên đỏ rẽ phải ngay vào nhánh đường tách riêng trước đảo phân làn và trước vị trí cột đèn đỏ → không đi qua khu vực đèn đỏ nên không phải dừng lại.\n→ Đáp án đúng là \"Xe con\". Hai đáp án \"Xe của bạn\" và \"Cả hai xe\" đều sai.",
+    "tip": "Rẽ phải theo nhánh riêng trước đảo phân làn/trước cột đèn đỏ thì được đi luôn."
+  },
+  "489": {
+    "summary": "Xe của bạn được đi thẳng và rẽ trái.",
+    "detail": "Quan sát đèn tín hiệu và mũi tên chỉ hướng trên mặt đường:\n• Đèn giao thông phía trước đang sáng đèn xanh tròn (cho phép di chuyển theo đúng hướng mũi tên vạch kẻ làn đường).\n• Xe của bạn đang nằm ở làn đường bên trái, trên mặt đường có mũi tên trắng chỉ hướng ĐI THẲNG và RẼ TRÁI (làn rẽ phải nằm tách riêng bên phải vạch liền trắng).\n→ Vì vậy, xe của bạn chỉ được \"Đi thẳng, rẽ trái\". Các đáp án có \"rẽ phải\" đều sai vì bạn không đứng ở làn rẽ phải; đáp án \"Rẽ trái\" thiếu hướng đi thẳng.",
+    "tip": "Đèn xanh nhưng phải tuân theo mũi tên vẽ trong làn mình đang đứng."
+  },
+  "490": {
+    "summary": "Phải dừng lại trước vạch dừng và đi thẳng hoặc rẽ trái khi đèn xanh.",
+    "detail": "Quan sát đèn tín hiệu và vạch kẻ làn đường trước mặt:\n• Đèn chính phía trên đang là ĐÈN ĐỎ, bên cạnh có đèn phụ mũi tên xanh cho phép rẽ phải.\n• Xe của bạn đang dừng ở làn bên trái có vạch mũi tên trắng chỉ hướng ĐI THẲNG và RẼ TRÁI, ngăn cách với làn rẽ phải bằng vạch liền màu trắng.\n• Vì không được đè vạch liền để chuyển sang làn rẽ phải và đang gặp đèn đỏ ở hướng đi của làn mình, bạn buộc phải dừng lại trước vạch dừng và chờ đèn xanh để đi thẳng hoặc rẽ trái.\n→ Hai đáp án \"Chuyển sang làn bên phải và rẽ phải\" và \"Dừng lại và rẽ phải khi đèn xanh\" đều sai do sai làn và đè vạch liền.",
+    "tip": "Đèn chính đỏ, mũi tên phụ xanh rẽ phải nhưng xe ở làn thẳng/trái → bắt buộc đứng chờ đèn xanh."
+  },
+  "491": {
+    "summary": "Giảm tốc độ, rẽ phải sau xe tải và xe đạp.",
+    "detail": "Quan sát tình huống khi xe bạn chuẩn bị rẽ phải:\n• Phía bên phải có biển tròn xanh chỉ dẫn làn đường dành cho xe đạp/xe thô sơ và một người đi xe đạp đang đi thẳng sát lề phải.\n• Từ bên trái, một xe tải (cabin xanh thùng trắng) đang chạy thẳng cắt ngang giao lộ.\n• Khi rẽ phải, bạn phải giảm tốc độ, chú ý nhường đường cho xe đi thẳng trên giao lộ và xe đạp đi thẳng trong làn riêng bên phải để tránh va chạm.\n→ Đáp án đúng là \"Giảm tốc độ, rẽ phải sau xe tải và xe đạp\". Hai đáp án \"Tăng tốc độ...\" đều sai và rất nguy hiểm.",
+    "tip": "Câu xử lý tình huống giao lộ: luôn ưu tiên giảm tốc độ và nhường đường an toàn."
+  },
+  "492": {
+    "summary": "Giảm tốc độ, để người đi bộ qua đường và rẽ phải sau xe con màu xanh.",
+    "detail": "Quan sát tình huống phía trước xe của bạn:\n• Xe con màu xanh phía trước đang giảm tốc độ và rẽ phải qua vạch kẻ đường dành cho người đi bộ.\n• Bên phải giao lộ có người đi bộ đang bước xuống/sắp đi qua đường trên vạch sang đường.\n• Theo quy tắc an toàn, người lái xe phải giảm tốc độ nhường đường cho người đi bộ qua đường và giữ khoảng cách đi sau xe con màu xanh.\n→ Hai đáp án \"Tăng tốc độ...\" và \"rẽ phải trước xe con màu xanh\" đều sai vì dễ gây tai nạn.",
+    "tip": "Gặp người đi bộ và xe phía trước đang rẽ: giảm tốc, nhường người đi bộ và đi sau xe trước."
+  },
+  "493": {
+    "summary": "Bạn phải nhường đường cho cả xe đạp và xe khách.",
+    "detail": "Quan sát ngã tư từ góc nhìn xe của bạn:\n• Ngay bên phải có biển báo STOP (R.122 \"Dừng lại\") → xe của bạn buộc phải dừng và nhường đường cho mọi phương tiện trên đường ưu tiên cắt ngang.\n• Xe của bạn đang bật hướng rẽ trái, phía trước có xe đạp đang đi thẳng cắt ngang giao lộ và xe khách màu đỏ đang đi thẳng từ hướng đối diện.\n→ Vì vậy, bạn phải \"Nhường đường cho xe đạp và xe khách\". Hai đáp án chỉ nhường một trong hai xe đều sai.",
+    "tip": "Gặp biển STOP trước mặt và lại rẽ trái thì phải nhường cả xe đạp lẫn xe khách."
+  },
+  "494": {
+    "summary": "Xe tải phải nhường đường trong trường hợp này.",
+    "detail": "Quan sát biển báo tại ngã ba:\n• Bên phải đầu xe của bạn có biển cảnh báo W.207c \"Giao nhau với đường không ưu tiên\" (nhánh nhỏ bên trái) → xe của bạn (đi thẳng) và xe con màu đỏ (ngược chiều) đều đang đi trên đường ưu tiên.\n• Xe tải (cabin xanh thùng trắng) đi từ nhánh đường bên trái ra (đằng sau lưng biển tam giác ngược W.208 \"Giao nhau với đường ưu tiên\") → xe tải ở trên đường không ưu tiên.\n→ Theo quy tắc \"Tam đường\", \"Xe tải\" phải nhường đường. Hai đáp án \"Xe con\" và \"Xe của bạn\" đều sai vì đều đang đi trên đường ưu tiên.",
+    "tip": "Biển W.207c báo mình trên đường ưu tiên; xe từ nhánh nhỏ bên trái (xe tải) phải nhường."
+  },
+  "495": {
+    "summary": "Xe của bạn phải nhường đường trong trường hợp này.",
+    "detail": "Quan sát tình huống trên đường hai chiều có vạch vàng đứt nét:\n• Bên phía làn đường của bạn có một xe tải nhỏ (xe van) màu xanh đang dừng sát lề và mở bung cửa hậu, gây cản trở ngay trước mũi xe bạn.\n• Phía ngược chiều có xe con màu đỏ đang di chuyển bình thường trên làn của họ.\n• Theo quy tắc tránh xe đi ngược chiều: xe nào có chướng ngại vật bên phía làn đường của mình phải chủ động giảm tốc độ, nhường đường cho xe đi ngược chiều.\n→ Đáp án đúng là \"Xe của bạn\". Đáp án \"Xe đi ngược chiều\" là sai.",
+    "tip": "Chướng ngại vật nằm bên phần đường mình thì xe của mình phải nhường."
+  },
+  "496": {
+    "summary": "Bạn không được vượt những người đi xe đạp có tổ chức.",
+    "detail": "Quan sát hình ảnh trên đường:\n• Phía trước bên phải có một đoàn người đi xe đạp có tổ chức đang di chuyển thành hàng, bên trái là vạch vàng đứt nét nhưng phía ngược chiều có ô tô đỏ đang đi tới.\n• Việc tăng tốc lấn sang làn trái để vượt trong tình huống này rất nguy hiểm và theo câu hỏi chuẩn luật giao thông, không được cắt ngang/vượt ẩu khi gặp đoàn người đi xe đạp có tổ chức và có xe ngược chiều.\n→ Đáp án đúng là \"Không được vượt những người đi xe đạp\". Đáp án \"Tăng tốc độ, chuyển sang làn đường bên trái để vượt\" là sai.",
+    "tip": "Gặp đoàn người đi xe đạp có tổ chức và xe ngược chiều đang tới → không được vượt."
+  },
+  "497": {
+    "summary": "Cả ý 1 và ý 2 đều đúng cách xử lý an toàn.",
+    "detail": "Quan sát tình huống phía trước có xe vàng đang lùi vào nơi đỗ bên phải, xe con màu xanh trước mặt đang chuyển sang làn đường bên trái để tránh:\n• Nếu kiểm tra gương thấy phía sau KHÔNG có xe xin vượt, bạn có thể chuyển sang làn đường bên trái để đi tiếp an toàn (ý 1 đúng).\n• Nếu phía sau CÓ xe xin vượt, bạn không được tạt ra chặn đầu xe sau mà phải giảm tốc độ, ở lại làn đường của mình và dừng lại khi cần thiết (ý 2 đúng).\n→ Phương án tăng tốc vượt xe con trên làn mình (ý 3) là sai vì sẽ đâm vào xe đang lùi. Đáp án đúng là \"Ý 1 và ý 2\".",
+    "tip": "Câu tình huống có 2 nhánh điều kiện \"Nếu phía sau không có / Nếu phía sau có...\" → chọn cả ý 1 và 2."
+  },
+  "498": {
+    "summary": "Phải giảm tốc độ, dừng lại nhường đường khi xe phía trước đang lùi ra khỏi nơi đỗ.",
+    "detail": "Quan sát hình ảnh trên đường phố:\n• Phía trước có một xe van màu trắng đang lùi ngang ra khỏi nơi đỗ bên phải, chiếm gần hết phần đường của bạn.\n• Cách xử lý an toàn và văn minh nhất là giảm tốc độ, dừng lại nhường đường cho xe đó lùi xong rồi mới tiếp tục di chuyển.\n→ Đáp án \"Chuyển sang nửa đường bên trái để đi tiếp\" sai vì dễ xung đột với xe ngược chiều; đáp án \"Bấm còi, nháy đèn báo hiệu và đi tiếp\" sai vì gây nguy hiểm khi xe kia đã lùi ra chắn đường.",
+    "tip": "Thấy xe đang lùi chắn trước mặt → giảm tốc độ, dừng lại nhường đường."
+  },
+  "499": {
+    "summary": "Phanh xe giảm tốc độ và đi sát lề đường bên phải.",
+    "detail": "Quan sát tình huống nguy hiểm trực diện:\n• Trên làn đường của bạn, xe con màu xanh đi ngược chiều đang vượt xe màu vàng (có vạch vàng đứt nét) và lao thẳng về phía trước đầu xe bạn.\n• Để giảm thiểu nguy cơ va chạm đối đầu, bạn phải chủ động phanh xe giảm tốc độ và cho xe đi sát về phía lề đường bên phải theo chiều đi của mình để tạo khoảng trống an toàn.\n→ Đáp án giữ nguyên tốc độ rất nguy hiểm; đáp án đi sát lề bên trái là sai vì sẽ lao vào phần đường ngược chiều của xe vàng.",
+    "tip": "Gặp xe ngược chiều lấn làn vượt ẩu → phanh giảm tốc và né sát lề phải."
+  },
+  "500": {
+    "summary": "Phanh xe giảm tốc độ chờ xe tải phía trước chuyển làn đường.",
+    "detail": "Quan sát hình trên đường nhiều làn một chiều có dải phân cách cứng bên trái:\n• Phía trước ở làn bên phải, xe tải lớn đang bật tín hiệu xin chuyển sang làn đường bên trái (làn bạn đang đi) và bánh xe đã bắt đầu đè/lấn vạch.\n• Để đảm bảo an toàn, bạn cần phanh xe giảm tốc độ, giữ khoảng cách và chờ xe tải chuyển làn xong.\n→ Phương án vượt trái không có làn trống sát dải phân cách; phương án bấm còi cố vượt qua xe tải trên làn mình rất dễ bị xe tải ép vào điểm mù và gây tai nạn.",
+    "tip": "Xe tải lớn phía trước đang xin chuyển làn vào làn mình → giảm tốc nhường chờ nó sang xong."
+  },
+  "501": {
+    "summary": "Giảm tốc độ và đi thẳng qua ngã tư.",
+    "detail": "Quan sát giao lộ từ trong xe của bạn (chú ý cả ba gương chiếu hậu):\n• Bên phải có biển W.208 \"Giao nhau với đường ưu tiên\" (biển tam giác ngược) → cần chú ý quan sát nhường đường cho xe trên đường ưu tiên.\n• Tuy nhiên, trên cả hai hướng đường ưu tiên cắt ngang hoàn toàn KHÔNG có phương tiện nào (các xe nhìn thấy trong gương chỉ ở phía sau xe bạn).\n→ Vì vậy, bạn không cần dừng hẳn mà chỉ cần \"Giảm tốc độ và đi thẳng qua ngã tư\" an toàn. Đáp án \"Tăng tốc độ\" sai vì nguy hiểm khi qua ngã tư không ưu tiên; \"Dừng xe trước vạch dừng\" không cần thiết khi đường ưu tiên trống.",
+    "tip": "Biển W.208 mà đường cắt ngang không có xe nào → giảm tốc độ đi thẳng (không cần dừng hẳn)."
+  },
+  "502": {
+    "summary": "Thứ tự đúng: xe đạp, xe mô tô, xe của bạn.",
+    "detail": "Áp dụng quy tắc \"Nhất chớm – Nhì ưu – Tam đường – Tứ hướng\" tại ngã tư đồng cấp (không biển báo, không đèn):\n• Trên bảng đồng hồ xe của bạn đang sáng xi-nhan trái (bạn định rẽ trái).\n• Xét hướng bên phải trống của từng xe: xe đạp (đi thẳng từ đối diện về phía bạn) có hướng bên phải (bên trái ảnh) hoàn toàn trống → đi thứ 1.\n• Tiếp theo, xe mô tô đỏ (bên phải đi thẳng sang trái) có hướng bên phải trống sau khi xe đạp qua → đi thứ 2.\n• Xe của bạn vừa vướng xe mô tô bên phải vừa rẽ trái → đi sau cùng (thứ 3).\n→ Thứ tự đúng là \"Xe đạp, xe mô tô, xe của bạn\". Hai đáp án còn lại sai.",
+    "tip": "Ngã tư đồng cấp: xét \"bên phải trống\" lần lượt — xe đạp (1) → mô tô (2) → xe bạn rẽ trái (3)."
+  },
+  "503": {
+    "summary": "Thứ tự đúng: xe của bạn, xe con, xe tải.",
+    "detail": "Quan sát biển báo bên phải đầu xe của bạn:\n• Biển I.401 \"Bắt đầu đường ưu tiên\" kèm biển phụ S.506a (nét đậm từ dưới rẽ sang trái) → hướng đường ưu tiên đi từ đường của bạn rẽ trái.\n• Theo quy tắc \"Tam đường\": xe của bạn đang đi trên đường ưu tiên và rẽ trái theo đúng nhánh ưu tiên → đi thứ 1.\n• Xe con đỏ (đối diện, rẽ phải) và xe tải xanh (bên phải, đi thẳng sang trái) cùng ở trên đường không ưu tiên → xét \"Tứ hướng\" (bên phải trống): từ hướng xe con nhìn sang phải (bên trái ảnh) hoàn toàn trống → xe con đi thứ 2; xe tải vướng xe con ở bên phải → đi thứ 3.\n→ Đáp án đúng là \"Xe của bạn, xe con, xe tải\". Ba đáp án còn lại đều sai.",
+    "tip": "Đọc kỹ nét đậm trên biển phụ dưới hình thoi vàng: đậm dưới + trái nên xe bạn đi đầu tiên."
+  },
+  "504": {
+    "summary": "Xe của bạn phải nhường đường trong trường hợp này.",
+    "detail": "Quan sát biển báo bên phải xe của bạn:\n• Biển W.208 \"Giao nhau với đường ưu tiên\" kèm biển phụ S.506b (nét đậm nối từ nhánh bên trái lên phía trước) → trục đường ưu tiên là từ trái rẽ lên thẳng.\n• Xe con màu xanh (từ bên trái đi tới, rẽ trái lên thẳng) đang đi trên đường ưu tiên.\n• Xe của bạn đi thẳng trên đường không ưu tiên (gặp biển tam giác ngược) → phải nhường đường.\n→ Đáp án đúng là \"Xe của bạn\". Đáp án \"Xe con\" là sai.",
+    "tip": "Biển tam giác ngược W.208 + nét đậm nối nhánh bên trái → xe con đi trên nhánh ưu tiên."
+  },
+  "505": {
+    "summary": "Xe của bạn phải nhường đường trong trường hợp này.",
+    "detail": "Quan sát đường hẹp qua hầm chui phía trước:\n• Bên phải có biển P.132 \"Nhường đường cho xe cơ giới đi ngược chiều qua đường hẹp\" (vòng tròn đỏ, nền trắng, mũi tên đỏ chiều đi lên của mình và mũi tên đen chiều đi xuống ngược lại).\n• Phía trong hầm chui có xe con màu đỏ ngược chiều đang đi tới.\n→ Theo hiệu lệnh biển P.132, \"Xe của bạn\" phải nhường đường cho xe ngược chiều qua đường hẹp trước. Đáp án \"Xe con\" là sai.",
+    "tip": "Gặp biển tròn mũi tên ĐỎ hướng về chiều mình đi → chiều mình phải nhường đường."
+  },
+  "506": {
+    "summary": "Giảm tốc độ, để người đi bộ sang đường trước, sau đó mới cho xe đi qua vạch người đi bộ sang đường.",
+    "detail": "Quan sát đường phố phía trước xe của bạn:\n• Bên phải có biển chỉ dẫn I.423a \"Vị trí người đi bộ sang ngang\" (hình vuông xanh, người đi bộ trên vạch trắng).\n• Phía trước có vạch sang đường và có người đi bộ đứng chờ bên lề đường bên trái chuẩn bị sang đường.\n• Theo quy tắc giao thông, khi gặp vạch người đi bộ và có người đi bộ đang/sắp sang đường, người lái xe phải giảm tốc độ và nhường cho người đi bộ qua đường trước.\n→ Hai đáp án \"đi qua vạch... để người đi bộ sang đường sau\" đều sai và vi phạm quyền ưu tiên của người đi bộ.",
+    "tip": "Thấy biển xanh người đi bộ sang ngang → luôn nhường người đi bộ đi trước."
+  },
+  "507": {
+    "summary": "Xe của bạn được đi trước trong trường hợp này.",
+    "detail": "Quan sát giao lộ từ trong xe của bạn (xi-nhan trái đang bật vàng):\n• Bên phải trước mặt có biển W.207a \"Giao nhau với đường không ưu tiên\" (mũi tên thẳng nét đậm cắt thanh ngang mỏng) → xe của bạn đang đi trên ĐƯỜNG ƯU TIÊN.\n• Xe con màu vàng từ nhánh đường bên phải đi ra đang ở trên đường không ưu tiên.\n→ Theo quy tắc \"Tam đường\", dù xe của bạn rẽ trái nhưng đang đi trên đường ưu tiên nên vẫn được quyền đi trước xe con trên đường không ưu tiên. Đáp án \"Xe con\" là sai.",
+    "tip": "Biển tam giác vàng có mũi tên dọc ĐẬM = mình trên đường ưu tiên, được đi trước cả khi rẽ trái."
+  },
+  "508": {
+    "summary": "Thứ tự đúng: xe tải, xe con, xe của bạn.",
+    "detail": "Quan sát ngã tư không có biển báo hay đèn tín hiệu (giao nhau đồng cấp):\n• Xe tải xanh (đối diện đi thẳng tới) có hướng bên phải (bên trái ảnh) hoàn toàn trống → đi thứ 1.\n• Tiếp theo, xe con màu vàng (bên phải đi thẳng sang trái) có hướng bên phải trống sau khi xe tải qua → đi thứ 2.\n• Xe của bạn đang bật xi-nhan trái (rẽ trái) và vướng xe con ở bên phải → đi sau cùng (thứ 3).\n→ Thứ tự đúng là \"Xe tải, xe con, xe của bạn\". Hai đáp án còn lại đều sai.",
+    "tip": "Ngã tư không biển báo: tìm xe bên phải trống đầu tiên là xe tải (1) → xe con (2) → xe bạn rẽ trái (3)."
+  },
+  "509": {
+    "summary": "Giảm tốc độ cho xe đi sát phần đường bên phải.",
+    "detail": "Quan sát đoạn đường đồi núi phía trước:\n• Đường đang vào khúc cua cong sang phải, bị khuất tầm nhìn và giữa đường có vạch liền màu vàng (cấm lấn làn/cấm đè vạch).\n• Trong gương chiếu hậu có xe đi phía sau.\n• Cách xử lý an toàn và đúng luật là giảm tốc độ và giữ xe đi sát phần đường bên phải của mình.\n→ Hai đáp án \"cho xe lấn sang phần đường bên trái\" đều sai vì đè vạch liền vàng và rất dễ đấu đầu xe ngược chiều khuất tầm nhìn.",
+    "tip": "Đường cua khuất tầm nhìn + vạch vàng liền → giảm tốc độ, bám sát bên phải."
+  },
+  "510": {
+    "summary": "Xe tải được đi trước trong trường hợp này.",
+    "detail": "Quan sát ngã tư có đèn tín hiệu màu xanh:\n• Cả xe của bạn và xe tải đỏ đối diện đều đang được phép di chuyển theo đèn xanh.\n• Theo hướng mũi tên và xi-nhan trái trên bảng đồng hồ, xe của bạn muốn RẼ TRÁI; còn xe tải màu đỏ ở hướng đối diện đang ĐI THẲNG.\n• Theo quy tắc nhường đường khi cùng đèn xanh: xe rẽ trái phải nhường đường cho xe đi thẳng ngược chiều.\n→ Vì vậy, \"Xe tải\" được đi trước. Đáp án \"Xe của bạn\" là sai.",
+    "tip": "Cùng đèn xanh, xe đi thẳng luôn được đi trước xe rẽ trái."
+  },
+  "511": {
+    "summary": "Chỉ xe con dừng đúng theo quy tắc giao thông.",
+    "detail": "Quan sát điểm giao cắt giữa đường bộ và đường sắt không có rào chắn (có biển W.211a, biển chữ thập W.242a và đèn đỏ báo hiệu tàu sắp tới):\n• Theo quy tắc an toàn khi dừng xe chờ tàu hỏa tại nơi không có rào chắn, phương tiện phải dừng cách đường ray gần nhất tối thiểu 5 mét.\n• Trên hình: xe mô tô dừng cách ray chỉ 3m (< 5m) → SAI; xe con màu xanh dừng cách ray 6m (≥ 5m) → ĐÚNG.\n→ Đáp án đúng là \"Xe con\". Hai đáp án có nhắc xe mô tô đều sai.",
+    "tip": "Dừng trước đường sắt không rào chắn tối thiểu 5m — 6m đúng, 3m sai."
+  },
+  "512": {
+    "summary": "Thứ tự đúng: xe của bạn, xe tải, xe đạp.",
+    "detail": "Quan sát ngã tư không có biển báo hay đèn tín hiệu (giao nhau đồng cấp):\n• Xe của bạn (đi thẳng) có hướng bên phải hoàn toàn trống → đi thứ 1.\n• Tiếp theo, xe tải (đi từ bên trái thẳng sang phải) có hướng bên phải trống sau khi xe của bạn đi qua → đi thứ 2.\n• Xe đạp (đi từ hướng đối diện tới, rẽ trái sang nhánh đường bên phải) phải nhường cho các xe đi thẳng nên đi sau cùng (thứ 3).\n→ Thứ tự đúng là \"Xe của bạn, xe tải, xe đạp\". Hai đáp án còn lại đều sai.",
+    "tip": "Ngã tư đồng cấp: xe bạn bên phải trống đi trước → xe tải đi thẳng → xe đạp rẽ trái sau cùng."
+  },
+  "513": {
+    "summary": "Để điều khiển xe rẽ trái, bạn chọn hướng 1.",
+    "detail": "Quan sát đường hai chiều có vạch vàng đứt nét phía trước dẫn vào ngã ba (đèn xi-nhan trái đang bật):\n• Hướng 1 đi thẳng đúng làn đường bên phải của mình đến khu vực giao lộ rồi mới đánh lái rẽ trái → ĐÚNG quy tắc (giữ đúng phần đường bên phải trước khi rẽ).\n• Hướng 2 đánh lái lấn sang làn đường ngược chiều bên trái (cắt ngang vạch vàng đứt nét) ngay từ trước ngã ba → SAI và dễ gây va chạm trực diện với xe ngược chiều.\n→ Đáp án đúng là \"Hướng 1\". Các đáp án \"Hướng 2\" và \"Cả hai hướng\" đều sai.",
+    "tip": "Rẽ trái luôn đi thẳng sát trong phần đường mình tới giao lộ rồi mới rẽ (hướng 1)."
+  },
+  "514": {
+    "summary": "Giữ nguyên đèn chiếu gần, giảm tốc độ, đi sau xe phía trước.",
+    "detail": "Quan sát tình huống lái xe ban đêm (trên bảng đồng hồ đèn chiếu gần màu xanh đang bật):\n• Xe đi ngược chiều đang bật đèn pha (chiếu xa) gây chói mắt; đồng thời trên làn của bạn phía trước có xe con đang chạy và trong gương phải có xe khác đang đi sát bên cạnh.\n• Cách xử lý an toàn và đúng văn hóa giao thông là giữ nguyên đèn chiếu gần (không bật pha trả đũa gây lóa mắt hai bên), giảm tốc độ và đi sau xe phía trước.\n→ Hai đáp án \"Bật đèn chiếu xa\" và \"tăng tốc độ vượt xe cùng chiều\" đều sai vì mất tầm nhìn và cực kỳ nguy hiểm.",
+    "tip": "Ban đêm gặp xe ngược chiều giương pha: giữ cốt (chiếu gần), giảm tốc, bám sau xe trước."
+  },
+  "515": {
+    "summary": "Dừng lại trước rào chắn một khoảng cách an toàn.",
+    "detail": "Quan sát khu vực giao cắt với đường sắt phía trước:\n• Bên phải có biển W.210 \"Giao nhau với đường sắt có rào chắn\", đèn báo hiệu màu đỏ đang sáng và nhân viên gác chắn đang kéo rào chắn dịch chuyển ngang đường.\n• Theo quy tắc giao thông đường bộ, khi chuông/đèn đỏ bật sáng hoặc rào chắn đang dịch chuyển, mọi phương tiện bắt buộc phải dừng lại trước rào chắn một khoảng cách an toàn.\n→ Đáp án cố tăng tốc vượt qua rất nguy hiểm đến tính mạng; đáp án yêu cầu người gác chắn kéo chậm barie là vi phạm quy định an toàn đường sắt.",
+    "tip": "Đèn đỏ đường sắt sáng hoặc barie đang đóng → dừng lại an toàn, tuyệt đối không cố vượt."
+  },
+  "516": {
+    "summary": "Xe con màu đỏ nhập làn đường cao tốc theo hướng mũi tên là sai.",
+    "detail": "Quan sát tình huống nhập làn trên đường cao tốc:\n• Xe con màu đỏ từ nhánh đường dẫn đi lên nhưng không chạy theo làn tăng tốc và không nhường đường cho xe đang lưu thông trên cao tốc.\n• Thay vào đó, mũi tên đỏ đứt nét cho thấy xe đỏ cắt chéo ngang ngay trước đầu xe con màu xanh đang chạy trên cao tốc (cắt vào khoảng cách an toàn giữa xe xanh và xe tải nhỏ phía trước) → rất nguy hiểm.\n→ Vì vậy, hành vi nhập làn của xe con màu đỏ là \"Sai\". Đáp án \"Đúng\" là sai.",
+    "tip": "Nhập làn cao tốc phải nhường đường cho xe đang chạy trên làn chính, không được cắt ngang."
+  },
+  "517": {
+    "summary": "Xe con màu đỏ không được phép vượt khi xe con màu xanh đang vượt xe tải.",
+    "detail": "Quan sát đường hai chiều có vạch vàng đứt nét phân chia:\n• Xe con màu xanh phía trước đang đánh lái vượt xe tải thùng trắng.\n• Theo quy tắc vượt xe, không được vượt xe khi xe phía trước đã có tín hiệu vượt hoặc đang vượt một xe khác (vượt dây chuyền cùng lúc hai xe trên đường hai chiều là vô cùng nguy hiểm và bị cấm).\n→ Vì vậy, xe con màu đỏ \"Không được vượt\". Đáp án \"Được vượt\" là sai.",
+    "tip": "Cấm vượt khi xe phía trước đang vượt xe khác (không vượt kép)."
+  },
+  "518": {
+    "summary": "Xe con màu vàng vượt xe con màu đỏ là đúng quy tắc giao thông.",
+    "detail": "Quan sát kỹ vạch kẻ đường đôi màu vàng ở giữa đường:\n• Phía bên làn của xe con màu vàng và xe đỏ là vạch ĐỨT nét màu vàng; phía bên chiều ngược lại là vạch LIỀN màu vàng.\n• Theo QCVN 41:2019 (vạch 1.3 – vạch đôi nét liền và nét đứt), xe ở phía có nét đứt được phép cắt qua vạch để vượt xe khi đảm bảo an toàn.\n• Quan sát làn ngược chiều phía trước đang trống hoàn toàn, xe con màu xanh phía trước ở xa cùng chiều và xe đỏ đi sát đúng làn.\n→ Vì vậy, xe con màu vàng vượt xe đỏ là \"Đúng\". Đáp án \"Không đúng\" là sai.",
+    "tip": "Vạch đôi một liền một đứt: xe bên phía nét ĐỨT được phép đè vạch vượt xe."
+  },
+  "519": {
+    "summary": "Xe con màu xanh và xe máy phía sau phải giảm tốc độ chờ xe container rẽ xong rồi tiếp tục đi.",
+    "detail": "Quan sát tình huống tại ngã tư:\n• Xe đầu kéo kéo rơ-moóc (xe container) đang bật xi-nhan và đánh lái rẽ phải.\n• Do xe có chiều dài lớn, khi rẽ phải phần đuôi rơ-moóc sẽ ôm sát vào trong tạo ra vùng điểm mù và nguy cơ ép chặt phương tiện bên phải; đồng thời đầu xe lại mở rộng sang trái.\n• Vì vậy, xe con màu xanh và xe máy phía sau phải \"Giảm tốc độ chờ xe container rẽ xong rồi tiếp tục đi\" để bảo đảm an toàn.\n→ Vượt bên phải rất dễ bị rơ-moóc kẹp vào lề đường; vượt bên trái ngay tại giao lộ cũng không an toàn và sai quy tắc.",
+    "tip": "Gặp xe container đang rẽ: tuyệt đối không luồn bên phải hay cố vượt trái — chờ nó rẽ xong."
+  }
+}

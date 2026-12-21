@@ -1,0 +1,11 @@
+node_modules
+dist
+.DS_Store
+*.local
+scripts/sheets
+data/batches
+data/raw_hang_b.json
+data/prepared_all.json
+data/image_map.json
+*.tmp
+__pycache__

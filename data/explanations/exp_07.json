@@ -1,0 +1,327 @@
+{
+  "391": {
+    "summary": "Đáp án đúng là ý 2: Chỉ dẫn hướng rẽ để nhắc người điều khiển phương tiện chuẩn bị đổi hướng đi khi sắp vào đường cong nguy hiểm, có bán kính cong nhỏ.",
+    "detail": "Biển trong hình có hình chữ nhật nền vàng nổi bật với mũi tên nhọn màu đen hướng sang phải (>), đây là biển chỉ dẫn hướng rẽ (IE.469a theo QCVN 41:2024, nhóm biển chỉ hướng đường cong). Biển được đặt tại phía ngoài đoạn đường cong nguy hiểm, bán kính cong nhỏ để nhắc lái xe giảm tốc độ và chuẩn bị đánh lái theo hướng mũi tên. Ý 1 bị loại vì đó là chức năng của biển chỉ dẫn chướng ngại vật phía trước (IE.468a/b/c, gồm các vạch sọc chéo đen - vàng xếp dọc).",
+    "tip": "Nền vàng mũi tên nhọn đen đơn (>) là chỉ hướng rẽ đường cong nguy hiểm; sọc chéo đen-vàng dạng thanh đứng mới là chướng ngại vật."
+  },
+  "392": {
+    "summary": "Đáp án đúng là Vạch 3.",
+    "detail": "Cả ba đều là vạch mũi tên chỉ hướng trên mặt đường màu trắng (nhóm Vạch 9.3 theo QCVN 41:2024), quy định hướng bắt buộc các phương tiện phải tuân theo tại làn đường trước nơi giao nhau. Quan sát từng vạch từ trái sang phải: Vạch 1 có một nhánh cong sang phải (chỉ được rẽ phải); Vạch 2 có nhánh đi thẳng kết hợp nhánh rẽ trái (chỉ được đi thẳng và rẽ trái); Vạch 3 có nhánh đi thẳng kết hợp nhánh rẽ phải (chỉ được đi thẳng và rẽ phải). Do đó chỉ Vạch 3 đáp ứng đúng yêu cầu đề bài; các phương án có Vạch 1 hoặc Vạch 2 đều bị loại.",
+    "tip": "Nhìn đầu mũi tên: Vạch 1 rẽ phải, Vạch 2 thẳng + trái, Vạch 3 thẳng + phải — đề hỏi 'thẳng và rẽ phải' chọn ngay Vạch 3."
+  },
+  "393": {
+    "summary": "Đáp án đúng là Vạch 1 và vạch 2.",
+    "detail": "Theo QCVN 41:2024, màu sắc vạch dọc đường quyết định chức năng phân làn hay phân chiều: màu TRẮNG phân chia các làn xe chạy cùng chiều, còn màu VÀNG phân chia hai chiều xe chạy ngược chiều (vạch tim đường). Cụ thể trong hình: Vạch 1 là vạch đơn nét đứt màu trắng (Vạch 2.1, phân làn cùng chiều, được phép chuyển làn qua vạch); Vạch 2 là vạch đơn nét liền màu trắng (Vạch 2.2, phân làn cùng chiều, không được đè/chuyển làn qua vạch); Vạch 3 là vạch đôi nét liền màu vàng (Vạch 1.3, phân chia hai chiều xe chạy ngược chiều, không được lấn làn). Vì vậy chỉ Vạch 1 và Vạch 2 phân chia làn cùng chiều; các phương án chỉ chọn riêng Vạch 1, Vạch 2 hoặc chọn Vạch 3 đều sai.",
+    "tip": "Ghi nhớ nhanh: 'Trắng cùng chiều – Vàng ngược chiều'. Hỏi phân làn cùng chiều là chọn các vạch màu trắng (1 và 2)."
+  },
+  "394": {
+    "summary": "Đáp án đúng là Vạch 2.",
+    "detail": "Câu hỏi yêu cầu tìm vạch phân chia hai chiều xe chạy (vạch tim đường) mà xe KHÔNG được lấn làn, KHÔNG được đè lên vạch. Quan sát từng vạch theo QCVN 41:2024: Vạch 1 là nét đứt màu trắng (Vạch 2.1, phân làn cùng chiều, được đè vạch chuyển làn); Vạch 2 là vạch đơn nét liền màu vàng (Vạch 1.2, phân chia hai chiều xe chạy ngược chiều, nghiêm cấm lấn làn và đè lên vạch); Vạch 3 là vạch đơn nét liền màu trắng (Vạch 2.2, phân làn cùng chiều, không phải tim đường). Vì vậy chỉ duy nhất Vạch 2 thỏa mãn cả hai điều kiện 'vạch tim đường' và 'không được đè vạch'.",
+    "tip": "Tim đường = màu VÀNG; cấm đè/lấn làn = NÉT LIỀN. Ghép lại là chọn vạch vàng nét liền (Vạch 2)."
+  },
+  "395": {
+    "summary": "Đáp án đúng là Vạch 1 và vạch 3.",
+    "detail": "Theo QCVN 41:2024, vạch tim đường (phân chia hai chiều xe chạy ngược chiều) luôn có màu VÀNG, bất kể là nét đứt hay nét liền. Phân tích từng vạch trong hình: Vạch 1 là vạch đơn nét đứt màu vàng (Vạch 1.1, tim đường cho phép cắt qua để vượt khi an toàn); Vạch 2 là vạch đơn nét đứt màu trắng (Vạch 2.1, phân chia các làn cùng chiều); Vạch 3 là vạch đơn nét liền màu vàng (Vạch 1.2, tim đường cấm lấn làn, cấm đè vạch). Do đó cả Vạch 1 và Vạch 3 đều là vạch phân chia hai chiều xe chạy; các phương án chỉ chọn riêng lẻ hoặc dính Vạch 2 đều bị loại.",
+    "tip": "Cứ hỏi 'phân chia hai chiều (tim đường)' thì nhặt hết tất cả các vạch màu VÀNG trong hình (1 và 3)."
+  },
+  "396": {
+    "summary": "Đáp án đúng là ý 1: Phân chia hai chiều xe chạy ngược chiều nhau.",
+    "detail": "Quan sát hình vẽ có 3 vạch đều mang màu VÀNG theo QCVN 41:2024: Vạch 1 là vạch đơn nét đứt màu vàng (Vạch 1.1), Vạch 2 là vạch đơn nét liền màu vàng (Vạch 1.2), Vạch 3 là vạch đôi nét liền màu vàng (Vạch 1.3). Quy chuẩn quy định mọi vạch dọc tim đường màu vàng đều có chức năng chung là phân chia hai chiều xe chạy ngược chiều nhau (vạch nét đứt được phép cắt qua, vạch nét liền không được lấn làn hoặc đè vạch). Ý 2 bị loại vì chức năng phân chia các làn xe chạy cùng chiều thuộc về hệ thống vạch kẻ màu TRẮNG.",
+    "tip": "Ba vạch đều màu VÀNG -> 'Vàng ngược chiều' (phân chia hai chiều xe chạy ngược chiều nhau)."
+  },
+  "397": {
+    "summary": "Đáp án đúng là ý 2: Phân chia các làn xe chạy cùng chiều nhau.",
+    "detail": "Quan sát hình vẽ có 2 vạch đều mang màu TRẮNG theo QCVN 41:2024: Vạch 1 là vạch đơn nét đứt màu trắng (Vạch 2.1, cho phép xe cắt qua để chuyển làn khi cần thiết và an toàn) và Vạch 2 là vạch đơn nét liền màu trắng (Vạch 2.2, không cho phép xe chuyển làn hoặc sử dụng làn khác đè lên vạch). Theo quy chuẩn, vạch kẻ dọc đường màu trắng dùng để phân chia các làn xe chạy cùng chiều nhau. Ý 1 bị loại vì vạch phân chia hai chiều xe chạy ngược chiều luôn có màu vàng.",
+    "tip": "Hai vạch đều màu TRẮNG -> 'Trắng cùng chiều' (phân chia các làn xe chạy cùng chiều nhau)."
+  },
+  "398": {
+    "summary": "Đáp án đúng là Vạch 1 và vạch 3.",
+    "detail": "Theo QCVN 41:2024, nguyên tắc chung là xe được phép đè/cắt qua vạch NÉT ĐỨT (khi đảm bảo an toàn) và không được đè lên vạch nét liền. Quan sát hình: Vạch 1 là vạch đơn nét đứt màu vàng (Vạch 1.1, phân chia hai chiều xe chạy, được cắt qua từ cả hai phía); Vạch 2 là vạch đơn nét liền màu trắng (Vạch 2.2, phân làn cùng chiều, KHÔNG được phép đè vạch); Vạch 3 là vạch đơn nét đứt màu trắng (Vạch 2.1, phân làn cùng chiều, được phép cắt qua để chuyển làn). Do đó các xe được phép đè Vạch 1 và Vạch 3; phương án có Vạch 2 bị loại.",
+    "tip": "Đơn giản hóa khi thi: 'Đứt được đè – Liền không đè'. Nhìn nét đứt gồm Vạch 1 và Vạch 3."
+  },
+  "399": {
+    "summary": "Đáp án đúng là ý 3: Dùng để xác định khoảng cách giữa các phương tiện trên đường.",
+    "detail": "Trong hình là Vạch 7.8 theo QCVN 41:2024, gồm các cụm vạch đôi dạng chữ V (mũi tên kép '>>') màu trắng vẽ dọc theo làn đường, lặp lại đều đặn (thường cách nhau 50 m như ghi chú trên bản vẽ, hay gặp trên đường cao tốc hoặc đường có tốc độ cao). Vạch này giúp người lái xe ước lượng trực quan cự ly an toàn với xe chạy phía trước để phòng tránh va chạm liên hoàn. Ý 1 bị loại vì xác định làn đường là vạch kẻ dọc (2.1/2.2); ý 2 bị loại vì vạch mũi tên chỉ hướng đi thẳng thuộc Vạch 9.3.",
+    "tip": "Các cụm mũi tên kép '>>' lặp lại đều 50 m trên mặt đường là vạch xác định KHOẢNG CÁCH giữa các xe."
+  },
+  "400": {
+    "summary": "Đáp án đúng là ý 2: Báo hiệu sắp đến chỗ có bố trí vạch đi bộ qua đường.",
+    "detail": "Trong hình là Vạch 7.6 màu trắng có dạng hình thoi (kích thước tham khảo 250 cm × 100 cm, đặt cách vạch đi bộ qua đường 30–50 m và hai hình thoi cách nhau 10–20 m) theo QCVN 41:2024. Khi nhìn thấy vạch hình thoi màu trắng trên làn đường, người lái xe phải chú ý quan sát, giảm tốc độ và sẵn sàng nhường đường cho người đi bộ phía trước. Ý 1 bị loại vì đó là ý nghĩa của vạch mắt võng màu vàng (Vạch 4.4); ý 3 bị loại vì xác định khoảng cách xe là vạch mũi tên kép chữ V (Vạch 7.8).",
+    "tip": "Thấy vạch hình thoi màu trắng -> nhớ cụm từ 'Sắp đến vạch người đi bộ qua đường'."
+  },
+  "401": {
+    "summary": "Đáp án đúng là ý 1: Vị trí dừng xe của các phương tiện vận tải hành khách công cộng.",
+    "detail": "Trong hình là Vạch 9.2 theo QCVN 41:2024: vạch đơn nét liền màu vàng được vẽ gãy khúc theo dạng hình chữ M (zig-zag) liên tiếp sát mép lề đường. Vạch này quy định vị trí dừng xe của các phương tiện vận tải hành khách công cộng (như xe buýt, xe taxi tại điểm dừng đón/trả khách). Các phương tiện khác không được dừng, đỗ trong phạm vi vạch và khu vực liền kề để tránh cản trở hoạt động vận tải công cộng. Ý 2 sai vì không cho phép các xe khác dừng tùy tiện; ý 3 sai vì xác định khoảng cách/vị trí xe trên đường là vạch chữ V kép (Vạch 7.8).",
+    "tip": "Vạch vàng gãy khúc chữ M (zig-zag) sát lề đường là điểm dừng của xe vận tải hành khách công cộng (xe buýt)."
+  },
+  "402": {
+    "summary": "Theo QCVN 41:2024 và đáp án chính thức của Bộ Công An (Câu 302), biển cấm xe ô tô tải là Biển 1 và biển 2 (ý 4). Lưu ý dữ liệu câu hỏi có thể đang gắn nhầm đáp án ý 1 ('Cả ba biển').",
+    "detail": "Phân tích chính xác từng biển báo cấm trong hình theo QCVN 41:2024: Biển 1 là biển P.103a ('Cấm xe ô tô') cấm tất cả các loại xe cơ giới đi vào, trừ xe máy hai bánh, xe gắn máy và các xe ưu tiên theo quy định — do đó Biển 1 CÓ cấm xe ô tô tải. Biển 2 là biển P.107 ('Cấm xe ô tô khách và xe ô tô tải') trực tiếp cấm xe chở khách và xe ô tô tải (kể cả máy kéo, xe máy chuyên dùng) — do đó Biển 2 CÓ cấm xe ô tô tải. Biển 3 là biển P.108 ('Cấm xe kéo rơ-moóc') chỉ cấm xe cơ giới kéo theo rơ-moóc (không cấm xe ô tô tải chạy đơn lẻ không kéo moóc). Vì vậy về mặt luật định, chỉ Biển 1 và Biển 2 cấm xe ô tô tải (ý 4); cần đối chiếu lại đáp án lưu trên hệ thống nếu đang đánh dấu ý 1.",
+    "tip": "Nhớ đúng 3 biển: Biển 1 (P.103a) cấm mọi ô tô (có xe tải); Biển 2 (P.107) cấm khách & tải; Biển 3 (P.108) chỉ cấm kéo rơ-moóc!"
+  },
+  "403": {
+    "summary": "Đáp án đúng là Biển 2.",
+    "detail": "So sánh hai biển chỉ dẫn nền vàng - họa tiết đen theo QCVN 41:2024: Biển 1 là biển IE.469a (hình vuông/chữ nhật nền vàng có một mũi tên nhọn đen hướng sang phải '>'), dùng để chỉ dẫn hướng rẽ khi sắp vào đường cong nguy hiểm bán kính cong nhỏ. Biển 2 là biển IE.468b (hình chữ nhật đứng với các sọc đen - vàng đối xứng dạng mũi tên hướng lên trên), có ý nghĩa chỉ dẫn phía trước có chướng ngại vật và cho phép người lái xe đi qua ở CẢ HAI HƯỚNG (bên trái hoặc bên phải chướng ngại vật). Do đó chọn Biển 2 và loại Biển 1.",
+    "tip": "Biển 2 sọc chữ V hướng lên đối xứng hai bên = 'đối xứng đi được cả hai hướng'. Biển 1 mũi tên đơn chỉ rẽ phải."
+  },
+  "404": {
+    "summary": "Đáp án đúng là ý 1: Biển 1.",
+    "detail": "Phân tích từng biển báo cấm theo QCVN 41:2024: Biển 1 là biển P.103a ('Cấm xe ô tô'), báo đường cấm các loại xe cơ giới đi vào, trừ xe máy hai bánh, xe gắn máy và các loại xe ưu tiên theo quy định — khớp hoàn toàn với nội dung câu hỏi. Biển 2 là biển P.107 ('Cấm xe ô tô khách và xe ô tô tải'), không cấm xe ô tô con nên bị loại. Biển 3 là biển P.108 ('Cấm xe kéo rơ-moóc'), chỉ cấm xe cơ giới kéo rơ-moóc nên cũng bị loại. Do đó mọi phương án có Biển 2 hoặc Biển 3 (ý 2, 3, 4) đều không chính xác.",
+    "tip": "Nhìn hình tròn đỏ có xe con ở giữa = P.103a cấm mọi xe ô tô/cơ giới (trừ xe máy 2 bánh, gắn máy và xe ưu tiên)."
+  },
+  "405": {
+    "summary": "Đáp án đúng là ý 3: Chỉ xe con.",
+    "detail": "Quan sát kỹ đèn tín hiệu phân làn phía trên và mũi tên di chuyển của từng xe: (1) Ở nhánh dưới-trái hướng về giao lộ có 3 làn: làn trái cùng đèn xanh rẽ trái nhưng xe khách lại ĐI THẲNG (sai hướng đèn & sai làn -> vi phạm); làn giữa đèn đỏ cấm đi thẳng nhưng xe tải lại RẼ TRÁI (vượt đèn đỏ & sai làn -> vi phạm); làn phải cùng đèn xanh rẽ phải và xe con RẼ PHẢI đúng làn (CHẤP HÀNH ĐÚNG). (2) Ở nhánh đối diện trên-phải (dải phân cách xanh ngăn đôi hai chiều): xe tải ở làn ngoài cùng bên phải (làn rẽ phải) lại RẼ TRÁI -> vi phạm; xe mô tô ở làn sát dải phân cách (làn rẽ trái) lại RẼ PHẢI -> vi phạm. Như vậy chỉ duy nhất xe con chấp hành đúng quy tắc; ý 1 và ý 2 bị loại.",
+    "tip": "Dạng câu hỏi có đèn phân làn 2 đầu: chỉ cần soi kỹ làn ngoài cùng bên phải phía dưới — xe con rẽ phải đúng đèn xanh là xe duy nhất đúng."
+  },
+  "406": {
+    "summary": "Đáp án đúng là ý 2: Xe tải, xe mô tô, xe khách, xe con.",
+    "detail": "Áp dụng quy tắc 'Nhất chớm – Nhì ưu – Tam đường – Tứ hướng': Không có xe nào chớm vào giao lộ và không có xe ưu tiên. Xét Tam đường (cấp đường): Xe tải (gặp biển W.207a) và xe mô tô (mặt sau biển tam giác đỉnh hướng lên, đối diện xe tải) cùng nằm trên đường ưu tiên; xe khách và xe con (mặt trước/sau biển tam giác ngược W.208) cùng nằm trên đường không ưu tiên. Do đó nhóm (xe tải, xe mô tô) đi trước, nhóm (xe khách, xe con) đi sau. Xét Tứ hướng trong từng nhóm: giữa xe tải và xe mô tô, xe tải đi thẳng ưu tiên hơn xe mô tô rẽ trái (Xe tải đi 1, xe mô tô đi 2); giữa xe khách và xe con, xe khách đi thẳng ưu tiên hơn xe con rẽ trái (Xe khách đi 3, xe con đi 4). Các phương án khác xếp sai cấp đường hoặc hướng đi nên bị loại.",
+    "tip": "Cùng trên đường ưu tiên: đi thẳng (tải) > rẽ trái (mô tô). Cùng trên đường phụ: đi thẳng (khách) > rẽ trái (con)."
+  },
+  "407": {
+    "summary": "Đáp án đúng là ý 1: Xe công an đi làm nhiệm vụ khẩn cấp, xe con, xe tải, xe khách.",
+    "detail": "Áp dụng quy tắc 'Nhất chớm – Nhì ưu – Tam đường – Tứ hướng': (1) Nhì ưu: Xe công an bật đèn làm nhiệm vụ khẩn cấp được đi đầu tiên (1). (2) Tam đường: Trong ba xe còn lại, xe con gặp biển W.207a (đang trên đường ưu tiên) nên được đi thứ hai (2); xe tải (mặt sau tam giác ngược W.208) và xe khách (mặt trước biển W.208) cùng trên đường không ưu tiên nên đi sau. (3) Tứ hướng giữa xe tải và xe khách: sau khi xe công an rời đi, phía bên phải xe tải trống và xe tải đi thẳng; trong khi xe khách rẽ trái lại bị vướng xe tải ở bên phải nên xe tải đi thứ ba (3), xe khách đi cuối cùng (4). Do đó các ý 2, 3, 4 đều bị loại.",
+    "tip": "Xe công an (Nhì ưu) -> xe con (đường ưu tiên W.207a) -> giữa tải & khách cùng đường phụ thì xe đi thẳng (tải) đi trước xe rẽ trái (khách)."
+  },
+  "408": {
+    "summary": "Đáp án đúng là ý 4: Xe công an đi làm nhiệm vụ khẩn cấp, xe tải, xe khách, xe con.",
+    "detail": "Áp dụng quy tắc 'Nhất chớm – Nhì ưu – Tam đường – Tứ hướng': (1) Nhì ưu: Xe công an đang làm nhiệm vụ khẩn cấp đi đầu tiên (1). (2) Tam đường: Quan sát biển báo kèm biển phụ chỉ hướng đường ưu tiên (S.506a/b) ở các góc giao lộ — nhánh của xe công an (biển I.401) và nhánh của xe tải (đối diện/tiếp nối đường ưu tiên theo nét đậm biển phụ) thuộc đường ưu tiên, còn xe khách (biển W.208) và xe con cùng nằm trên đường không ưu tiên. Do đó xe tải đi thứ hai (2). (3) Tứ hướng giữa xe khách và xe con (cùng đường không ưu tiên): xe khách đi thẳng và có bên phải trống (sau khi xe công an đi), còn xe con rẽ trái phải nhường xe khách. Vậy xe khách đi thứ ba (3), xe con đi cuối cùng (4). Các ý 1, 2, 3 đều xếp sai thứ tự này.",
+    "tip": "Nhớ xét đủ 4 bước: Công an (ưu tiên) -> Xe tải (cùng trục đường ưu tiên với công an) -> Khách (đi thẳng) -> Con (rẽ trái)."
+  },
+  "409": {
+    "summary": "Đáp án đúng là ý 3: Xe mô tô, xe con, xe tải.",
+    "detail": "Ngã tư không có đèn tín hiệu, không có biển báo phân cấp đường ưu tiên, không có xe chớm và không có xe ưu tiên — đây là giao lộ đồng cấp. Áp dụng quy tắc 'bên phải không vướng' (nhường đường cho xe đi đến từ bên phải): Quan sát cả 3 xe, phía bên phải xe mô tô là nhánh đường trống hoàn toàn không có xe nào nên xe mô tô đi đầu tiên (1). Sau khi xe mô tô rời giao lộ, phía bên phải xe con trở nên trống nên xe con đi thứ hai (2). Cuối cùng xe tải trước đó phải nhường xe con ở bên phải nên đi sau cùng (3). Các phương án ý 1, 2, 4 đều vi phạm quy tắc bên phải trống nên bị loại.",
+    "tip": "Ngã tư đồng cấp không biển, không đèn: cứ tìm xe có nhánh đường BÊN PHẢI trống cho đi trước (mô tô -> con -> tải)."
+  },
+  "410": {
+    "summary": "Đáp án đúng là ý 1: Xe con.",
+    "detail": "Quan sát giao lộ thấy có đặt biển báo hiệu R.303 ('Nơi giao nhau chạy theo vòng xuyến'). Theo quy tắc nhường đường tại nơi giao nhau: khi có báo hiệu đi theo vòng xuyến thì xe chưa vào vòng xuyến phải nhường đường cho xe đi đến từ bên TRÁI (tức xe đã ở trong vòng xuyến). Trong hình, xe tải đã vào trong vòng xuyến và ở bên trái xe con, còn xe con mới đang chuẩn bị tiến vào vòng xuyến. Do đó xe con phải nhường đường cho xe tải. Ý 2 (xe tải nhường) sai vì ngược với quy tắc vòng xuyến có biển R.303.",
+    "tip": "Nhớ khẩu quyết: 'Có biển vòng xuyến -> nhường BÊN TRÁI; không biển vòng xuyến -> nhường BÊN PHẢI'."
+  },
+  "411": {
+    "summary": "Đáp án đúng là ý 2: Xe con.",
+    "detail": "Quan sát biển báo tại các nhánh giao lộ: Trước mặt xe mô tô đặt biển báo R.122 ('STOP – Dừng lại'), bắt buộc tất cả phương tiện phải dừng hẳn trước vạch dừng và nhường đường cho các xe đang lưu thông trên đường giao nhau phía trước. Trong khi đó hướng đường của xe con không có biển dừng lại/nhường đường nên xe con được quyền ưu tiên đi qua trước xe mô tô. Ý 1 (xe mô tô) bị loại vì vượt biển STOP khi chưa nhường đường là vi phạm quy tắc giao thông.",
+    "tip": "Gặp biển bát giác đỏ STOP (R.122) là bắt buộc dừng hẳn nhường đường — xe kia luôn được đi trước."
+  },
+  "412": {
+    "summary": "Đáp án đúng là ý 1: Xe con (A), xe cứu thương đi làm nhiệm vụ cấp cứu, xe con (B).",
+    "detail": "Áp dụng quy tắc 'Nhất chớm – Nhì ưu – Tam đường – Tứ hướng': Bước 1 (Nhất chớm): Quan sát vị trí bánh xe so với vạch dừng người đi bộ — Xe con (A) đã vượt qua vạch dừng và chớm vào giữa giao lộ trước các xe khác nên Xe con (A) được quyền đi đầu tiên (1) để giải phóng nút giao. Bước 2 (Nhì ưu): Trong hai xe còn chưa vào giao lộ, xe cứu thương đang bật đèn làm nhiệm vụ cấp cứu được ưu tiên đi thứ hai (2). Bước 3: Xe con (B) chưa vào giao lộ và không phải xe ưu tiên nên phải nhường và đi cuối cùng (3). Ý 2 và ý 3 sai vì bỏ qua nguyên tắc 'Nhất chớm' dành cho xe con (A).",
+    "tip": "Đừng thấy xe ưu tiên mà chọn vội đứng đầu! Hãy kiểm tra xe đã vượt vạch vào giữa giao lộ (xe con A) đi trước nhất ('Nhất chớm')."
+  },
+  "413": {
+    "summary": "Đáp án đúng là ý 2: Xe chữa cháy đi làm nhiệm vụ chữa cháy, xe cứu thương đi làm nhiệm vụ cấp cứu, xe con.",
+    "detail": "Áp dụng quy tắc 'Nhất chớm – Nhì ưu – Tam đường – Tứ hướng': Không có xe nào chớm vào giao lộ. Xét Nhì ưu: Trong hình có cả hai xe ưu tiên đang làm nhiệm vụ khẩn cấp là xe chữa cháy và xe cứu thương. Theo thứ tự ưu tiên luật định trong Luật Trật tự, an toàn giao thông đường bộ: Chữa cháy -> Quân sự -> Công an -> Cứu thương. Vì vậy xe chữa cháy được đi trước tiên (1), tiếp theo là xe cứu thương (2), và cuối cùng là phương tiện thông thường — xe con (3). Ý 1 và ý 3 xếp sai thứ tự ưu tiên nên bị loại.",
+    "tip": "Thứ tự vàng 4 xe ưu tiên: 'Hỏa (chữa cháy) – Sự (quân sự) – An (công an) – Thương (cứu thương)'."
+  },
+  "414": {
+    "summary": "Đáp án đúng là ý 2: Xe cứu thương đi làm nhiệm vụ cấp cứu.",
+    "detail": "Áp dụng quy tắc 'Nhất chớm – Nhì ưu – Tam đường – Tứ hướng': Xét biển báo (Tam đường) thì xe mô tô đứng trước biển I.401 (bắt đầu đường ưu tiên) kèm biển phụ S.506a, còn xe cứu thương đứng trước biển W.208 (giao nhau với đường ưu tiên) kèm biển phụ S.506b. Tuy nhiên, nguyên tắc 'Nhì ưu' luôn đứng trên 'Tam đường': xe cứu thương đang đi làm nhiệm vụ cấp cứu thuộc nhóm xe ưu tiên, được quyền đi trước xe thường bất kể xe đó đang ở trên đường ưu tiên. Do đó xe cứu thương được quyền đi trước; ý 1 (xe mô tô) bị loại.",
+    "tip": "Đừng bị biển đường ưu tiên đánh lừa: 'Nhì ưu' luôn thắng 'Tam đường', xe cứu thương làm nhiệm vụ luôn đi trước xe mô tô."
+  },
+  "415": {
+    "summary": "Đáp án đúng là ý 1: Xe khách.",
+    "detail": "Câu hỏi yêu cầu tìm xe phải nhường đường ĐI CUỐI CÙNG. Áp dụng quy tắc 'Nhất chớm – Nhì ưu – Tam đường – Tứ hướng': Không có xe chớm và xe ưu tiên. Xét Tam đường: Xe tải gặp biển W.207a (đang trên đường ưu tiên) nên được đi trước tiên (1); xe khách (gặp biển W.208) và xe con (mặt sau biển W.208) cùng nằm trên đường không ưu tiên nên nhường xe tải đi trước. Xét Tứ hướng giữa xe con và xe khách: xe con rẽ phải (không cắt hướng, ưu tiên số 1 về hướng) đi thứ hai (2); xe khách rẽ trái (ưu tiên thấp nhất về hướng) phải nhường cả hai và đi cuối cùng (3). Do đó xe khách phải đi cuối cùng; ý 2 và ý 3 bị loại.",
+    "tip": "Ưu tiên hướng đi: 'Phải trước – Thẳng giữa – Trái cuối'. Hai xe cùng đường phụ thì xe rẽ trái (xe khách) luôn đi sau cùng."
+  },
+  "416": {
+    "summary": "Đáp án đúng là ý 1: Xe con.",
+    "detail": "Áp dụng quy tắc 'Nhất chớm – Nhì ưu – Tam đường – Tứ hướng': Không có xe chớm và xe ưu tiên. Xét Tam đường: Quan sát biển báo ở cả hai hướng — xe con và xe tải đều gặp biển W.208 (giao nhau với đường ưu tiên) kèm biển phụ S.506b (chỉ rõ đường ưu tiên nằm ở hai nhánh còn lại), nghĩa là cả hai xe đều đang ở trên đường KHÔNG ưu tiên (cùng cấp đường). Xét Tứ hướng: Cả xe con và xe tải đều đi thẳng và cắt nhau vuông góc; áp dụng quy tắc bên phải không vướng thì bên phải xe tải trống, còn bên phải xe con bị vướng chính xe tải. Vì vậy xe tải được đi trước và xe con phải nhường đường. Ý 2 (xe tải) bị loại.",
+    "tip": "Cả hai cùng gặp biển tam giác ngược W.208 và cùng đi thẳng -> xét 'bên phải không vướng': bên phải xe con có xe tải nên xe con nhường."
+  },
+  "417": {
+    "summary": "Đáp án đúng là ý 2: Xe chữa cháy đi làm nhiệm vụ chữa cháy.",
+    "detail": "Áp dụng quy tắc 'Nhất chớm – Nhì ưu – Tam đường – Tứ hướng': Xét biển báo (Tam đường) thì xe công an nằm trên đường ưu tiên (biển W.207b) còn xe chữa cháy nằm trên đường không ưu tiên (biển W.208). Tuy nhiên cả hai đều là xe ưu tiên đang đi làm nhiệm vụ khẩn cấp, phải xét 'Nhì ưu' trước 'Tam đường'. Theo thứ tự ưu tiên luật định (Chữa cháy -> Quân sự -> Công an -> Cứu thương), xe chữa cháy luôn có mức ưu tiên cao hơn xe công an. Vì vậy xe chữa cháy được quyền đi trước; ý 1 (xe công an) bị loại.",
+    "tip": "Luôn nhớ 'Hỏa' (xe chữa cháy) đứng đầu bảng xe ưu tiên, thắng cả xe công an dù công an đi trên đường ưu tiên."
+  },
+  "418": {
+    "summary": "Đáp án đúng là ý 1: Xe con và xe khách.",
+    "detail": "Tại giao lộ có đèn tín hiệu điều khiển giao thông (hiệu lực cao hơn biển báo thường và quy tắc nhường hướng đồng cấp). Quan sát màu đèn của từng hướng: Trụ đèn phía trước mặt xe con và xe khách đang bật tín hiệu đèn XANH nên cả xe con (đi thẳng) và xe khách (rẽ trái) đều được phép di chuyển vào giao lộ. Ngược lại, trụ đèn phía xe mô tô đang bật tín hiệu đèn ĐỎ nên xe mô tô bắt buộc phải dừng lại trước vạch dừng. Vì vậy ý 2 (xe mô tô) bị loại.",
+    "tip": "Sa hình có đèn giao thông: chỉ cần nhìn màu đèn trước mặt từng hướng — xe gặp đèn XANH được đi, gặp đèn ĐỎ phải dừng."
+  },
+  "419": {
+    "summary": "Đáp án đúng là ý 2: Xe con, xe tải.",
+    "detail": "Quan sát kỹ đèn tín hiệu phân làn phía trên của cả hai hướng đường đối diện (cùng dải phân cách cỏ màu xanh ở giữa): (1) Nhánh dưới-trái: làn trái cùng (xe khách) gặp đèn ĐỎ mũi tên rẽ trái -> phải dừng; làn giữa (xe tải) gặp đèn XANH đi thẳng -> được đi; làn phải cùng (xe con) gặp đèn XANH rẽ phải -> được đi. (2) Nhánh đối diện trên-phải (tính theo chiều lái xe đi xuống): làn sát dải phân cách/bên trái cùng (xe mô tô) gặp đèn ĐỎ rẽ trái -> phải dừng; làn giữa (xe con) gặp đèn XANH đi thẳng -> được đi; làn sát lề phải (xe tải) gặp đèn XANH rẽ phải -> được đi. Tổng hợp lại, xe con và xe tải được phép đi đúng luật ở cả hai hướng; ý 1 và ý 3 có xe khách hoặc xe mô tô đều vi phạm đèn đỏ nên bị loại.",
+    "tip": "Cả hai phía đều bật đèn ĐỎ rẽ trái (xe khách phía dưới và xe mô tô phía trên phải dừng), nên chỉ xe con và xe tải được đi."
+  },
+  "420": {
+    "summary": "Đáp án đúng là ý 2: Xe quân sự đi làm nhiệm vụ khẩn cấp.",
+    "detail": "Quan sát biển báo tại giao lộ: cả xe công an và xe quân sự đều đứng trước biển I.401 (bắt đầu đường ưu tiên) nên ngang nhau về cấp đường. Tuy nhiên cả hai đều đang thực hiện nhiệm vụ khẩn cấp nên áp dụng thứ tự 'Nhì ưu' theo Luật Trật tự, an toàn giao thông đường bộ: Chữa cháy -> Quân sự -> Công an -> Cứu thương. Do đó xe quân sự được quyền ưu tiên đi trước xe công an; ý 1 (xe công an) bị loại.",
+    "tip": "Khẩu quyết 'Hỏa – Sự – An – Thương': Quân sự (Sự) luôn xếp ngay trước Công an (An)."
+  },
+  "421": {
+    "summary": "Đáp án đúng là ý 2: Chỉ hướng 1.",
+    "detail": "Quan sát trụ đèn tín hiệu ngay phía trước xe tải: Đèn tín hiệu chính đang bật màu ĐỎ (cấm các phương tiện đi thẳng, rẽ trái và quay đầu xe), nhưng ở bên cạnh phải trụ đèn có gắn đèn phụ mũi tên màu XANH chỉ hướng rẽ phải. Theo quy tắc chấp hành đèn tín hiệu, xe tải chỉ được phép rẽ phải theo hướng 1 (nhường đường cho người đi bộ nếu có). Các hướng 2, 3 (đi thẳng hoặc rẽ phải vào nhánh khác sau vạch đi thẳng) và hướng 4 (rẽ trái/quay đầu) đều vi phạm tín hiệu đèn đỏ nên các ý 1, 3, 4 đều bị loại.",
+    "tip": "Đèn chính ĐỎ nhưng có mũi tên phụ XANH chỉ sang phải -> chỉ được rẽ phải (hướng 1), tuyệt đối không đi thẳng hay quay đầu."
+  },
+  "422": {
+    "summary": "Đáp án đúng là ý 1: Xe khách, xe tải, xe mô tô.",
+    "detail": "Kiểm tra từng xe so với vạch kẻ làn đường và đèn tín hiệu phân làn phía trên: (1) Nhánh dưới-trái: xe khách ở làn rẽ trái (đèn xanh rẽ trái) nhưng lại đi thẳng -> VI PHẠM; xe tải ở làn đi thẳng (đèn đỏ đi thẳng) nhưng lại rẽ trái -> VI PHẠM; xe con ở làn rẽ phải (đèn xanh rẽ phải) và rẽ phải đúng hướng -> ĐÚNG. (2) Nhánh đối diện trên-phải (tính theo chiều lái xe đi xuống, ngăn bởi dải phân cách xanh): xe tải ở làn sát lề phải (chỉ được rẽ phải) nhưng lại rẽ trái -> VI PHẠM; xe mô tô ở làn sát dải phân cách (chỉ được rẽ trái) nhưng lại rẽ phải -> VI PHẠM. Do đó các xe vi phạm là xe khách, xe tải và xe mô tô; ý 2 và ý 3 chứa xe con đều bị loại.",
+    "tip": "Mẹo nhanh: xe con màu xanh dương dưới góc phải rẽ phải đúng đèn -> loại hết các phương án có chứa 'xe con', chọn ngay ý 1."
+  },
+  "423": {
+    "summary": "Đáp án đúng là ý 3: Xe mô tô, xe tải, xe khách, xe con.",
+    "detail": "Quan sát kỹ xung quanh giao lộ vòng xuyến: KHÔNG có biển báo hiệu R.303 ('Nơi giao nhau chạy theo vòng xuyến'). Theo quy tắc, nơi giao nhau KHÔNG có báo hiệu đi theo vòng xuyến thì các xe phải nhường đường cho xe đi đến từ bên PHẢI (áp dụng quy tắc bên phải không vướng). Xét 4 xe sắp đi vào vòng xuyến: bên phải xe mô tô là đường trống hoàn toàn -> xe mô tô đi đầu tiên (1); sau đó bên phải xe tải trống -> xe tải đi thứ hai (2); tiếp theo bên phải xe khách trống -> xe khách đi thứ ba (3); cuối cùng là xe con (ban đầu vướng xe khách ở bên phải) đi sau cùng (4). Các ý 1, 2, 4 đều xếp sai thứ tự nhường bên phải nên bị loại.",
+    "tip": "Vòng xuyến KHÔNG có biển R.303 -> nhường BÊN PHẢI. Quan sát xe mô tô phía dưới phải trống đường đi đầu tiên."
+  },
+  "424": {
+    "summary": "Đáp án đúng là ý 1: Xe tải.",
+    "detail": "Quan sát biển báo đặt ở đầu đoạn đường bên phải: Biển chính là biển P.130 ('Cấm dừng xe và đỗ xe' — nền xanh, viền đỏ, gạch chéo chữ X màu đỏ), phía dưới có gắn biển phụ S.505a (hình chiếc xe ô tô tải). Biển phụ này thu hẹp phạm vi cấm, quy định biển P.130 CHỈ áp dụng đối với xe ô tô tải. Dù cả 3 xe (xe con, xe mô tô và xe tải) đều đỗ ở phía sau biển báo, nhưng chỉ xe tải thuộc đối tượng bị cấm. Do đó duy nhất xe tải vi phạm; các phương án nêu xe con hoặc mô tô (ý 2, 3, 4) đều sai.",
+    "tip": "Thấy biển phụ hình loại xe nào đặt dưới biển cấm dừng/đỗ thì biển chỉ cấm đúng loại xe đó — ở đây là xe tải."
+  },
+  "425": {
+    "summary": "Đáp án đúng là ý 2: Xe con (B).",
+    "detail": "Áp dụng quy tắc 'Nhất chớm – Nhì ưu – Tam đường – Tứ hướng': Không có xe chớm và xe ưu tiên. Xét Tam đường: Cả xe con (A) và xe con (B) đều gặp biển W.207a (giao nhau với đường không ưu tiên — tức đang trên đường ưu tiên), trong khi xe tải ở nhánh phụ (mặt sau biển W.208, đường không ưu tiên) nên phải nhường cả hai xe con. Xét Tứ hướng giữa hai xe cùng trên đường ưu tiên: Xe con (B) đi thẳng được ưu tiên hơn xe con (A) rẽ trái. Vì vậy xe con (B) được quyền đi trước; ý 1 (xe tải) và ý 3 (xe con A) đều bị loại.",
+    "tip": "Cùng trên đường ưu tiên W.207a -> 'Thẳng trước, trái sau': xe con (B) đi thẳng được đi trước xe con (A) rẽ trái."
+  },
+  "426": {
+    "summary": "Đáp án đúng là ý 1: Cả ba hướng.",
+    "detail": "Lưu ý phân biệt đúng loại phương tiện đề hỏi là 'xe gắn máy' (không phải xe mô tô). Quan sát biển báo ở từng hướng: Hướng 1 không có biển cấm nên xe gắn máy được đi. Hướng 2 đặt biển P.104 ('Cấm xe mô tô') — biển này chỉ cấm xe mô tô 2 bánh và 3 bánh, KHÔNG cấm xe gắn máy. Hướng 3 đặt biển P.103a ('Cấm xe ô tô') — cũng KHÔNG cấm xe gắn máy. Do đó xe gắn máy được phép đi cả ba hướng; ý 2 và ý 3 bị loại vì nhầm xe gắn máy với xe mô tô.",
+    "tip": "Đọc kỹ đề: hỏi 'xe gắn máy' thì biển cấm mô tô (P.104) và cấm ô tô (P.103a) đều KHÔNG cấm -> chọn 'Cả ba hướng'."
+  },
+  "427": {
+    "summary": "Đáp án đúng là ý 1: Cả hai xe.",
+    "detail": "Quan sát biển báo đặt ở giữa đoạn đường: Biển chính là biển P.130 ('Cấm dừng xe và đỗ xe' — nền xanh, viền đỏ, chữ X đỏ). Ngay dưới biển chính có gắn biển phụ S.503f (mũi tên dọc chỉ cả HAI hướng về trước và sau biển), báo hiệu khu vực cấm dừng và đỗ xe kéo dài cả phía trước lẫn phía sau biển. Trong hình, xe tải đỗ trước biển và xe mô tô đỗ sau biển nên cả hai xe đều nằm trong phạm vi hiệu lực của lệnh cấm. Vì vậy cả hai xe đều vi phạm; các ý 2, 3, 4 đều bị loại.",
+    "tip": "Biển phụ mũi tên đứng chỉ 2 đầu (↑↓) dưới biển cấm đỗ/dừng = cấm CẢ TRƯỚC LẪN SAU biển."
+  },
+  "428": {
+    "summary": "Đáp án đúng là ý 3: Cả ba xe.",
+    "detail": "Quan sát vị trí đỗ của từng xe so với mặt đường và vạch kẻ đường (đường hai chiều phân chia bởi vạch vàng nét đứt): (1) Xe mô tô đỗ đè trực tiếp lên vạch trắng dành cho người đi bộ qua đường -> VI PHẠM. (2) Xe tải đỗ quay đầu sang trái ngược chiều lưu thông bên phần đường bên phải (đỗ xe ngược chiều) -> VI PHẠM. (3) Xe con đỗ ngay sát mép vạch người đi bộ qua đường và quá gần giao lộ, che khuất tầm nhìn (không đảm bảo khoảng cách an toàn tối thiểu khi dừng, đỗ gần phần đường người đi bộ qua đường và nơi giao nhau) -> VI PHẠM. Vì vậy cả ba xe đều vi phạm; ý 1, 2, 4 bỏ sót xe nên bị loại.",
+    "tip": "Cả 3 xe đều mắc lỗi vị trí đỗ: mô tô đè vạch đi bộ, xe tải đỗ ngược chiều, xe con đỗ sát nút giao/vạch đi bộ -> chọn 'Cả ba xe'."
+  },
+  "429": {
+    "summary": "Đáp án đúng là ý 2: Không đúng.",
+    "detail": "Trong hình có hai điểm sai rõ ràng theo Luật Trật tự, an toàn giao thông đường bộ và QCVN 41:2024: Thứ nhất, ngay trước nút giao đặt biển P.108 ('Cấm xe kéo rơ-moóc' — cũng cấm kéo xe cơ giới khác), việc xe tải kéo theo phương tiện khác đi qua là vi phạm biển báo. Thứ hai, xe ô tô tải không được phép dùng dây/thanh kéo xe mô tô ba bánh lưu thông như vậy trên đường bộ do không đảm bảo quy chuẩn an toàn về kéo xe. Do đó trường hợp này là KHÔNG đúng; ý 1 bị loại.",
+    "tip": "Ô tô tải kéo xe mô tô ba bánh (đặc biệt trước biển cấm P.108) chắc chắn là sai quy tắc ('Không đúng')."
+  },
+  "430": {
+    "summary": "Đáp án đúng là ý 2: Chỉ hướng 1.",
+    "detail": "Quan sát các hướng rẽ quanh vòng xuyến đối với xe ô tô con: Tại cửa ra hướng 1 (đối diện phía trên) đặt biển báo P.103a ('Cấm xe ô tô'), do đó xe ô tô con không được phép rẽ vào hướng 1. Tất cả các cửa ra còn lại (hướng 2, 3, 4 và 5) đều không có biển báo cấm ô tô nên xe ô tô con được phép đi bình thường. Đề bài hỏi hướng KHÔNG được phép đi nên đáp án là chỉ hướng 1; ý 1 (hướng 2 và 5) bị loại vì đây là các hướng được đi.",
+    "tip": "Đọc kỹ câu hỏi 'KHÔNG được phép đi': chỉ cần tìm cửa ra có biển P.103a cấm ô tô -> hướng 1."
+  },
+  "431": {
+    "summary": "Đáp án đúng là ý 2: Hướng 3.",
+    "detail": "Quan sát biển báo đặt trước ngã tư ở bên phải xe ô tô: Đây là biển P.123a ('Cấm rẽ trái'). Theo QCVN 41:2024, biển cấm rẽ trái (P.123a) CHỈ cấm các phương tiện rẽ trái tại giao lộ, KHÔNG cấm hành vi quay đầu xe (để cấm cả quay đầu thì phải có biển P.124c 'Cấm rẽ trái và quay đầu'). Xét từng hướng: hướng 1 (rẽ phải) được phép đi; hướng 2 (quay đầu) được phép đi; hướng 4 (đi thẳng) được phép đi; chỉ hướng 3 (rẽ trái) bị cấm. Vì đề bài hỏi hướng KHÔNG được phép đi nên chọn hướng 3; các ý 1, 3, 4 đều bị loại.",
+    "tip": "Ghi nhớ luật QCVN 41:2024: 'Cấm rẽ trái (P.123a) KHÔNG cấm quay đầu' -> chỉ cấm mỗi hướng 3 (rẽ trái)."
+  },
+  "432": {
+    "summary": "Đáp án đúng là ý 1: Cả hai xe đều đúng.",
+    "detail": "Quan sát biển báo giống nhau ở cả hai khung hình: Đây là biển P.126 ('Cấm xe ô tô tải vượt' — hình tròn đỏ có xe tải màu đỏ bên trái và xe con màu đen bên phải). Ý nghĩa biển này chỉ cấm các loại xe ô tô tải vượt xe cơ giới khác, KHÔNG cấm xe ô tô con hoặc xe ô tô khách vượt xe khác (kể cả khi vượt xe tải). Ở hình trái, xe con vượt xe tải -> ĐÚNG; ở hình phải, xe khách vượt xe tải -> ĐÚNG. Vì vậy cả hai xe đều vượt đúng quy tắc giao thông; ý 2 và ý 3 bị loại.",
+    "tip": "Biển P.126 chỉ cấm 'xe TẢI vượt', không cấm xe con hay xe khách vượt xe tải -> cả hai xe đều đúng."
+  },
+  "433": {
+    "summary": "Đáp án đúng là ý 1: Hướng 2 và 3.",
+    "detail": "Quan sát biển hiệu lệnh hình tròn nền xanh đặt ngay trước ngã tư: Đây là biển R.301h ('Các xe chỉ được đi thẳng và rẽ trái' — mũi tên trắng hướng thẳng kết hợp nhánh rẽ sang trái). Theo QCVN 41:2024, biển R.301h đặt trước ngã tư bắt buộc mọi phương tiện phải tuân theo tại khu vực giao lộ đó: được phép đi thẳng (hướng 2) và rẽ trái (hướng 3), không được phép rẽ phải (hướng 1). Do đó các ý 2 và ý 3 chứa hướng 1 đều bị loại.",
+    "tip": "Biển xanh tròn chỉ hướng nào đi hướng đó: R.301h có mũi tên thẳng và trái -> chọn hướng 2 và 3."
+  },
+  "434": {
+    "summary": "Đáp án đúng là ý 2: Vi phạm.",
+    "detail": "Quan sát hình vẽ: Có một đoàn xe đang nối đuôi nhau kéo liên tiếp — xe đầu kéo (container) kéo theo rơ-moóc rồi lại có thêm xe tải/rơ-moóc ở phía trước nối kéo nhau thành 3 thành phần (xe kéo xe đã kéo thêm rơ-moóc). Theo quy định của Luật Trật tự, an toàn giao thông đường bộ về kéo xe, nghiêm cấm hành vi kéo nối tiếp từ hai xe trở lên hoặc dùng xe đang kéo rơ-moóc/sơ-mi rơ-moóc để kéo thêm xe khác vì rất nguy hiểm, khó kiểm soát phanh và đánh lái. Do đó trường hợp này vi phạm; ý 1 ('Không') bị loại.",
+    "tip": "Thấy hình nối dài kéo thêm rơ-moóc/xe thứ 3 nối tiếp nhau -> chắc chắn là VI PHẠM quy tắc kéo xe."
+  },
+  "435": {
+    "summary": "Đáp án đúng là ý 1: Xe khách.",
+    "detail": "Tình huống hai xe gặp nhau tại cầu/đường hẹp: Phía trước xe khách đặt biển báo tròn viền đỏ P.132 ('Nhường đường cho xe cơ giới đi ngược chiều qua đường hẹp' — mũi tên đỏ chiều đi xuống/của mình phải nhường mũi tên đen chiều ngược lại). Trong khi đó phía đối diện xe tải đặt biển vuông nền xanh I.406 ('Được ưu tiên qua đường hẹp' — mũi tên trắng chiều của mình được ưu tiên hơn mũi tên đỏ). Do đó xe tải được quyền đi trước, còn xe khách bắt buộc phải nhường đường; ý 2 (xe tải) bị loại.",
+    "tip": "Mẹo siêu dễ nhớ: 'Đỏ nhường – Xanh đi'. Xe khách gặp biển tròn đỏ (P.132) là phải nhường đường."
+  },
+  "436": {
+    "summary": "Đáp án đúng là ý 2: Xe mô tô.",
+    "detail": "Quan sát tín hiệu đèn tại ngã tư: cả hai phía xe mô tô (góc trên-trái) và xe con đỏ (góc dưới-phải) đều gặp đèn XANH (hai trụ đèn bên trái và trên đang bật đỏ cho hướng cắt ngang). Do cùng cấp và cùng gặp đèn xanh, ta xét quy tắc Tứ hướng (rẽ phải ưu tiên trước -> đi thẳng -> rẽ trái): Theo mũi tên đỏ, xe mô tô rẽ PHẢI vào nhánh đường dưới-trái, còn xe con rẽ TRÁI cũng vào nhánh đường dưới-trái. Theo luật, xe rẽ phải (xe mô tô) được quyền đi trước xe rẽ trái (xe con). Do đó ý 1 (xe con) bị loại.",
+    "tip": "Cùng đèn xanh, giao hướng về một nhánh đường: 'Phải trước – Trái sau', xe mô tô rẽ phải đi trước xe con rẽ trái."
+  },
+  "437": {
+    "summary": "Đáp án đúng là ý 1: Không đúng.",
+    "detail": "Trong hình là một xe đầu kéo đang kéo theo sơ-mi rơ-moóc (chở container), đồng thời phía sau sơ-mi rơ-moóc lại tiếp tục nối dây/thanh kéo thêm một chiếc xe ô tô tải khác. Theo quy định của Luật Trật tự, an toàn giao thông đường bộ, xe đang kéo rơ-moóc hoặc sơ-mi rơ-moóc KHÔNG được phép kéo thêm xe khác hoặc rơ-moóc thứ hai vì làm tăng tải trọng phanh, giảm khả năng ổn định và rất dễ gây tai nạn. Do đó trường hợp này là không đúng quy định; ý 2 ('Đúng') bị loại.",
+    "tip": "Đã kéo container (sơ-mi rơ-moóc) thì TUYỆT ĐỐI không được kéo thêm xe tải phía sau -> chọn 'Không đúng'."
+  },
+  "438": {
+    "summary": "Đáp án đúng là ý 2: Hướng 1, 3 và 4.",
+    "detail": "Quan sát kỹ hai biển báo trong hình: (1) Trước ngã tư đặt biển hiệu lệnh R.301d ('Chỉ được rẽ phải') nhưng có gắn biển phụ S.505a (biểu tượng XE TẢI) ở phía dưới, nghĩa là biển R.301d chỉ bắt buộc đối với xe tải, KHÔNG ràng buộc xe ô tô con. (2) Tại nhánh đi thẳng (hướng 2) đặt biển P.103a ('Cấm xe ô tô') nên xe ô tô con KHÔNG được đi vào hướng 2. Các hướng còn lại (hướng 1 rẽ phải, hướng 3 rẽ trái, hướng 4 quay đầu) đều không bị cấm đối với xe con. Do đó chọn hướng 1, 3 và 4; các ý 1, 3, 4 đều bị loại.",
+    "tip": "Chú ý biển phụ xe tải dưới biển xanh R.301d: nó không áp dụng cho xe con! Xe con chỉ tránh hướng 2 có biển cấm ô tô."
+  },
+  "439": {
+    "summary": "Đáp án đúng là ý 4: Xe mô tô + xe đạp, xe con (A), xe con (B).",
+    "detail": "Ngã tư không có đèn tín hiệu, không có biển báo phân cấp và không có xe ưu tiên -> giao lộ đồng cấp. Áp dụng quy tắc 'bên phải không vướng': Quan sát nhánh đường bên phải của từng xe — phía xe mô tô và xe đạp (cùng ở nhánh góc trên-phải) có nhánh đường bên phải trống hoàn toàn và quỹ đạo hai xe không xung đột nhau nên xe mô tô và xe đạp được đi trước cùng lúc (1). Sau khi hai xe này qua, phía bên phải của xe con (A) trống nên xe con (A) đi thứ hai (2). Cuối cùng xe con (B) (ban đầu vướng xe con A bên phải) đi sau cùng (3). Các phương án ý 1, 2, 3 đều xếp sai thứ tự bên phải không vướng nên bị loại.",
+    "tip": "Ngã tư đồng cấp: bên phải trống đi trước -> Mô tô + xe đạp cùng trống nên đi cùng lúc (1), kế đến xe con A (2), xe con B (3)."
+  },
+  "440": {
+    "summary": "Đáp án đúng là ý 1: Chỉ hướng 1.",
+    "detail": "Quan sát kỹ biển báo đặt bên phải trước ngã tư: Biển hiệu lệnh R.301d ('Các xe chỉ được rẽ phải') có kèm biển phụ S.505a (biểu tượng XE TẢI) ở ngay phía dưới. Do xe đang xét là xe ô tô tải nên xe tải BẮT BUỘC phải chấp hành hiệu lệnh R.301d, tức CHỈ được phép rẽ phải theo hướng 1. (Ngoài ra, nhánh hướng 2 còn đặt biển P.106a cấm xe ô tô tải.) Các hướng 2, 3, 4 đều vi phạm biển hiệu lệnh R.301d nên ý 2, 3, 4 bị loại.",
+    "tip": "Biển xanh R.301d + biển phụ xe tải = bắt buộc xe tải chỉ được rẽ phải (hướng 1)."
+  },
+  "441": {
+    "summary": "Đáp án đúng là ý 2: Hướng 2 và 3.",
+    "detail": "Quan sát biển báo đặt ở góc phải trước nhánh rẽ phải (hướng 1): Biển chính là biển P.106a ('Cấm xe ô tô tải'), ngay phía dưới có gắn biển phụ S.503b (mũi tên nằm ngang chỉ sang phải). Sự kết hợp này mang ý nghĩa: cấm xe ô tô tải rẽ phải vào hướng 1 (nhưng không cấm đi thẳng hay rẽ trái). Do đó xe ô tô tải được phép đi thẳng (hướng 2) và rẽ trái (hướng 3). Phương án ý 1 ('Cả ba hướng') bị loại vì vi phạm biển cấm rẽ phải vào hướng 1.",
+    "tip": "Biển cấm xe tải P.106a + biển phụ mũi tên chỉ sang phải = cấm xe tải rẽ phải (bỏ hướng 1, đi hướng 2 và 3)."
+  },
+  "442": {
+    "summary": "Đáp án đúng là ý 3: Hướng 1 và 5.",
+    "detail": "Quan sát vị trí đặt biển báo P.103a ('Cấm xe ô tô') trên dải phân cách/đảo giao thông ở phía giữa ngã tư: Biển cấm có hiệu lực từ vị trí đặt biển về phía sau (tức cấm xe ô tô đi vào nhánh hướng 2, hướng 3 và hướng 4 do cả ba hướng này đều đi qua mặt biển P.103a). Trong khi đó, hướng 1 (rẽ phải vào nhánh ngay trước đảo) và hướng 5 (quay đầu trước đảo giao thông) hoàn toàn KHÔNG đi qua biển cấm P.103a. Vì vậy xe ô tô tải được phép đi hướng 1 và hướng 5; các ý 1, 2, 4 đều bị loại.",
+    "tip": "Biển đặt ở sau nhánh rẽ nào thì chỉ cấm các hướng phía sau biển — rẽ phải (1) và quay đầu (5) trước biển đều đi được."
+  },
+  "443": {
+    "summary": "Đáp án đúng là ý 2: Trừ hướng 2.",
+    "detail": "Quan sát toàn bộ ngã tư: Phía trước xe ô tô tải hoàn toàn KHÔNG có biển hiệu lệnh hay biển cấm rẽ nào. Chỉ duy nhất tại nhánh đường đi thẳng (hướng 2) có đặt biển P.106a ('Cấm xe ô tô tải'). Các nhánh còn lại gồm hướng 1 (rẽ phải), hướng 3 (rẽ trái) và hướng 4 (quay đầu) đều không có biển cấm đối với xe ô tô tải. Do đó xe tải được đi tất cả các hướng TRỪ hướng 2; các ý 1, 3, 4 đều sai.",
+    "tip": "Nhìn thẳng thấy biển cấm xe tải ở hướng 2 và không có biển nào khác -> chọn ngay 'Trừ hướng 2'."
+  },
+  "444": {
+    "summary": "Đáp án đúng là ý 1: Xe mô tô.",
+    "detail": "Áp dụng quy tắc 'Nhất chớm – Nhì ưu – Tam đường – Tứ hướng': Không có xe chớm và xe ưu tiên. Xét biển báo (Tam đường): Trước mặt xe mô tô là biển I.401 (bắt đầu đường ưu tiên) kèm biển phụ S.506a chỉ hướng đường ưu tiên (trục chính gồm hướng xe mô tô). Trước mặt xe con là biển W.208 (giao nhau với đường ưu tiên) kèm biển phụ S.506b (báo xe con đang ở đường không ưu tiên). Do đó xe mô tô được quyền đi trước xe con dù xe mô tô rẽ trái; ý 2 (xe con) bị loại.",
+    "tip": "Biển hình thoi vàng I.401 là đường ưu tiên -> xe mô tô đi trước xe con (gặp tam giác ngược W.208)."
+  },
+  "445": {
+    "summary": "Đáp án đúng là ý 2: Vi phạm.",
+    "detail": "Quan sát biển báo hiệu lệnh đặt ngay trước vạch người đi bộ/ngã tư bên phải xe con: Đây là biển R.301a ('Các xe chỉ được đi thẳng'). Theo QCVN 41:2024, khi biển R.301a đặt ở phía trước giao lộ, hiệu lực bắt buộc áp dụng trong phạm vi giao lộ đó — các xe chỉ được đi thẳng, KHÔNG được rẽ trái, rẽ phải hay quay đầu xe (chỉ khi biển R.301a đặt SAU giao lộ thì mới cho phép quay đầu trước biển). Xe ô tô con đã đi vào giao lộ rồi quay đầu xe ngược lại là vi phạm biển hiệu lệnh R.301a. Ý 1 ('Không vi phạm') bị loại.",
+    "tip": "Phân biệt vị trí biển R.301a: đặt TRƯỚC ngã tư là cấm quay đầu trong ngã tư; đặt SAU ngã tư mới được quay đầu."
+  },
+  "446": {
+    "summary": "Đáp án đúng là ý 3: Xe con.",
+    "detail": "Quan sát vạch kẻ đường và chướng ngại vật (vòng chóp nón sửa đường nằm trên vạch tim đường màu vàng nét liền Vạch 1.2): Xe khách và xe mô tô đang lưu thông ở phần đường phía dưới đều đi đúng chiều và lách gọn sang phía bên phải vòng chóp nón, không đè vạch vàng nét liền -> chấp hành đúng. Riêng xe ô tô con (màu xanh dương ở làn trên) lại thực hiện quay đầu xe 180°, cắt đè trực tiếp qua vạch vàng nét liền Vạch 1.2 (vạch cấm lấn làn, cấm đè vạch) -> VI PHẠM. Do đó ý 1, 2, 4 đều bị loại.",
+    "tip": "Chỉ xe con xanh phía trên quay đầu đè lên vạch vàng nét liền (Vạch 1.2) -> chọn ngay 'Xe con'."
+  },
+  "447": {
+    "summary": "Đáp án đúng là ý 3: Tất cả các xe phải dừng lại trước ngã tư, trừ những xe đã ở trong ngã tư được phép tiếp tục đi.",
+    "detail": "Quan sát hiệu lệnh của người điều khiển giao thông (Cảnh sát giao thông): người điều khiển đang đứng ở giữa nút giao và giơ MỘT TAY THẲNG ĐỨNG lên trời. Theo quy định của Luật Trật tự, an toàn giao thông đường bộ, khi người điều khiển giao thông giơ tay thẳng đứng, báo hiệu TẤT CẢ các phương tiện ở mọi hướng phải dừng lại trước vạch dừng tại ngã tư; riêng những phương tiện ĐÃ vào trong giao lộ (chiếc xe tải nhỏ đầu xanh đã vượt qua vạch dừng trong hình) được phép tiếp tục di chuyển để giải phóng giao lộ. Ý 1 và ý 2 là mô tả của hiệu lệnh dang tay ngang (sai so với hình).",
+    "tip": "Nhớ hiệu lệnh CSGT: 'Giơ tay thẳng đứng -> tất cả dừng lại, trừ xe đã lọt vào trong ngã tư được đi tiếp'."
+  },
+  "448": {
+    "summary": "Đáp án đúng là ý 3: Xe mô tô, xe tải.",
+    "detail": "Quan sát hiệu lệnh của Cảnh sát giao thông: người điều khiển đứng giữa ngã tư và DANG HAI TAY SANG NGANG. Theo quy định, khi người điều khiển giao thông giang ngang một hoặc hai tay: các phương tiện ở phía bên TAY PHẢI và TAY TRÁI của người điều khiển (xe mô tô rẽ phải và xe tải đi thẳng) được phép đi (thẳng hoặc rẽ phải); còn các phương tiện ở phía TRƯỚC MẶT và SAU LƯNG của người điều khiển (xe con xanh dương) bắt buộc phải dừng lại trước vạch dừng. Vì vậy các xe được phép đi là xe mô tô và xe tải; các ý 1, 2, 4 chứa xe con đều bị loại.",
+    "tip": "Dang hai tay ngang: 'Trước mặt, sau lưng DỪNG — Hai bên vai (trái, phải) ĐI'. Xe con trước mặt dừng, mô tô & tải đi."
+  },
+  "449": {
+    "summary": "Đáp án đúng là ý 1: Đúng.",
+    "detail": "Quan sát tình huống vượt xe tại nút giao: Chiếc xe tải phía trước đang mở hướng và rẽ trái tại ngã tư (đang rẽ sang nhánh đường bên trái), còn xe con màu xanh đi thẳng phía sau vượt qua ở bên phải của xe tải. Theo quy định về vượt xe của Luật Trật tự, an toàn giao thông đường bộ, tài xế ĐƯỢC phép vượt về bên phải khi xe phía trước có tín hiệu rẽ trái hoặc đang rẽ trái (đồng thời đảm bảo an toàn, đủ khoảng cách và không có chướng ngại vật). Vì vậy xe con vượt xe tải trong trường hợp này là đúng; ý 2 ('Không đúng') bị loại.",
+    "tip": "Một trong các trường hợp ngoại lệ ĐƯỢC phép vượt bên phải: xe phía trước đang rẽ trái hoặc có tín hiệu rẽ trái."
+  },
+  "450": {
+    "summary": "Đáp án đúng là ý 3: Xe con.",
+    "detail": "Quan sát vạch tim đường màu vàng kép (Vạch 1.4 theo QCVN 41:2024: gồm một vạch nét liền và một vạch nét đứt đặt song song nhau): Theo quy định, xe ở làn sát bên vạch NÉT LIỀN không được lấn làn đè vạch; xe ở làn sát bên vạch NÉT ĐỨT được phép cắt qua vạch để sử dụng làn ngược chiều vượt xe khi an toàn. Xét từng xe: xe tải xanh (làn trên, đi xuống dưới-trái) nằm sát bên vạch NÉT LIỀN nhưng lại lấn làn vượt xe khách vàng -> VI PHẠM; xe con xanh dương (làn dưới, đi lên trên-phải) nằm sát bên vạch NÉT ĐỨT khi vượt xe tải trắng -> ĐÚNG. Do đó ý 1 và ý 2 đều bị loại.",
+    "tip": "Vạch đôi vàng 1 liền 1 đứt: bên nào ĐỨT thì được vượt (xe con), bên nào LIỀN cấm vượt (xe tải)."
+  },
+  "451": {
+    "summary": "Đáp án đúng là ý 2: Xe tải.",
+    "detail": "Kiểm tra hành vi từng xe theo biển báo và quyền ưu tiên: (1) Xe tải gặp biển báo P.124a ('Cấm quay đầu xe') đặt ngay trước ngã tư nhưng vẫn cho xe quay đầu 180° ngược lại -> VI PHẠM quy tắc giao thông. (2) Xe chữa cháy đang bật đèn làm nhiệm vụ chữa cháy khẩn cấp đi vào nhánh có biển P.102 ('Cấm đi ngược chiều'): theo Luật Trật tự, an toàn giao thông đường bộ, xe ưu tiên khi đang đi làm nhiệm vụ không bị hạn chế tốc độ và được phép đi vào đường cấm/ngược chiều (miễn đảm bảo an toàn) -> KHÔNG vi phạm. Vì vậy chỉ xe tải vi phạm; ý 1 và ý 3 bị loại.",
+    "tip": "Xe chữa cháy làm nhiệm vụ được phép vào đường ngược chiều; còn xe tải quay đầu trước biển cấm quay đầu (P.124a) thì chắc chắn vi phạm."
+  },
+  "452": {
+    "summary": "Đáp án đúng là ý 3: Xe tải, xe khách, xe con.",
+    "detail": "Áp dụng quy tắc 'Nhất chớm – Nhì ưu – Tam đường – Tứ hướng': Không có xe chớm và xe ưu tiên. Xét Tam đường: Xe tải (gặp biển W.207b — giao nhau với đường không ưu tiên bên trái) và xe khách (gặp biển W.207c — giao nhau với đường không ưu tiên bên phải) đều đang ở trên đường ưu tiên; còn xe con nằm trên nhánh đường phụ (không ưu tiên) nên phải đi cuối cùng (3). Xét Tứ hướng giữa hai xe trên đường ưu tiên: Xe tải rẽ PHẢI được ưu tiên hơn xe khách đi THẲNG. Do đó thứ tự đúng lần lượt là: Xe tải (1) -> Xe khách (2) -> Xe con (3). Các ý 1 và 2 xếp sai thứ tự nên bị loại.",
+    "tip": "Cùng trên đường ưu tiên W.207: 'Phải trước – Thẳng giữa' -> xe tải rẽ phải đi 1, xe khách đi thẳng đi 2, xe con đường phụ đi cuối."
+  },
+  "453": {
+    "summary": "Đáp án đúng là ý 1: Xe khách và xe tải, xe con.",
+    "detail": "Áp dụng quy tắc 'Nhất chớm – Nhì ưu – Tam đường – Tứ hướng': Tương tự câu trước về cấp đường — xe tải (biển W.207b) và xe khách (biển W.207c) cùng nằm trên đường ưu tiên, còn xe con ở nhánh đường không ưu tiên. Tuy nhiên, hãy quan sát kỹ mũi tên hướng đi trong hình này: xe tải rẽ phải vào nhánh trên-phải, còn xe khách đi thẳng sang nhánh dưới-phải — HAI QUỸ ĐẠO KHÔNG GIAO CẮT/XUNG ĐỘT NHAU! Vì thế xe khách và xe tải được phép CÙNG đi trước một lúc, sau đó xe con (đường không ưu tiên, lại rẽ trái) đi cuối cùng. Ý 2 và ý 3 tách riêng xe tải và xe khách là chưa chính xác bằng cách giải 'đi cùng lúc' của đề.",
+    "tip": "Phân biệt Câu 533 và 534: nhìn mũi tên trong Câu 534 thấy hướng xe tải và xe khách không đụng nhau -> hai xe đi CÙNG LÚC ('Xe khách và xe tải, xe con')."
+  },
+  "454": {
+    "summary": "Đáp án đúng là ý 3: Trừ hướng 4.",
+    "detail": "Quan sát tất cả biển báo tại ngã tư đối với xe ô tô tải: Trước giao lộ không có biển hiệu lệnh hay biển cấm rẽ. Chỉ duy nhất tại nhánh đường đi thẳng (hướng 4) có đặt biển báo P.102 ('Cấm đi ngược chiều'), cấm tất cả các phương tiện đi vào theo chiều đặt biển. Các nhánh còn lại gồm hướng 1 (rẽ phải), hướng 2 (rẽ trái) và hướng 3 (quay đầu) đều không có biển cấm. Do đó xe ô tô tải được phép đi tất cả các hướng TRỪ hướng 4; ý 1 và ý 2 đều bị loại.",
+    "tip": "Thấy biển cấm đi ngược chiều P.102 tròn đỏ gạch trắng ngang ở hướng 4 -> đi được mọi hướng trừ hướng 4."
+  },
+  "455": {
+    "summary": "Đáp án đúng là ý 1: Xe công an đi làm nhiệm vụ khẩn cấp, xe con, xe tải, xe khách.",
+    "detail": "Áp dụng quy tắc 'Nhất chớm – Nhì ưu – Tam đường – Tứ hướng': (1) Nhì ưu: Xe công an đang bật đèn ưu tiên làm nhiệm vụ khẩn cấp đi đầu tiên (1). (2) Tam đường: Trong ba xe còn lại, xe con gặp biển W.207a (đang trên đường ưu tiên) nên được đi thứ hai (2); xe khách (gặp biển W.208 — tam giác ngược) và xe tải (mặt sau tam giác ngược W.208) cùng nằm trên đường không ưu tiên nên nhường xe con đi trước. (3) Tứ hướng giữa xe tải và xe khách (cùng đường phụ): xe tải đi THẲNG được ưu tiên hơn xe khách rẽ TRÁI nên xe tải đi thứ ba (3), xe khách đi cuối cùng (4). Các ý 2, 3, 4 đều vi phạm thứ tự ưu tiên trên nên bị loại.",
+    "tip": "Công an (Nhì ưu) -> Xe con (đường ưu tiên W.207a) -> Xe tải (đi thẳng) -> Xe khách (rẽ trái)."
+  }
+}
