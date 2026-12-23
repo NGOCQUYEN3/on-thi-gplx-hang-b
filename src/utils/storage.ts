@@ -98,7 +98,7 @@ export function toggleQuestionBookmark(
 
 export function getRecentCooldownLists(state: AppStateData): number[][] {
   // Prefer completed exam history + any newly generated (in-progress/abandoned) exams
-  // so cooldown strictly tracks the last 5 distinct generated exams.
+  // so cooldown strictly tracks the last 20 distinct generated exams.
   const seen = new Set<string>();
   const combined: Array<{ examNumber: number; questionIds: number[] }> = [];
 

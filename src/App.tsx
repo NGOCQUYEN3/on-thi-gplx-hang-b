@@ -195,7 +195,7 @@ export function App() {
           createdAt: new Date().toISOString(),
         },
         ...prev.recentGeneratedExams,
-      ].slice(0, 15),
+      ].slice(0, 30),
     }));
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }, [state]);
@@ -206,7 +206,7 @@ export function App() {
     setActiveExam({
       examNumber: record.examNumber,
       questionIds: [...record.questionIds],
-      overlapWithLast5: record.questionIds.length,
+      overlapWithCooldown: record.questionIds.length,
       blockedPoolSize: 0,
       cooldownExamsChecked: 0,
       fallbackUsedCount: 0,

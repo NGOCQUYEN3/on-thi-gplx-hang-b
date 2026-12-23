@@ -7,7 +7,7 @@ export const OFFICIAL_HANG_B_SPEC = {
   totalQuestions: 30,
   durationMinutes: 20,
   passingScore: 27,
-  cooldownExams: 5,
+  cooldownExams: 20,
   quotas: {
     'khai-niem': 1,
     'quy-tac': 7,

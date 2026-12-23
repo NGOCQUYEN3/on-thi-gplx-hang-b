@@ -591,7 +591,7 @@ export function HistoryView({
           >
             <h3 className="text-lg font-extrabold text-red-700">Xóa toàn bộ dữ liệu học tập?</h3>
             <p className="mt-2 text-sm text-slate-600">
-              Thao tác này sẽ xóa vĩnh viễn lịch sử làm đề, bộ nhớ chống lặp 5 đề, câu đánh dấu và
+              Thao tác này sẽ xóa vĩnh viễn lịch sử làm đề, bộ nhớ chống lặp 20 đề, câu đánh dấu và
               thống kê câu sai trên trình duyệt này. Bạn nên bấm <strong>Xuất JSON</strong> trước
               nếu muốn sao lưu.
             </p>

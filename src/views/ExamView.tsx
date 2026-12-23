@@ -134,8 +134,12 @@ export function ExamView({
           </h1>
           <p className="mt-2 max-w-2xl text-sm leading-relaxed text-slate-600">
             Mỗi đề thi gồm đúng <strong>30 câu hỏi</strong> theo phân bổ tỷ lệ của Cục CSGT. Hệ
-            thống tự động <strong>khóa toàn bộ các câu đã xuất hiện trong 5 đề gần nhất</strong> để
-            bạn luôn được thử sức với câu mới và ôn phủ tối đa bộ đề.
+            thống tự động{' '}
+            <strong>
+              khóa toàn bộ các câu đã xuất hiện trong {OFFICIAL_HANG_B_SPEC.cooldownExams} đề gần
+              nhất
+            </strong>{' '}
+            để bạn luôn được thử sức với câu mới và ôn phủ tối đa bộ đề.
           </p>
 
           {/* Structure table */}
@@ -165,18 +169,23 @@ export function ExamView({
             <div className="flex items-start gap-3">
               <Repeat2 className="mt-0.5 h-5 w-5 shrink-0 text-emerald-700" />
               <div className="text-sm text-emerald-950">
-                <p className="font-bold">Cơ chế chống lặp 5 đề đang hoạt động</p>
+                <p className="font-bold">
+                  Cơ chế chống lặp {OFFICIAL_HANG_B_SPEC.cooldownExams} đề đang hoạt động
+                </p>
                 <p className="mt-0.5 text-xs leading-relaxed text-emerald-900/80">
                   {cooldownExamsChecked > 0 ? (
                     <>
                       Đang tạm khóa <strong>{blockedPoolCount} câu</strong> đã xuất hiện trong{' '}
-                      <strong>{cooldownExamsChecked} đề gần nhất</strong>. Đề #{nextExamNumber} sẽ
-                      ưu tiên chọn 100% câu chưa lặp (<strong>0/30 câu trùng</strong>).
+                      <strong>{cooldownExamsChecked} đề gần nhất</strong>. Các câu sẽ ưu tiên không
+                      lặp lại cho đến sau {OFFICIAL_HANG_B_SPEC.cooldownExams} đề (riêng nhóm Sa
+                      hình có 115 câu / 9 câu mỗi đề nên lặp xa nhất sau ~12 đề, Chương I sau ~16
+                      đề khi đã dùng hết 100% câu mới).
                     </>
                   ) : (
                     <>
-                      Đây là đề thi đầu tiên của bạn. Từ đề thứ 2 trở đi, toàn bộ câu của 5 đề gần
-                      nhất sẽ tự động được khóa và chỉ lặp lại sau khi đủ 5 đề mới.
+                      Đây là đề thi đầu tiên của bạn. Từ đề thứ 2 trở đi, toàn bộ câu đã ra sẽ được
+                      khóa và chỉ cho phép lặp lại sau {OFFICIAL_HANG_B_SPEC.cooldownExams} đề mới
+                      (tự động ưu tiên câu cũ nhất nếu nhóm đã hết 100% câu chưa ra).
                     </>
                   )}
                 </p>
@@ -234,12 +243,13 @@ export function ExamView({
           {!isRetryExam && (
             <span
               className="inline-flex items-center gap-1 rounded-full bg-emerald-50 px-2 py-0.5 text-[10px] font-bold text-emerald-800 ring-1 ring-emerald-200 sm:px-2.5 sm:text-[11px]"
-              title="Số câu trùng với 5 đề gần nhất"
+              title={`Số câu trùng với ${OFFICIAL_HANG_B_SPEC.cooldownExams} đề gần nhất`}
             >
               <Repeat2 className="h-3 w-3 shrink-0 sm:h-3.5 sm:w-3.5" />
-              <span className="sm:hidden">Trùng: {activeExam.overlapWithLast5}/30</span>
+              <span className="sm:hidden">Trùng: {activeExam.overlapWithCooldown}/30</span>
               <span className="hidden sm:inline">
-                Trùng 5 đề trước: {activeExam.overlapWithLast5}/30
+                Trùng {OFFICIAL_HANG_B_SPEC.cooldownExams} đề trước:{' '}
+                {activeExam.overlapWithCooldown}/30
               </span>
             </span>
           )}

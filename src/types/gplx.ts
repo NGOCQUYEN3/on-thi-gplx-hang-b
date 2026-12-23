@@ -97,7 +97,7 @@ export interface AppStateData {
 export interface GeneratedExam {
   examNumber: number;
   questionIds: number[];
-  overlapWithLast5: number;
+  overlapWithCooldown: number;
   blockedPoolSize: number;
   cooldownExamsChecked: number;
   fallbackUsedCount: number;

@@ -143,7 +143,8 @@ export function DashboardView({
               <strong>{criticalTotal} câu điểm liệt</strong> &amp;{' '}
               <strong>{imageTotal} câu có hình biển báo/sa hình</strong>), đối chiếu chuẩn xác từ
               Cục CSGT &amp; tài liệu chính thức, tạo đề ngẫu nhiên{' '}
-              <strong>không lặp trong 5 đề liên tiếp</strong> và giải thích chi tiết từng đáp án.
+              <strong>không lặp trong {OFFICIAL_HANG_B_SPEC.cooldownExams} đề liên tiếp</strong> và
+              giải thích chi tiết từng đáp án.
             </p>
 
             <div className="mt-4 flex flex-col gap-2.5 sm:mt-5 sm:flex-row sm:flex-wrap sm:gap-3">
@@ -203,7 +204,8 @@ export function DashboardView({
               <div className="mt-3 flex items-center gap-2 rounded-xl bg-emerald-500/15 px-3 py-2 text-xs text-emerald-100 ring-1 ring-emerald-400/30">
                 <Repeat2 className="h-4 w-4 shrink-0 text-emerald-300" />
                 <span>
-                  Chống lặp 5 đề đang khóa <strong>{blockedPoolCount}</strong> câu từ{' '}
+                  Chống lặp {OFFICIAL_HANG_B_SPEC.cooldownExams} đề đang khóa{' '}
+                  <strong>{blockedPoolCount}</strong> câu từ{' '}
                   <strong>{cooldownExamsChecked}</strong> đề gần nhất.
                 </span>
               </div>
@@ -401,7 +403,8 @@ export function DashboardView({
                   Bạn chưa làm đề thi thử nào
                 </p>
                 <p className="mt-1 text-xs text-slate-500">
-                  Hệ thống sẽ lưu toàn bộ lịch sử, thống kê câu sai và chống lặp 5 đề gần nhất.
+                  Hệ thống sẽ lưu toàn bộ lịch sử, thống kê câu sai và chống lặp{' '}
+                  {OFFICIAL_HANG_B_SPEC.cooldownExams} đề gần nhất.
                 </p>
                 <button
                   type="button"

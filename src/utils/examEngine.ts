@@ -93,7 +93,9 @@ function pickFromPool(
  * - 9 Biển báo hiệu đường bộ
  * - 9 Giải thế Sa hình & Xử lý tình huống
  *
- * Enforces strict non-repetition across the last `cooldown` (default 5) exams.
+ * Enforces strict non-repetition across the last `cooldown` (default 20) exams.
+ * For pools smaller than `cooldown * quota` (Chương I & Sa hình), exhausts 100% of unseen
+ * questions first and then picks the oldest-seen questions to maximize gap between repeats.
  */
 export function generateOfficialExam(
   questions: Question[],
@@ -120,8 +122,11 @@ export function generateOfficialExam(
   fallbackUsedCount += critPick.fallbackUsed;
 
   // 2. Pick non-critical questions for each chapter quota
+  const khaiNiemPool = byTopic('khai-niem', true);
+  const quyTacPool = byTopic('quy-tac', true);
+
   const khaiNiemPick = pickFromPool(
-    byTopic('khai-niem', true),
+    khaiNiemPool,
     OFFICIAL_HANG_B_SPEC.quotas['khai-niem'],
     selected,
     blockedIds,
@@ -129,14 +134,43 @@ export function generateOfficialExam(
   );
   fallbackUsedCount += khaiNiemPick.fallbackUsed;
 
-  const quyTacPick = pickFromPool(
-    byTopic('quy-tac', true),
-    OFFICIAL_HANG_B_SPEC.quotas['quy-tac'],
-    selected,
-    blockedIds,
-    lastSeenExamGap,
+  // For the 7 non-critical Chương I slots (quy-tac):
+  // - First draw unseen non-critical `quy-tac`
+  // - If shortfall remains within the cooldown window, fill from unseen non-critical `khai-niem`
+  //   (still strictly Chương I: Quy định chung & Quy tắc GTĐB, 8 câu/đề per official BCA spec)
+  // - Only after ALL 133 Chương I non-critical questions are blocked, fall back to oldest-seen Chương I
+  const qtQuota = OFFICIAL_HANG_B_SPEC.quotas['quy-tac'];
+  const qtUnseen = shuffle(
+    quyTacPool.filter((q) => !selected.has(q.id) && !blockedIds.has(q.id)),
   );
-  fallbackUsedCount += quyTacPick.fallbackUsed;
+  const quyTacPicked: Question[] = [];
+  for (const q of qtUnseen) {
+    if (quyTacPicked.length >= qtQuota) break;
+    quyTacPicked.push(q);
+    selected.add(q.id);
+  }
+  if (quyTacPicked.length < qtQuota) {
+    const knUnseen = shuffle(
+      khaiNiemPool.filter((q) => !selected.has(q.id) && !blockedIds.has(q.id)),
+    );
+    for (const q of knUnseen) {
+      if (quyTacPicked.length >= qtQuota) break;
+      quyTacPicked.push(q);
+      selected.add(q.id);
+    }
+  }
+  if (quyTacPicked.length < qtQuota) {
+    const ch1Fallback = pickFromPool(
+      [...quyTacPool, ...khaiNiemPool],
+      qtQuota - quyTacPicked.length,
+      selected,
+      blockedIds,
+      lastSeenExamGap,
+    );
+    quyTacPicked.push(...ch1Fallback.picked);
+    fallbackUsedCount += ch1Fallback.fallbackUsed;
+  }
+  const quyTacPick = { picked: quyTacPicked };
 
   const vanHoaPick = pickFromPool(
     byTopic('van-hoa', true),
@@ -210,12 +244,12 @@ export function generateOfficialExam(
   }
 
   const questionIds = ordered.map((q) => q.id);
-  const overlapWithLast5 = questionIds.filter((id) => blockedIds.has(id)).length;
+  const overlapWithCooldown = questionIds.filter((id) => blockedIds.has(id)).length;
 
   return {
     examNumber,
     questionIds,
-    overlapWithLast5,
+    overlapWithCooldown,
     blockedPoolSize: blockedIds.size,
     cooldownExamsChecked: Math.min(recentQuestionLists.length, cooldown),
     fallbackUsedCount,

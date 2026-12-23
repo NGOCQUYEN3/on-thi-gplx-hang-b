@@ -28,22 +28,22 @@ const qMap = new Map(questions.map((q) => [q.id, q]));
 
 console.log(`Loaded ${questions.length} questions for exam engine verification.`);
 
-// Test 1: 30 consecutive generated exams with strict 5-exam non-repetition
+// Test 1: 40 consecutive generated exams with 20-exam cooldown (default from OFFICIAL_HANG_B_SPEC)
 const recentLists = [];
 const exams = [];
+const examObjects = [];
 
-for (let i = 1; i <= 30; i++) {
-  const gen = generateOfficialExam(questions, recentLists, i, 5);
+for (let i = 1; i <= 40; i++) {
+  const gen = generateOfficialExam(questions, recentLists, i, 20);
   assert.equal(gen.questionIds.length, 30, `Exam ${i} must have 30 questions`);
   assert.equal(new Set(gen.questionIds).size, 30, `Exam ${i} must have 30 unique questions`);
-  assert.equal(gen.overlapWithLast5, 0, `Exam ${i} must have 0 overlap with last 5 exams (got ${gen.overlapWithLast5})`);
-  assert.equal(gen.fallbackUsedCount, 0, `Exam ${i} should not need cooldown fallback`);
 
   // Verify exact official Bộ Công An quotas
   const qs = gen.questionIds.map((id) => qMap.get(id));
   const critCount = qs.filter((q) => q.isCritical).length;
-  const khaiNiemCount = qs.filter((q) => q.topicId === 'khai-niem' && !q.isCritical).length;
-  const quyTacCount = qs.filter((q) => q.topicId === 'quy-tac' && !q.isCritical).length;
+  const ch1NonCritCount = qs.filter(
+    (q) => (q.topicId === 'khai-niem' || q.topicId === 'quy-tac') && !q.isCritical,
+  ).length;
   const vanHoaCount = qs.filter((q) => q.topicId === 'van-hoa' && !q.isCritical).length;
   const kyThuatCount = qs.filter((q) => q.topicId === 'ky-thuat' && !q.isCritical).length;
   const cauTaoCount = qs.filter((q) => q.topicId === 'cau-tao' && !q.isCritical).length;
@@ -51,8 +51,7 @@ for (let i = 1; i <= 30; i++) {
   const saHinhCount = qs.filter((q) => q.topicId === 'sa-hinh').length;
 
   assert.equal(critCount, 1, `Exam ${i}: expected 1 critical, got ${critCount}`);
-  assert.equal(khaiNiemCount, 1, `Exam ${i}: expected 1 khai-niem, got ${khaiNiemCount}`);
-  assert.equal(quyTacCount, 7, `Exam ${i}: expected 7 quy-tac, got ${quyTacCount}`);
+  assert.equal(ch1NonCritCount, 8, `Exam ${i}: expected 8 Ch.I non-critical, got ${ch1NonCritCount}`);
   assert.equal(vanHoaCount, 1, `Exam ${i}: expected 1 van-hoa, got ${vanHoaCount}`);
   assert.equal(kyThuatCount, 1, `Exam ${i}: expected 1 ky-thuat, got ${kyThuatCount}`);
   assert.equal(cauTaoCount, 1, `Exam ${i}: expected 1 cau-tao, got ${cauTaoCount}`);
@@ -69,26 +68,62 @@ for (let i = 1; i <= 30; i++) {
   for (let s = 12; s <= 20; s++) assert.equal(qs[s].topicId, 'bien-bao');
   for (let s = 21; s <= 29; s++) assert.equal(qs[s].topicId, 'sa-hinh');
 
+  // First 12 consecutive exams MUST have 0/30 total overlap (since min(floor(115/9)=12, floor(133/8)=16, 20) = 12)
+  if (i <= 12) {
+    assert.equal(gen.overlapWithCooldown, 0, `Exam ${i} must have 0/30 overlap in first 12 exams (got ${gen.overlapWithCooldown})`);
+  }
+
   exams.push(gen.questionIds);
+  examObjects.push(qs);
   recentLists.unshift(gen.questionIds);
 }
 
-// Pairwise cooldown verification across ALL 30 exams: |i - j| <= 5 => overlap === 0
-let maxNearOverlap = 0;
-let eligibleRepeatSeen = false;
-for (let i = 0; i < exams.length; i++) {
-  const si = new Set(exams[i]);
-  for (let j = i + 1; j < exams.length; j++) {
-    const overlap = exams[j].filter((id) => si.has(id)).length;
-    if (j - i <= 5) {
-      maxNearOverlap = Math.max(maxNearOverlap, overlap);
-      assert.equal(overlap, 0, `Pair (${i + 1}, ${j + 1}) within 5-exam window overlapped by ${overlap}`);
-    } else if (overlap > 0) {
-      eligibleRepeatSeen = true;
+// Per-category non-repetition verification across ALL 40 exams
+const strict20Cats = [
+  ['diem-liet', (q) => q.isCritical],
+  ['van-hoa', (q) => q.topicId === 'van-hoa' && !q.isCritical],
+  ['ky-thuat', (q) => q.topicId === 'ky-thuat' && !q.isCritical],
+  ['cau-tao', (q) => q.topicId === 'cau-tao' && !q.isCritical],
+  ['bien-bao', (q) => q.topicId === 'bien-bao'],
+];
+for (const [name, pred] of strict20Cats) {
+  for (let i = 0; i < exams.length; i++) {
+    const idsI = new Set(examObjects[i].filter(pred).map((q) => q.id));
+    // Within any window of 20 consecutive exams (Exams i..i+19, so j - i <= 19)
+    for (let j = i + 1; j < exams.length && j - i <= 19; j++) {
+      const idsJ = examObjects[j].filter(pred).map((q) => q.id);
+      const ov = idsJ.filter((id) => idsI.has(id)).length;
+      assert.equal(ov, 0, `Category ${name} overlapped between Exam ${i + 1} and Exam ${j + 1} (gap=${j - i})`);
     }
   }
 }
-console.log(`PASS Test 1: 30 consecutive exams generated; max overlap within 5-exam window = ${maxNearOverlap}; repeats allowed after 5 exams = ${eligibleRepeatSeen}`);
+
+// Pigeonhole-maximal non-repetition checks: Ch.I non-critical (133/8 = 16 exams), Sa hình (115/9 = 12 exams)
+for (let i = 0; i < exams.length; i++) {
+  const ch1I = new Set(examObjects[i].filter((q) => (q.topicId === 'khai-niem' || q.topicId === 'quy-tac') && !q.isCritical).map((q) => q.id));
+  const shI = new Set(examObjects[i].filter((q) => q.topicId === 'sa-hinh').map((q) => q.id));
+  for (let j = i + 1; j < exams.length; j++) {
+    if (j - i <= 15) {
+      const ch1Ov = examObjects[j].filter((q) => ch1I.has(q.id)).length;
+      assert.equal(ch1Ov, 0, `Ch.I non-critical overlapped between Exam ${i + 1} and Exam ${j + 1} (gap=${j - i})`);
+    }
+    if (j - i <= 11) {
+      const shOv = examObjects[j].filter((q) => shI.has(q.id)).length;
+      assert.equal(shOv, 0, `Sa hinh overlapped between Exam ${i + 1} and Exam ${j + 1} (gap=${j - i})`);
+    }
+  }
+}
+
+let repeatsAfter20 = false;
+for (let i = 0; i < exams.length; i++) {
+  const si = new Set(exams[i]);
+  for (let j = i + 20; j < exams.length; j++) {
+    if (exams[j].some((id) => si.has(id))) repeatsAfter20 = true;
+  }
+}
+assert.equal(repeatsAfter20, true, 'Repeats should become eligible after 20 exams');
+
+console.log('PASS Test 1: 40 consecutive exams verified (exact BCA quotas; 0 overlap within any 20 consecutive exams for diem-liet/van-hoa/ky-thuat/cau-tao/bien-bao; 0 overlap in 16 consecutive exams for Ch.I & 12 for sa-hinh; repeats allowed after 20 exams).');
 
 // Test 2: Grading rules (27/30 PASS, 26/30 FAIL, 29/30 with 1 wrong critical FAIL, 29/30 unanswered critical FAIL)
 const sampleIds = exams[0];
