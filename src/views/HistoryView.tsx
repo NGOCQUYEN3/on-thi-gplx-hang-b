@@ -6,6 +6,7 @@ import {
   Clock,
   Download,
   Eye,
+  Flag,
   History,
   RotateCcw,
   Trash2,
@@ -415,6 +416,12 @@ export function HistoryView({
                         {exam.criticalFailedIds.length > 0 && (
                           <span className="rounded-full bg-red-600 px-2 py-0.5 text-[10px] font-bold text-white uppercase">
                             Sai điểm liệt
+                          </span>
+                        )}
+                        {(exam.flaggedQuestionIds?.length ?? 0) > 0 && (
+                          <span className="inline-flex items-center gap-1 rounded-full bg-amber-100 px-2 py-0.5 text-[10px] font-bold text-amber-800 ring-1 ring-amber-200">
+                            <Flag className="h-3 w-3 fill-amber-500 text-amber-600" />
+                            Đã lưu ý: {exam.flaggedQuestionIds!.length} câu
                           </span>
                         )}
                       </div>

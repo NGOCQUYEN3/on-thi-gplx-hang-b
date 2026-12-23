@@ -4,6 +4,7 @@ import {
   ArrowLeft,
   CheckCircle2,
   Clock,
+  Flag,
   RefreshCw,
   RotateCcw,
   XCircle,
@@ -22,9 +23,10 @@ interface ExamResultViewProps {
   onRetrySameExam: (record: ExamRecord) => void;
   onBackToHistory: () => void;
   onZoomImage: (src: string, alt?: string) => void;
+  onToggleFlag: (recordId: string, questionId: number) => void;
 }
 
-type ReviewFilter = 'wrong' | 'critical' | 'unanswered' | 'all';
+type ReviewFilter = 'wrong' | 'flagged' | 'critical' | 'unanswered' | 'all';
 
 export function ExamResultView({
   record,
@@ -33,10 +35,16 @@ export function ExamResultView({
   onRetrySameExam,
   onBackToHistory,
   onZoomImage,
+  onToggleFlag,
 }: ExamResultViewProps) {
   const defaultFilter: ReviewFilter =
     record.wrongCount + record.unansweredCount > 0 ? 'wrong' : 'all';
   const [filter, setFilter] = useState<ReviewFilter>(defaultFilter);
+
+  const flaggedSet = useMemo(
+    () => new Set(record.flaggedQuestionIds ?? []),
+    [record.flaggedQuestionIds],
+  );
 
   const breakdown = useMemo(
     () => computeExamTopicBreakdown(questionMap, record),
@@ -58,6 +66,7 @@ export function ExamResultView({
 
   const filteredItems = items.filter((item) => {
     if (filter === 'wrong') return !item.isCorrect;
+    if (filter === 'flagged') return flaggedSet.has(item.q.id);
     if (filter === 'unanswered') return item.isUnanswered;
     if (filter === 'critical') return item.q.isCritical;
     return true;
@@ -223,6 +232,7 @@ export function ExamResultView({
           {(
             [
               ['wrong', `Câu sai & bỏ trống (${record.wrongCount + record.unansweredCount})`],
+              ['flagged', `Câu đã lưu ý (${flaggedSet.size})`],
               ['critical', `Câu điểm liệt (${record.criticalQuestionIds.length})`],
               ['unanswered', `Chưa trả lời (${record.unansweredCount})`],
               ['all', `Tất cả (${record.questionIds.length})`],
@@ -232,14 +242,29 @@ export function ExamResultView({
               key={id}
               type="button"
               onClick={() => setFilter(id)}
-              className={`min-h-[38px] shrink-0 cursor-pointer rounded-xl px-3.5 py-2 text-xs font-bold whitespace-nowrap transition ${
+              className={`inline-flex min-h-[38px] shrink-0 cursor-pointer items-center gap-1.5 rounded-xl px-3.5 py-2 text-xs font-bold whitespace-nowrap transition ${
                 filter === id
                   ? id === 'wrong' || id === 'critical'
                     ? 'bg-red-600 text-white'
-                    : 'bg-[#0f2942] text-white'
-                  : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
+                    : id === 'flagged'
+                      ? 'bg-amber-500 text-slate-950'
+                      : 'bg-[#0f2942] text-white'
+                  : id === 'flagged' && flaggedSet.size > 0
+                    ? 'bg-amber-50 text-amber-900 ring-1 ring-amber-200 hover:bg-amber-100'
+                    : 'bg-slate-100 text-slate-700 hover:bg-slate-200'
               }`}
             >
+              {id === 'flagged' && (
+                <Flag
+                  className={`h-3.5 w-3.5 ${
+                    filter === 'flagged'
+                      ? 'fill-slate-950'
+                      : flaggedSet.size > 0
+                        ? 'fill-amber-500 text-amber-600'
+                        : ''
+                  }`}
+                />
+              )}
               {label}
             </button>
           ))}
@@ -250,17 +275,26 @@ export function ExamResultView({
       <div className="space-y-5">
         {filteredItems.length === 0 ? (
           <div className="rounded-2xl border border-dashed border-emerald-300 bg-emerald-50/50 p-10 text-center">
-            <CheckCircle2 className="mx-auto mb-2 h-10 w-10 text-emerald-600" />
+            {filter === 'flagged' ? (
+              <Flag className="mx-auto mb-2 h-10 w-10 text-amber-500" />
+            ) : (
+              <CheckCircle2 className="mx-auto mb-2 h-10 w-10 text-emerald-600" />
+            )}
             <h3 className="text-base font-bold text-emerald-900">
-              Không có câu nào trong mục lọc này!
+              {filter === 'flagged'
+                ? 'Bạn chưa gắn cờ lưu ý câu nào trong đề này.'
+                : 'Không có câu nào trong mục lọc này!'}
             </h3>
             <p className="mt-1 text-sm text-emerald-800/80">
-              Bạn có thể chuyển sang "Tất cả (30)" để xem lại toàn bộ đề thi và lời giải chi tiết.
+              {filter === 'flagged'
+                ? 'Bạn có thể bấm nút "Gắn cờ lưu ý" khi đang làm bài hoặc ngay trong lúc xem lại đề.'
+                : 'Bạn có thể chuyển sang "Tất cả (30)" để xem lại toàn bộ đề thi và lời giải chi tiết.'}
             </p>
           </div>
         ) : (
           filteredItems.map(({ q, idx, selected, isUnanswered, isCorrect }) => {
             const imgSrc = resolveImagePath(q.image);
+            const isFlagged = flaggedSet.has(q.id);
             return (
               <article
                 key={q.id}
@@ -268,26 +302,42 @@ export function ExamResultView({
                   !isCorrect ? 'border-red-200' : 'border-slate-200'
                 }`}
               >
-                <div className="mb-3 flex flex-wrap items-center gap-2">
-                  <span
-                    className={`rounded-lg px-2.5 py-1 text-xs font-extrabold text-white ${
-                      isCorrect ? 'bg-emerald-600' : isUnanswered ? 'bg-amber-600' : 'bg-red-600'
+                <div className="mb-3 flex flex-wrap items-center justify-between gap-2">
+                  <div className="flex flex-wrap items-center gap-2">
+                    <span
+                      className={`rounded-lg px-2.5 py-1 text-xs font-extrabold text-white ${
+                        isCorrect ? 'bg-emerald-600' : isUnanswered ? 'bg-amber-600' : 'bg-red-600'
+                      }`}
+                    >
+                      Câu {idx + 1} · {isCorrect ? 'ĐÚNG' : isUnanswered ? 'CHƯA LÀM' : 'SAI'}
+                    </span>
+                    <span className="rounded-lg bg-slate-100 px-2.5 py-1 text-xs font-semibold text-slate-600">
+                      {TOPIC_MAP[q.topicId]?.shortTitle ?? q.topicId} · {q.subTopic}
+                    </span>
+                    <span className="rounded-lg bg-slate-100 px-2 py-1 text-[11px] font-medium text-slate-500">
+                      Câu #{q.id}
+                    </span>
+                    {q.isCritical && (
+                      <span className="inline-flex items-center gap-1 rounded-lg bg-red-600 px-2.5 py-1 text-[11px] font-extrabold text-white uppercase">
+                        <AlertTriangle className="h-3.5 w-3.5" />
+                        Câu điểm liệt
+                      </span>
+                    )}
+                  </div>
+                  <button
+                    type="button"
+                    onClick={() => onToggleFlag(record.id, q.id)}
+                    className={`inline-flex cursor-pointer items-center gap-1.5 rounded-lg px-2.5 py-1.5 text-xs font-bold transition ${
+                      isFlagged
+                        ? 'bg-amber-100 text-amber-800 ring-1 ring-amber-300 hover:bg-amber-200'
+                        : 'bg-slate-100 text-slate-600 hover:bg-slate-200'
                     }`}
                   >
-                    Câu {idx + 1} · {isCorrect ? 'ĐÚNG' : isUnanswered ? 'CHƯA LÀM' : 'SAI'}
-                  </span>
-                  <span className="rounded-lg bg-slate-100 px-2.5 py-1 text-xs font-semibold text-slate-600">
-                    {TOPIC_MAP[q.topicId]?.shortTitle ?? q.topicId} · {q.subTopic}
-                  </span>
-                  <span className="rounded-lg bg-slate-100 px-2 py-1 text-[11px] font-medium text-slate-500">
-                    Câu #{q.id}
-                  </span>
-                  {q.isCritical && (
-                    <span className="inline-flex items-center gap-1 rounded-lg bg-red-600 px-2.5 py-1 text-[11px] font-extrabold text-white uppercase">
-                      <AlertTriangle className="h-3.5 w-3.5" />
-                      Câu điểm liệt
-                    </span>
-                  )}
+                    <Flag
+                      className={`h-3.5 w-3.5 ${isFlagged ? 'fill-amber-500 text-amber-600' : ''}`}
+                    />
+                    {isFlagged ? 'Đã gắn cờ lưu ý' : 'Gắn cờ lưu ý'}
+                  </button>
                 </div>
 
                 <h3 className="text-base leading-relaxed font-bold whitespace-pre-line text-slate-900">

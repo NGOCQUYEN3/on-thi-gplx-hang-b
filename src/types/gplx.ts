@@ -66,6 +66,7 @@ export interface ExamRecord {
   unansweredCount: number;
   criticalQuestionIds: number[];
   criticalFailedIds: number[];
+  flaggedQuestionIds?: number[];
   passed: boolean;
   failReason: string | null;
   isRetry?: boolean;

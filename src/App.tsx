@@ -216,7 +216,7 @@ export function App() {
   }, []);
 
   const handleSubmitExam = useCallback(
-    (answers: Record<number, number>, durationSeconds: number) => {
+    (answers: Record<number, number>, durationSeconds: number, flaggedQuestionIds: number[]) => {
       if (!activeExam) return;
       const record = gradeExam(questionMap, activeExam.questionIds, answers, {
         id: `${Date.now()}-${activeExam.examNumber}`,
@@ -224,6 +224,7 @@ export function App() {
         durationSeconds,
         isRetry: retrySource !== null,
         sourceExamNumber: retrySource ?? undefined,
+        flaggedQuestionIds,
       });
 
       setState((prev) => ({
@@ -239,6 +240,23 @@ export function App() {
     },
     [activeExam, questionMap, correctIdLookup, retrySource],
   );
+
+  const handleToggleFlagInExamRecord = useCallback((recordId: string, questionId: number) => {
+    const toggle = (rec: ExamRecord): ExamRecord => {
+      if (rec.id !== recordId) return rec;
+      const current = rec.flaggedQuestionIds ?? [];
+      const exists = current.includes(questionId);
+      const nextFlags = exists
+        ? current.filter((id) => id !== questionId)
+        : [...current, questionId];
+      return { ...rec, flaggedQuestionIds: nextFlags };
+    };
+    setState((prev) => ({
+      ...prev,
+      examHistory: prev.examHistory.map(toggle),
+    }));
+    setReviewRecord((prev) => (prev ? toggle(prev) : prev));
+  }, []);
 
   const handleReviewExam = useCallback((exam: ExamRecord) => {
     setActiveExam(null);
@@ -285,6 +303,7 @@ export function App() {
               setActiveTab('history');
             }}
             onZoomImage={(src, alt) => setZoomImg({ src, alt })}
+            onToggleFlag={handleToggleFlagInExamRecord}
           />
         ) : activeTab === 'dashboard' ? (
           <DashboardView

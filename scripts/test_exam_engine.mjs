@@ -135,5 +135,18 @@ const gCritBlank = gradeExam(qMap, sampleIds, unansweredCritical, { id: 't4', ex
 assert.equal(gCritBlank.correctCount, 29);
 assert.equal(gCritBlank.passed, false, '29/30 with unanswered critical must FAIL');
 assert.equal(gCritBlank.criticalFailedIds.length, 1);
+assert.deepEqual(gCritBlank.flaggedQuestionIds, [], 'default flaggedQuestionIds must be empty array');
 
-console.log('PASS Test 2: All official Bộ Công An grading thresholds verified (27/30 PASS, 26/30 FAIL, 29/30 critical wrong/blank FAIL).');
+const gFlagged = gradeExam(qMap, sampleIds, allCorrectAnswers, {
+  id: 't5',
+  examNumber: 5,
+  durationSeconds: 600,
+  flaggedQuestionIds: [sampleIds[0], sampleIds[2], 999999],
+});
+assert.deepEqual(
+  gFlagged.flaggedQuestionIds,
+  [sampleIds[0], sampleIds[2]],
+  'flaggedQuestionIds must persist valid IDs and filter out invalid IDs',
+);
+
+console.log('PASS Test 2: All official Bộ Công An grading thresholds and flaggedQuestionIds persistence verified.');

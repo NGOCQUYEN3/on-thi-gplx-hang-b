@@ -27,7 +27,11 @@ interface ExamViewProps {
   blockedPoolCount: number;
   cooldownExamsChecked: number;
   onGenerateAndStart: () => void;
-  onSubmitExam: (answers: Record<number, number>, durationSeconds: number) => void;
+  onSubmitExam: (
+    answers: Record<number, number>,
+    durationSeconds: number,
+    flaggedQuestionIds: number[],
+  ) => void;
   onCancelExam: () => void;
   onZoomImage: (src: string, alt?: string) => void;
 }
@@ -82,7 +86,8 @@ export function ExamView({
   // Auto-submit when timer hits zero
   useEffect(() => {
     if (activeExam && remainingSeconds === 0) {
-      onSubmitExam(answers, TOTAL_SECONDS);
+      const flaggedIds = activeExam.questionIds.filter((qid) => Boolean(flagged[qid]));
+      onSubmitExam(answers, TOTAL_SECONDS, flaggedIds);
     }
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [remainingSeconds, activeExam]);
@@ -202,6 +207,7 @@ export function ExamView({
 
   const answeredCount = activeExam.questionIds.filter((id) => answers[id] !== undefined).length;
   const unansweredCount = activeExam.questionIds.length - answeredCount;
+  const flaggedCount = activeExam.questionIds.filter((id) => Boolean(flagged[id])).length;
   const timerColor =
     remainingSeconds < 60
       ? 'bg-red-600 text-white animate-pulse'
@@ -305,7 +311,7 @@ export function ExamView({
                       flagged[currentQuestion.id] ? 'fill-amber-500' : ''
                     }`}
                   />
-                  {flagged[currentQuestion.id] ? 'Đã gắn cờ xem lại' : 'Xem lại sau'}
+                  {flagged[currentQuestion.id] ? 'Đã gắn cờ lưu ý' : 'Gắn cờ lưu ý'}
                 </button>
               </div>
 
@@ -510,6 +516,12 @@ export function ExamView({
                   Vẫn còn <strong>{unansweredCount} câu chưa chọn đáp án</strong> (sẽ tính là sai).
                 </span>
               )}
+              {flaggedCount > 0 && (
+                <span className="mt-1.5 block text-xs font-semibold text-amber-800">
+                  Đã gắn cờ lưu ý: <strong>{flaggedCount} câu</strong> (bạn có thể lọc xem lại sau
+                  khi nộp bài).
+                </span>
+              )}
             </p>
             <div className="mt-5 flex justify-end gap-2.5">
               <button
@@ -523,7 +535,8 @@ export function ExamView({
                 type="button"
                 onClick={() => {
                   setConfirmOpen(false);
-                  onSubmitExam(answers, Math.max(1, elapsedSeconds));
+                  const flaggedIds = activeExam.questionIds.filter((qid) => Boolean(flagged[qid]));
+                  onSubmitExam(answers, Math.max(1, elapsedSeconds), flaggedIds);
                 }}
                 className="cursor-pointer rounded-xl bg-emerald-600 px-5 py-2 text-sm font-extrabold text-white hover:bg-emerald-700"
               >

@@ -233,6 +233,7 @@ export function gradeExam(
     timestamp?: string;
     isRetry?: boolean;
     sourceExamNumber?: number;
+    flaggedQuestionIds?: number[];
   },
 ): ExamRecord {
   let correctCount = 0;
@@ -285,6 +286,7 @@ export function gradeExam(
     unansweredCount,
     criticalQuestionIds,
     criticalFailedIds,
+    flaggedQuestionIds: (meta.flaggedQuestionIds ?? []).filter((id) => questionIds.includes(id)),
     passed,
     failReason,
     isRetry: meta.isRetry,
